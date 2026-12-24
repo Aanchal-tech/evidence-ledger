@@ -162,11 +162,3 @@ The same person is printed as `Maria G. Alvarez`, `ALVAREZ, MARIA G`, `MARIA ALV
 - One payslip, monthly pay frequency, one bank account, US-style documents.
 - All people, employers, banks and lenders are fictional. Every PDF is footed "SYNTHETIC DOCUMENT".
 
-## Roadmap
-
-1. ~~Synthetic data~~
-2. ~~Core pipeline: `pdfplumber` + LLM JSON extraction → Pydantic validation → `policy.decide` from the command line~~ (live-model accuracy not measured yet)
-3. ~~Strands agents: intake, verification, underwriting, compliance (calculations stay as tools)~~ (optional Bedrock orchestration added; deterministic CLI remains the default)
-4. ~~PostgreSQL persistence, audit log, human approval step~~ (PostgreSQL records and review API added; production migrations/authentication remain)
-5. ~~React UI with value-to-source traceability~~ (page and snippet evidence UI added; coordinate highlights/chat remain)
-6. Evaluation: field accuracy, fraud precision/recall, decision match rate, cost and time per case
