@@ -1,0 +1,463 @@
+{
+  "application_id": "APP-0033",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0033",
+      "full_name": "Jamal P. Underwood",
+      "address": "7389 Stonegate Street, Fort Worth, TX 76173",
+      "employer": "Pinnacle Staffing",
+      "stated_annual_income": 63600.0,
+      "loan_amount": 17000.0,
+      "term_months": 60,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-10-15"
+    },
+    "id_card": {
+      "full_name": "JAMAL P UNDERWOOD",
+      "dob": "1992-03-19",
+      "address": "7389 Stonegate St, Fort Worth, TX 76173",
+      "id_number": "ID-24527312",
+      "issue_date": "2022-12-29",
+      "expiry_date": "2027-04-22"
+    },
+    "payslip": {
+      "employer": "Pinnacle Staffing",
+      "employee_name": "Jamal P. Underwood",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 5300.0,
+      "total_deductions": 1386.42,
+      "net_pay": 3913.58,
+      "ytd_gross": 47700.0
+    },
+    "bank_statement": {
+      "bank_name": "First Meridian Bank",
+      "account_holder_name": "JAMAL P UNDERWOOD",
+      "address": "7389 STONEGATE STREET, FORT WORTH, TX 76173",
+      "account_last4": "3831",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 3320.26,
+      "closing_balance": 5830.52,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1434.53,
+          "balance": 1885.73
+        },
+        {
+          "date": "2026-07-02",
+          "description": "SMOKEHOUSE 17",
+          "amount": -43.19,
+          "balance": 1842.54
+        },
+        {
+          "date": "2026-07-03",
+          "description": "BLUE HERON CAFE",
+          "amount": -42.51,
+          "balance": 1800.03
+        },
+        {
+          "date": "2026-07-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -15.67,
+          "balance": 1784.36
+        },
+        {
+          "date": "2026-07-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -129.81,
+          "balance": 1654.55
+        },
+        {
+          "date": "2026-07-06",
+          "description": "PIONEER FUEL",
+          "amount": -46.75,
+          "balance": 1607.8
+        },
+        {
+          "date": "2026-07-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -85.77,
+          "balance": 1522.03
+        },
+        {
+          "date": "2026-07-12",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -90.98,
+          "balance": 1431.05
+        },
+        {
+          "date": "2026-07-12",
+          "description": "BLUE HERON CAFE",
+          "amount": -44.14,
+          "balance": 1386.91
+        },
+        {
+          "date": "2026-07-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -68.62,
+          "balance": 1318.29
+        },
+        {
+          "date": "2026-07-15",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -542.0,
+          "balance": 776.29
+        },
+        {
+          "date": "2026-07-16",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -13.61,
+          "balance": 762.68
+        },
+        {
+          "date": "2026-07-16",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -122.01,
+          "balance": 640.67
+        },
+        {
+          "date": "2026-07-17",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -67.69,
+          "balance": 572.98
+        },
+        {
+          "date": "2026-07-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -49.41,
+          "balance": 523.57
+        },
+        {
+          "date": "2026-07-18",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -11.6,
+          "balance": 511.97
+        },
+        {
+          "date": "2026-07-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -119.26,
+          "balance": 392.71
+        },
+        {
+          "date": "2026-07-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -141.19,
+          "balance": 251.52
+        },
+        {
+          "date": "2026-07-22",
+          "description": "PIONEER FUEL",
+          "amount": -42.65,
+          "balance": 208.87
+        },
+        {
+          "date": "2026-07-23",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -58.87,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 3913.58,
+          "balance": 4063.58
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1434.53,
+          "balance": 2629.05
+        },
+        {
+          "date": "2026-08-02",
+          "description": "BLUE HERON CAFE",
+          "amount": -69.95,
+          "balance": 2559.1
+        },
+        {
+          "date": "2026-08-07",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -104.38,
+          "balance": 2454.72
+        },
+        {
+          "date": "2026-08-07",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -14.46,
+          "balance": 2440.26
+        },
+        {
+          "date": "2026-08-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -158.5,
+          "balance": 2281.76
+        },
+        {
+          "date": "2026-08-08",
+          "description": "PIONEER FUEL",
+          "amount": -52.14,
+          "balance": 2229.62
+        },
+        {
+          "date": "2026-08-09",
+          "description": "FRESHWAY FOODS",
+          "amount": -98.95,
+          "balance": 2130.67
+        },
+        {
+          "date": "2026-08-09",
+          "description": "BLUE HERON CAFE",
+          "amount": -62.04,
+          "balance": 2068.63
+        },
+        {
+          "date": "2026-08-09",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -12.87,
+          "balance": 2055.76
+        },
+        {
+          "date": "2026-08-10",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -542.0,
+          "balance": 1513.76
+        },
+        {
+          "date": "2026-08-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -77.12,
+          "balance": 1436.64
+        },
+        {
+          "date": "2026-08-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -79.41,
+          "balance": 1357.23
+        },
+        {
+          "date": "2026-08-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -55.89,
+          "balance": 1301.34
+        },
+        {
+          "date": "2026-08-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -58.25,
+          "balance": 1243.09
+        },
+        {
+          "date": "2026-08-26",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -35.91,
+          "balance": 1207.18
+        },
+        {
+          "date": "2026-08-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -61.67,
+          "balance": 1145.51
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 3913.58,
+          "balance": 5059.09
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1434.53,
+          "balance": 3624.56
+        },
+        {
+          "date": "2026-09-02",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -156.45,
+          "balance": 3468.11
+        },
+        {
+          "date": "2026-09-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -71.37,
+          "balance": 3396.74
+        },
+        {
+          "date": "2026-09-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -63.08,
+          "balance": 3333.66
+        },
+        {
+          "date": "2026-09-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -49.6,
+          "balance": 3284.06
+        },
+        {
+          "date": "2026-09-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -17.35,
+          "balance": 3266.71
+        },
+        {
+          "date": "2026-09-04",
+          "description": "PIONEER FUEL",
+          "amount": -55.32,
+          "balance": 3211.39
+        },
+        {
+          "date": "2026-09-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -46.8,
+          "balance": 3164.59
+        },
+        {
+          "date": "2026-09-09",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -10.4,
+          "balance": 3154.19
+        },
+        {
+          "date": "2026-09-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -184.69,
+          "balance": 2969.5
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -105.54,
+          "balance": 2863.96
+        },
+        {
+          "date": "2026-09-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -42.58,
+          "balance": 2821.38
+        },
+        {
+          "date": "2026-09-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -70.38,
+          "balance": 2751.0
+        },
+        {
+          "date": "2026-09-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -64.7,
+          "balance": 2686.3
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -542.0,
+          "balance": 2144.3
+        },
+        {
+          "date": "2026-09-15",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -46.78,
+          "balance": 2097.52
+        },
+        {
+          "date": "2026-09-16",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -17.69,
+          "balance": 2079.83
+        },
+        {
+          "date": "2026-09-20",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -38.17,
+          "balance": 2041.66
+        },
+        {
+          "date": "2026-09-20",
+          "description": "SMOKEHOUSE 17",
+          "amount": -30.56,
+          "balance": 2011.1
+        },
+        {
+          "date": "2026-09-21",
+          "description": "PIONEER FUEL",
+          "amount": -49.75,
+          "balance": 1961.35
+        },
+        {
+          "date": "2026-09-22",
+          "description": "PIONEER FUEL",
+          "amount": -44.41,
+          "balance": 1916.94
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 3913.58,
+          "balance": 5830.52
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JAMAL UNDERWOOD",
+      "report_date": "2026-10-06",
+      "credit_score": 791,
+      "tradelines": [
+        {
+          "lender": "Crestline Bank Card",
+          "account_type": "Credit Card",
+          "balance": 12099.39,
+          "monthly_payment": 542.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 5300.0,
+      "existing_monthly_debt": 542.0,
+      "proposed_monthly_payment": 340.65,
+      "apr": 0.075,
+      "dti": 0.1665,
+      "credit_score": 791
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

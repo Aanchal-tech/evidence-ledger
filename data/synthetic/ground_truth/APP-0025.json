@@ -1,0 +1,495 @@
+{
+  "application_id": "APP-0025",
+  "scenario": "borderline_dti",
+  "scenario_description": "DTI between 36% and 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0025",
+      "full_name": "Natalie Dawson",
+      "address": "809 Sunset Street, Garland, TX 75048",
+      "employer": "Quartz Health Partners",
+      "stated_annual_income": 53700.0,
+      "loan_amount": 5000.0,
+      "term_months": 24,
+      "purpose": "Moving costs",
+      "application_date": "2026-12-01"
+    },
+    "id_card": {
+      "full_name": "DAWSON, NATALIE",
+      "dob": "1983-09-30",
+      "address": "809 Sunset Street, Garland, TX 75048",
+      "id_number": "ID-92094375",
+      "issue_date": "2022-05-28",
+      "expiry_date": "2028-12-01"
+    },
+    "payslip": {
+      "employer": "Quartz Health Partners",
+      "employee_name": "Natalie Dawson",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 4475.0,
+      "total_deductions": 1093.89,
+      "net_pay": 3381.11,
+      "ytd_gross": 49225.0
+    },
+    "bank_statement": {
+      "bank_name": "Lone Oak Credit Union",
+      "account_holder_name": "NATALIE DAWSON",
+      "address": "809 SUNSET ST, GARLAND, TX 75048",
+      "account_last4": "3793",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 5234.05,
+      "closing_balance": 5952.73,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -967.54,
+          "balance": 4266.51
+        },
+        {
+          "date": "2026-09-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -122.17,
+          "balance": 4144.34
+        },
+        {
+          "date": "2026-09-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -70.02,
+          "balance": 4074.32
+        },
+        {
+          "date": "2026-09-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -35.47,
+          "balance": 4038.85
+        },
+        {
+          "date": "2026-09-14",
+          "description": "BLUE HERON CAFE",
+          "amount": -8.7,
+          "balance": 4030.15
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -53.87,
+          "balance": 3976.28
+        },
+        {
+          "date": "2026-09-16",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -429.0,
+          "balance": 3547.28
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -665.0,
+          "balance": 2882.28
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -426.0,
+          "balance": 2456.28
+        },
+        {
+          "date": "2026-09-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -54.82,
+          "balance": 2401.46
+        },
+        {
+          "date": "2026-09-19",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 2396.46
+        },
+        {
+          "date": "2026-09-20",
+          "description": "PIONEER FUEL",
+          "amount": -23.22,
+          "balance": 2373.24
+        },
+        {
+          "date": "2026-09-21",
+          "description": "PIONEER FUEL",
+          "amount": -19.13,
+          "balance": 2354.11
+        },
+        {
+          "date": "2026-09-21",
+          "description": "PIONEER FUEL",
+          "amount": -12.65,
+          "balance": 2341.46
+        },
+        {
+          "date": "2026-09-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -52.11,
+          "balance": 2289.35
+        },
+        {
+          "date": "2026-09-23",
+          "description": "SMOKEHOUSE 17",
+          "amount": -19.99,
+          "balance": 2269.36
+        },
+        {
+          "date": "2026-09-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -292.81,
+          "balance": 1976.55
+        },
+        {
+          "date": "2026-09-25",
+          "description": "FRESHWAY FOODS",
+          "amount": -49.48,
+          "balance": 1927.07
+        },
+        {
+          "date": "2026-09-25",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.85,
+          "balance": 1909.22
+        },
+        {
+          "date": "2026-09-26",
+          "description": "BLUE HERON CAFE",
+          "amount": -11.12,
+          "balance": 1898.1
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3381.11,
+          "balance": 5279.21
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -967.54,
+          "balance": 4311.67
+        },
+        {
+          "date": "2026-10-05",
+          "description": "FRESHWAY FOODS",
+          "amount": -21.12,
+          "balance": 4290.55
+        },
+        {
+          "date": "2026-10-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -17.2,
+          "balance": 4273.35
+        },
+        {
+          "date": "2026-10-06",
+          "description": "PIONEER FUEL",
+          "amount": -12.49,
+          "balance": 4260.86
+        },
+        {
+          "date": "2026-10-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -176.08,
+          "balance": 4084.78
+        },
+        {
+          "date": "2026-10-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -16.13,
+          "balance": 4068.65
+        },
+        {
+          "date": "2026-10-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -79.39,
+          "balance": 3989.26
+        },
+        {
+          "date": "2026-10-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -52.71,
+          "balance": 3936.55
+        },
+        {
+          "date": "2026-10-16",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -429.0,
+          "balance": 3507.55
+        },
+        {
+          "date": "2026-10-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -5.93,
+          "balance": 3501.62
+        },
+        {
+          "date": "2026-10-16",
+          "description": "PIONEER FUEL",
+          "amount": -19.23,
+          "balance": 3482.39
+        },
+        {
+          "date": "2026-10-19",
+          "description": "SMOKEHOUSE 17",
+          "amount": -24.66,
+          "balance": 3457.73
+        },
+        {
+          "date": "2026-10-19",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -6.9,
+          "balance": 3450.83
+        },
+        {
+          "date": "2026-10-20",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -426.0,
+          "balance": 3024.83
+        },
+        {
+          "date": "2026-10-20",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -665.0,
+          "balance": 2359.83
+        },
+        {
+          "date": "2026-10-21",
+          "description": "FRESHWAY FOODS",
+          "amount": -15.22,
+          "balance": 2344.61
+        },
+        {
+          "date": "2026-10-21",
+          "description": "GREENFIELD MARKET",
+          "amount": -21.11,
+          "balance": 2323.5
+        },
+        {
+          "date": "2026-10-24",
+          "description": "GREENFIELD MARKET",
+          "amount": -20.76,
+          "balance": 2302.74
+        },
+        {
+          "date": "2026-10-24",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -13.49,
+          "balance": 2289.25
+        },
+        {
+          "date": "2026-10-27",
+          "description": "FRESHWAY FOODS",
+          "amount": -52.97,
+          "balance": 2236.28
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3381.11,
+          "balance": 5617.39
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -967.54,
+          "balance": 4649.85
+        },
+        {
+          "date": "2026-11-03",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -665.0,
+          "balance": 3984.85
+        },
+        {
+          "date": "2026-11-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -39.28,
+          "balance": 3945.57
+        },
+        {
+          "date": "2026-11-03",
+          "description": "SMOKEHOUSE 17",
+          "amount": -6.22,
+          "balance": 3939.35
+        },
+        {
+          "date": "2026-11-04",
+          "description": "GREENFIELD MARKET",
+          "amount": -34.42,
+          "balance": 3904.93
+        },
+        {
+          "date": "2026-11-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -179.76,
+          "balance": 3725.17
+        },
+        {
+          "date": "2026-11-08",
+          "description": "GREENFIELD MARKET",
+          "amount": -29.26,
+          "balance": 3695.91
+        },
+        {
+          "date": "2026-11-10",
+          "description": "BLUE HERON CAFE",
+          "amount": -14.6,
+          "balance": 3681.31
+        },
+        {
+          "date": "2026-11-11",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 3676.31
+        },
+        {
+          "date": "2026-11-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -66.88,
+          "balance": 3609.43
+        },
+        {
+          "date": "2026-11-12",
+          "description": "GREENFIELD MARKET",
+          "amount": -37.83,
+          "balance": 3571.6
+        },
+        {
+          "date": "2026-11-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.77,
+          "balance": 3503.83
+        },
+        {
+          "date": "2026-11-16",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -429.0,
+          "balance": 3074.83
+        },
+        {
+          "date": "2026-11-17",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -426.0,
+          "balance": 2648.83
+        },
+        {
+          "date": "2026-11-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -5.0,
+          "balance": 2643.83
+        },
+        {
+          "date": "2026-11-17",
+          "description": "PIONEER FUEL",
+          "amount": -8.85,
+          "balance": 2634.98
+        },
+        {
+          "date": "2026-11-20",
+          "description": "GREENFIELD MARKET",
+          "amount": -32.99,
+          "balance": 2601.99
+        },
+        {
+          "date": "2026-11-21",
+          "description": "ROADRUNNER GAS",
+          "amount": -14.41,
+          "balance": 2587.58
+        },
+        {
+          "date": "2026-11-22",
+          "description": "PIONEER FUEL",
+          "amount": -10.96,
+          "balance": 2576.62
+        },
+        {
+          "date": "2026-11-22",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 2571.62
+        },
+        {
+          "date": "2026-11-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3381.11,
+          "balance": 5952.73
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "NATALIE DAWSON",
+      "report_date": "2026-11-21",
+      "credit_score": 767,
+      "tradelines": [
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 14943.65,
+          "monthly_payment": 426.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 4354.02,
+          "monthly_payment": 429.0
+        },
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 64129.6,
+          "monthly_payment": 665.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [],
+    "reasons": [
+      "DTI_BORDERLINE"
+    ],
+    "metrics": {
+      "gross_monthly_income": 4475.0,
+      "existing_monthly_debt": 1520.0,
+      "proposed_monthly_payment": 225.0,
+      "apr": 0.075,
+      "dti": 0.3899,
+      "credit_score": 767
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "full",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

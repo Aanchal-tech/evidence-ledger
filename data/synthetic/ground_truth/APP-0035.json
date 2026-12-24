@@ -1,0 +1,475 @@
+{
+  "application_id": "APP-0035",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0035",
+      "full_name": "Grace G. Castillo",
+      "address": "1132 Sunset Road, Fort Worth, TX 76137",
+      "employer": "Summit Auto Group",
+      "stated_annual_income": 54300.0,
+      "loan_amount": 17500.0,
+      "term_months": 36,
+      "purpose": "Education",
+      "application_date": "2026-11-21"
+    },
+    "id_card": {
+      "full_name": "CASTILLO, GRACE G",
+      "dob": "1995-05-06",
+      "address": "1132 Sunset Road, Fort Worth, TX 76137",
+      "id_number": "ID-23611712",
+      "issue_date": "2019-12-24",
+      "expiry_date": "2027-06-18"
+    },
+    "payslip": {
+      "employer": "Summit Auto Group",
+      "employee_name": "Grace Castillo",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 4525.0,
+      "total_deductions": 1075.88,
+      "net_pay": 3449.12,
+      "ytd_gross": 45250.0
+    },
+    "bank_statement": {
+      "bank_name": "Beacon Federal Bank",
+      "account_holder_name": "GRACE G CASTILLO",
+      "address": "1132 SUNSET RD, FORT WORTH, TX 76137",
+      "account_last4": "3806",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 8601.64,
+      "closing_balance": 11289.03,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -963.47,
+          "balance": 7638.17
+        },
+        {
+          "date": "2026-08-03",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.71,
+          "balance": 7629.46
+        },
+        {
+          "date": "2026-08-04",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -176.0,
+          "balance": 7453.46
+        },
+        {
+          "date": "2026-08-04",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -149.18,
+          "balance": 7304.28
+        },
+        {
+          "date": "2026-08-06",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -78.02,
+          "balance": 7226.26
+        },
+        {
+          "date": "2026-08-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -184.64,
+          "balance": 7041.62
+        },
+        {
+          "date": "2026-08-09",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -384.0,
+          "balance": 6657.62
+        },
+        {
+          "date": "2026-08-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -57.86,
+          "balance": 6599.76
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -70.59,
+          "balance": 6529.17
+        },
+        {
+          "date": "2026-08-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -48.03,
+          "balance": 6481.14
+        },
+        {
+          "date": "2026-08-20",
+          "description": "FRESHWAY FOODS",
+          "amount": -130.5,
+          "balance": 6350.64
+        },
+        {
+          "date": "2026-08-25",
+          "description": "PIONEER FUEL",
+          "amount": -59.33,
+          "balance": 6291.31
+        },
+        {
+          "date": "2026-08-26",
+          "description": "PIONEER FUEL",
+          "amount": -32.64,
+          "balance": 6258.67
+        },
+        {
+          "date": "2026-08-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -18.52,
+          "balance": 6240.15
+        },
+        {
+          "date": "2026-08-27",
+          "description": "ROADRUNNER GAS",
+          "amount": -57.6,
+          "balance": 6182.55
+        },
+        {
+          "date": "2026-08-28",
+          "description": "SUMMIT AUTO GROUP PAYROLL",
+          "amount": 3449.12,
+          "balance": 9631.67
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -963.47,
+          "balance": 8668.2
+        },
+        {
+          "date": "2026-09-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -133.02,
+          "balance": 8535.18
+        },
+        {
+          "date": "2026-09-04",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -23.73,
+          "balance": 8511.45
+        },
+        {
+          "date": "2026-09-05",
+          "description": "SMOKEHOUSE 17",
+          "amount": -21.97,
+          "balance": 8489.48
+        },
+        {
+          "date": "2026-09-06",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -48.94,
+          "balance": 8440.54
+        },
+        {
+          "date": "2026-09-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -90.7,
+          "balance": 8349.84
+        },
+        {
+          "date": "2026-09-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -64.65,
+          "balance": 8285.19
+        },
+        {
+          "date": "2026-09-09",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.11,
+          "balance": 8277.08
+        },
+        {
+          "date": "2026-09-10",
+          "description": "FRESHWAY FOODS",
+          "amount": -120.4,
+          "balance": 8156.68
+        },
+        {
+          "date": "2026-09-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -60.51,
+          "balance": 8096.17
+        },
+        {
+          "date": "2026-09-13",
+          "description": "ROADRUNNER GAS",
+          "amount": -61.05,
+          "balance": 8035.12
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -46.33,
+          "balance": 7988.79
+        },
+        {
+          "date": "2026-09-14",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -176.0,
+          "balance": 7812.79
+        },
+        {
+          "date": "2026-09-14",
+          "description": "BLUE HERON CAFE",
+          "amount": -44.68,
+          "balance": 7768.11
+        },
+        {
+          "date": "2026-09-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.26,
+          "balance": 7755.85
+        },
+        {
+          "date": "2026-09-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -45.51,
+          "balance": 7710.34
+        },
+        {
+          "date": "2026-09-17",
+          "description": "PIONEER FUEL",
+          "amount": -62.88,
+          "balance": 7647.46
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -384.0,
+          "balance": 7263.46
+        },
+        {
+          "date": "2026-09-18",
+          "description": "FRESHWAY FOODS",
+          "amount": -110.49,
+          "balance": 7152.97
+        },
+        {
+          "date": "2026-09-23",
+          "description": "ROADRUNNER GAS",
+          "amount": -48.79,
+          "balance": 7104.18
+        },
+        {
+          "date": "2026-09-27",
+          "description": "ROADRUNNER GAS",
+          "amount": -53.06,
+          "balance": 7051.12
+        },
+        {
+          "date": "2026-09-28",
+          "description": "SUMMIT AUTO GROUP PAYROLL",
+          "amount": 3449.12,
+          "balance": 10500.24
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -963.47,
+          "balance": 9536.77
+        },
+        {
+          "date": "2026-10-03",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -176.0,
+          "balance": 9360.77
+        },
+        {
+          "date": "2026-10-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -75.38,
+          "balance": 9285.39
+        },
+        {
+          "date": "2026-10-03",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -15.64,
+          "balance": 9269.75
+        },
+        {
+          "date": "2026-10-05",
+          "description": "PIONEER FUEL",
+          "amount": -53.95,
+          "balance": 9215.8
+        },
+        {
+          "date": "2026-10-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -158.04,
+          "balance": 9057.76
+        },
+        {
+          "date": "2026-10-08",
+          "description": "SMOKEHOUSE 17",
+          "amount": -38.02,
+          "balance": 9019.74
+        },
+        {
+          "date": "2026-10-10",
+          "description": "FRESHWAY FOODS",
+          "amount": -81.73,
+          "balance": 8938.01
+        },
+        {
+          "date": "2026-10-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -79.4,
+          "balance": 8858.61
+        },
+        {
+          "date": "2026-10-12",
+          "description": "SMOKEHOUSE 17",
+          "amount": -44.82,
+          "balance": 8813.79
+        },
+        {
+          "date": "2026-10-13",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -120.46,
+          "balance": 8693.33
+        },
+        {
+          "date": "2026-10-14",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -384.0,
+          "balance": 8309.33
+        },
+        {
+          "date": "2026-10-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -47.08,
+          "balance": 8262.25
+        },
+        {
+          "date": "2026-10-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -51.81,
+          "balance": 8210.44
+        },
+        {
+          "date": "2026-10-18",
+          "description": "GREENFIELD MARKET",
+          "amount": -45.64,
+          "balance": 8164.8
+        },
+        {
+          "date": "2026-10-19",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -45.09,
+          "balance": 8119.71
+        },
+        {
+          "date": "2026-10-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -68.21,
+          "balance": 8051.5
+        },
+        {
+          "date": "2026-10-22",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.15,
+          "balance": 8032.35
+        },
+        {
+          "date": "2026-10-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -51.2,
+          "balance": 7981.15
+        },
+        {
+          "date": "2026-10-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -32.74,
+          "balance": 7948.41
+        },
+        {
+          "date": "2026-10-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -45.19,
+          "balance": 7903.22
+        },
+        {
+          "date": "2026-10-27",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -63.31,
+          "balance": 7839.91
+        },
+        {
+          "date": "2026-10-28",
+          "description": "SUMMIT AUTO GROUP PAYROLL",
+          "amount": 3449.12,
+          "balance": 11289.03
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "GRACE CASTILLO",
+      "report_date": "2026-11-18",
+      "credit_score": 673,
+      "tradelines": [
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 10347.25,
+          "monthly_payment": 176.0
+        },
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 6626.72,
+          "monthly_payment": 384.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 4525.0,
+      "existing_monthly_debt": 560.0,
+      "proposed_monthly_payment": 581.25,
+      "apr": 0.12,
+      "dti": 0.2522,
+      "credit_score": 673
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "full",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

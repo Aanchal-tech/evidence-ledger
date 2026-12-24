@@ -1,0 +1,483 @@
+{
+  "application_id": "APP-0003",
+  "scenario": "clean_reject_dti",
+  "scenario_description": "Debt-to-income above 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0003",
+      "full_name": "Priya Garrett",
+      "address": "1564 Sunset Road, Garland, TX 75099",
+      "employer": "Brightline Software",
+      "stated_annual_income": 97200.0,
+      "loan_amount": 20000.0,
+      "term_months": 24,
+      "purpose": "Medical expenses",
+      "application_date": "2026-11-05"
+    },
+    "id_card": {
+      "full_name": "GARRETT, PRIYA",
+      "dob": "1981-05-22",
+      "address": "1564 Sunset Rd, Garland, TX 75099",
+      "id_number": "ID-14071257",
+      "issue_date": "2021-03-24",
+      "expiry_date": "2028-02-14"
+    },
+    "payslip": {
+      "employer": "Brightline Software",
+      "employee_name": "Priya Garrett",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 8100.0,
+      "total_deductions": 2344.35,
+      "net_pay": 5755.65,
+      "ytd_gross": 81000.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "PRIYA GARRETT",
+      "address": "1564 SUNSET ROAD, GARLAND, TX 75099",
+      "account_last4": "6816",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 7161.58,
+      "closing_balance": 5905.65,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1916.0,
+          "balance": 5245.58
+        },
+        {
+          "date": "2026-08-02",
+          "description": "GREENFIELD MARKET",
+          "amount": -30.49,
+          "balance": 5215.09
+        },
+        {
+          "date": "2026-08-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -176.06,
+          "balance": 5039.03
+        },
+        {
+          "date": "2026-08-05",
+          "description": "FRESHWAY FOODS",
+          "amount": -11.42,
+          "balance": 5027.61
+        },
+        {
+          "date": "2026-08-11",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2566.0,
+          "balance": 2461.61
+        },
+        {
+          "date": "2026-08-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -10.4,
+          "balance": 2451.21
+        },
+        {
+          "date": "2026-08-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -21.74,
+          "balance": 2429.47
+        },
+        {
+          "date": "2026-08-11",
+          "description": "PIONEER FUEL",
+          "amount": -9.19,
+          "balance": 2420.28
+        },
+        {
+          "date": "2026-08-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -53.55,
+          "balance": 2366.73
+        },
+        {
+          "date": "2026-08-14",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1096.0,
+          "balance": 1270.73
+        },
+        {
+          "date": "2026-08-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -61.55,
+          "balance": 1209.18
+        },
+        {
+          "date": "2026-08-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -14.78,
+          "balance": 1194.4
+        },
+        {
+          "date": "2026-08-15",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -137.52,
+          "balance": 1056.88
+        },
+        {
+          "date": "2026-08-20",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -13.37,
+          "balance": 1043.51
+        },
+        {
+          "date": "2026-08-20",
+          "description": "ROADRUNNER GAS",
+          "amount": -10.47,
+          "balance": 1033.04
+        },
+        {
+          "date": "2026-08-21",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -10.67,
+          "balance": 1022.37
+        },
+        {
+          "date": "2026-08-22",
+          "description": "PIONEER FUEL",
+          "amount": -10.65,
+          "balance": 1011.72
+        },
+        {
+          "date": "2026-08-24",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 1006.72
+        },
+        {
+          "date": "2026-08-26",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 1001.72
+        },
+        {
+          "date": "2026-08-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 5755.65,
+          "balance": 6757.37
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1916.0,
+          "balance": 4841.37
+        },
+        {
+          "date": "2026-09-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -16.1,
+          "balance": 4825.27
+        },
+        {
+          "date": "2026-09-03",
+          "description": "SMOKEHOUSE 17",
+          "amount": -6.18,
+          "balance": 4819.09
+        },
+        {
+          "date": "2026-09-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -10.68,
+          "balance": 4808.41
+        },
+        {
+          "date": "2026-09-06",
+          "description": "SMOKEHOUSE 17",
+          "amount": -6.2,
+          "balance": 4802.21
+        },
+        {
+          "date": "2026-09-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -20.42,
+          "balance": 4781.79
+        },
+        {
+          "date": "2026-09-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -180.37,
+          "balance": 4601.42
+        },
+        {
+          "date": "2026-09-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -9.32,
+          "balance": 4592.1
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2566.0,
+          "balance": 2026.1
+        },
+        {
+          "date": "2026-09-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -66.11,
+          "balance": 1959.99
+        },
+        {
+          "date": "2026-09-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -61.22,
+          "balance": 1898.77
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -16.99,
+          "balance": 1881.78
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -7.08,
+          "balance": 1874.7
+        },
+        {
+          "date": "2026-09-19",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1096.0,
+          "balance": 778.7
+        },
+        {
+          "date": "2026-09-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -30.36,
+          "balance": 748.34
+        },
+        {
+          "date": "2026-09-19",
+          "description": "PIONEER FUEL",
+          "amount": -6.77,
+          "balance": 741.57
+        },
+        {
+          "date": "2026-09-21",
+          "description": "ROADRUNNER GAS",
+          "amount": -7.55,
+          "balance": 734.02
+        },
+        {
+          "date": "2026-09-25",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 729.02
+        },
+        {
+          "date": "2026-09-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -10.5,
+          "balance": 718.52
+        },
+        {
+          "date": "2026-09-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 5755.65,
+          "balance": 6474.17
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1916.0,
+          "balance": 4558.17
+        },
+        {
+          "date": "2026-10-02",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 4553.17
+        },
+        {
+          "date": "2026-10-03",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1096.0,
+          "balance": 3457.17
+        },
+        {
+          "date": "2026-10-05",
+          "description": "BLUE HERON CAFE",
+          "amount": -5.0,
+          "balance": 3452.17
+        },
+        {
+          "date": "2026-10-07",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -7.59,
+          "balance": 3444.58
+        },
+        {
+          "date": "2026-10-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -57.09,
+          "balance": 3387.49
+        },
+        {
+          "date": "2026-10-09",
+          "description": "PIONEER FUEL",
+          "amount": -11.19,
+          "balance": 3376.3
+        },
+        {
+          "date": "2026-10-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -166.31,
+          "balance": 3209.99
+        },
+        {
+          "date": "2026-10-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -9.32,
+          "balance": 3200.67
+        },
+        {
+          "date": "2026-10-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -46.76,
+          "balance": 3153.91
+        },
+        {
+          "date": "2026-10-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -8.3,
+          "balance": 3145.61
+        },
+        {
+          "date": "2026-10-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -25.8,
+          "balance": 3119.81
+        },
+        {
+          "date": "2026-10-16",
+          "description": "BLUE HERON CAFE",
+          "amount": -5.0,
+          "balance": 3114.81
+        },
+        {
+          "date": "2026-10-17",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2566.0,
+          "balance": 548.81
+        },
+        {
+          "date": "2026-10-17",
+          "description": "GREENFIELD MARKET",
+          "amount": -12.83,
+          "balance": 535.98
+        },
+        {
+          "date": "2026-10-19",
+          "description": "ROADRUNNER GAS",
+          "amount": -6.41,
+          "balance": 529.57
+        },
+        {
+          "date": "2026-10-21",
+          "description": "GREENFIELD MARKET",
+          "amount": -17.91,
+          "balance": 511.66
+        },
+        {
+          "date": "2026-10-21",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 506.66
+        },
+        {
+          "date": "2026-10-22",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -26.64,
+          "balance": 480.02
+        },
+        {
+          "date": "2026-10-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -10.07,
+          "balance": 469.95
+        },
+        {
+          "date": "2026-10-23",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -319.95,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-10-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 5755.65,
+          "balance": 5905.65
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "PRIYA GARRETT",
+      "report_date": "2026-11-03",
+      "credit_score": 770,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 33709.12,
+          "monthly_payment": 1096.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 35918.55,
+          "monthly_payment": 2566.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "DTI_TOO_HIGH"
+    ],
+    "metrics": {
+      "gross_monthly_income": 8100.0,
+      "existing_monthly_debt": 3662.0,
+      "proposed_monthly_payment": 899.99,
+      "apr": 0.075,
+      "dti": 0.5632,
+      "credit_score": 770
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

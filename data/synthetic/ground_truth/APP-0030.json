@@ -1,0 +1,451 @@
+{
+  "application_id": "APP-0030",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0030",
+      "full_name": "Natalie T. Jensen",
+      "address": "1082 Heritage Drive, Plano, TX 75065",
+      "employer": "Meridian Freight",
+      "stated_annual_income": 72900.0,
+      "loan_amount": 11000.0,
+      "term_months": 24,
+      "purpose": "Home improvement",
+      "application_date": "2026-10-12"
+    },
+    "id_card": {
+      "full_name": "NATALIE T JENSEN",
+      "dob": "1983-07-11",
+      "address": "1082 Heritage Dr, Plano, TX 75065",
+      "id_number": "ID-83862043",
+      "issue_date": "2026-05-15",
+      "expiry_date": "2030-08-21"
+    },
+    "payslip": {
+      "employer": "Meridian Freight",
+      "employee_name": "Natalie T. Jensen",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 6075.0,
+      "total_deductions": 1819.48,
+      "net_pay": 4255.52,
+      "ytd_gross": 54675.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "NATALIE JENSEN",
+      "address": "1082 HERITAGE DRIVE, PLANO, TX 75065",
+      "account_last4": "8213",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 5785.95,
+      "closing_balance": 10151.04,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1436.92,
+          "balance": 4349.03
+        },
+        {
+          "date": "2026-07-04",
+          "description": "PIONEER FUEL",
+          "amount": -47.71,
+          "balance": 4301.32
+        },
+        {
+          "date": "2026-07-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -48.01,
+          "balance": 4253.31
+        },
+        {
+          "date": "2026-07-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -145.41,
+          "balance": 4107.9
+        },
+        {
+          "date": "2026-07-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -45.27,
+          "balance": 4062.63
+        },
+        {
+          "date": "2026-07-08",
+          "description": "PIONEER FUEL",
+          "amount": -48.77,
+          "balance": 4013.86
+        },
+        {
+          "date": "2026-07-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -76.67,
+          "balance": 3937.19
+        },
+        {
+          "date": "2026-07-10",
+          "description": "SMOKEHOUSE 17",
+          "amount": -18.54,
+          "balance": 3918.65
+        },
+        {
+          "date": "2026-07-10",
+          "description": "PIONEER FUEL",
+          "amount": -30.29,
+          "balance": 3888.36
+        },
+        {
+          "date": "2026-07-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -110.23,
+          "balance": 3778.13
+        },
+        {
+          "date": "2026-07-16",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -80.67,
+          "balance": 3697.46
+        },
+        {
+          "date": "2026-07-16",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -273.0,
+          "balance": 3424.46
+        },
+        {
+          "date": "2026-07-18",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -55.67,
+          "balance": 3368.79
+        },
+        {
+          "date": "2026-07-18",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -14.08,
+          "balance": 3354.71
+        },
+        {
+          "date": "2026-07-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -116.0,
+          "balance": 3238.71
+        },
+        {
+          "date": "2026-07-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -43.79,
+          "balance": 3194.92
+        },
+        {
+          "date": "2026-07-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.54,
+          "balance": 3159.38
+        },
+        {
+          "date": "2026-07-23",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -15.91,
+          "balance": 3143.47
+        },
+        {
+          "date": "2026-07-27",
+          "description": "FRESHWAY FOODS",
+          "amount": -136.75,
+          "balance": 3006.72
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP MERIDIAN FREIGHT",
+          "amount": 4255.52,
+          "balance": 7262.24
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1436.92,
+          "balance": 5825.32
+        },
+        {
+          "date": "2026-08-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -69.3,
+          "balance": 5756.02
+        },
+        {
+          "date": "2026-08-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -25.88,
+          "balance": 5730.14
+        },
+        {
+          "date": "2026-08-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -123.9,
+          "balance": 5606.24
+        },
+        {
+          "date": "2026-08-05",
+          "description": "FRESHWAY FOODS",
+          "amount": -110.72,
+          "balance": 5495.52
+        },
+        {
+          "date": "2026-08-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -18.22,
+          "balance": 5477.3
+        },
+        {
+          "date": "2026-08-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -46.35,
+          "balance": 5430.95
+        },
+        {
+          "date": "2026-08-08",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.45,
+          "balance": 5395.5
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -59.93,
+          "balance": 5335.57
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PIONEER FUEL",
+          "amount": -46.26,
+          "balance": 5289.31
+        },
+        {
+          "date": "2026-08-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -120.39,
+          "balance": 5168.92
+        },
+        {
+          "date": "2026-08-11",
+          "description": "ROADRUNNER GAS",
+          "amount": -40.98,
+          "balance": 5127.94
+        },
+        {
+          "date": "2026-08-14",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -273.0,
+          "balance": 4854.94
+        },
+        {
+          "date": "2026-08-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -114.32,
+          "balance": 4740.62
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -46.24,
+          "balance": 4694.38
+        },
+        {
+          "date": "2026-08-21",
+          "description": "ROADRUNNER GAS",
+          "amount": -42.28,
+          "balance": 4652.1
+        },
+        {
+          "date": "2026-08-27",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -17.07,
+          "balance": 4635.03
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP MERIDIAN FREIGHT",
+          "amount": 4255.52,
+          "balance": 8890.55
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1436.92,
+          "balance": 7453.63
+        },
+        {
+          "date": "2026-09-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -155.05,
+          "balance": 7298.58
+        },
+        {
+          "date": "2026-09-04",
+          "description": "GREENFIELD MARKET",
+          "amount": -49.59,
+          "balance": 7248.99
+        },
+        {
+          "date": "2026-09-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -68.49,
+          "balance": 7180.5
+        },
+        {
+          "date": "2026-09-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -17.97,
+          "balance": 7162.53
+        },
+        {
+          "date": "2026-09-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -31.18,
+          "balance": 7131.35
+        },
+        {
+          "date": "2026-09-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -183.17,
+          "balance": 6948.18
+        },
+        {
+          "date": "2026-09-10",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -273.0,
+          "balance": 6675.18
+        },
+        {
+          "date": "2026-09-10",
+          "description": "SMOKEHOUSE 17",
+          "amount": -61.25,
+          "balance": 6613.93
+        },
+        {
+          "date": "2026-09-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -76.71,
+          "balance": 6537.22
+        },
+        {
+          "date": "2026-09-13",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -147.55,
+          "balance": 6389.67
+        },
+        {
+          "date": "2026-09-16",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -57.34,
+          "balance": 6332.33
+        },
+        {
+          "date": "2026-09-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -93.87,
+          "balance": 6238.46
+        },
+        {
+          "date": "2026-09-16",
+          "description": "SMOKEHOUSE 17",
+          "amount": -67.76,
+          "balance": 6170.7
+        },
+        {
+          "date": "2026-09-16",
+          "description": "BLUE HERON CAFE",
+          "amount": -17.08,
+          "balance": 6153.62
+        },
+        {
+          "date": "2026-09-20",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.74,
+          "balance": 6119.88
+        },
+        {
+          "date": "2026-09-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -109.15,
+          "balance": 6010.73
+        },
+        {
+          "date": "2026-09-24",
+          "description": "FRESHWAY FOODS",
+          "amount": -84.62,
+          "balance": 5926.11
+        },
+        {
+          "date": "2026-09-25",
+          "description": "PIONEER FUEL",
+          "amount": -30.59,
+          "balance": 5895.52
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP MERIDIAN FREIGHT",
+          "amount": 4255.52,
+          "balance": 10151.04
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JENSEN, NATALIE T",
+      "report_date": "2026-10-05",
+      "credit_score": 769,
+      "tradelines": [
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 4317.53,
+          "monthly_payment": 273.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 6075.0,
+      "existing_monthly_debt": 273.0,
+      "proposed_monthly_payment": 495.0,
+      "apr": 0.075,
+      "dti": 0.1264,
+      "credit_score": 769
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

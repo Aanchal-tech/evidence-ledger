@@ -1,0 +1,447 @@
+{
+  "application_id": "APP-0014",
+  "scenario": "borderline_dti",
+  "scenario_description": "DTI between 36% and 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0014",
+      "full_name": "Kevin D. Mitchell",
+      "address": "4323 Birch Court, Dallas, TX 75256",
+      "employer": "Pinnacle Staffing",
+      "stated_annual_income": 64500.0,
+      "loan_amount": 15000.0,
+      "term_months": 60,
+      "purpose": "Education",
+      "application_date": "2026-10-14"
+    },
+    "id_card": {
+      "full_name": "MITCHELL, KEVIN D",
+      "dob": "1968-10-09",
+      "address": "4323 Birch Court, Dallas, TX 75256",
+      "id_number": "ID-84023873",
+      "issue_date": "2023-11-12",
+      "expiry_date": "2031-10-06"
+    },
+    "payslip": {
+      "employer": "Pinnacle Staffing",
+      "employee_name": "Kevin Mitchell",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 5375.0,
+      "total_deductions": 1253.29,
+      "net_pay": 4121.71,
+      "ytd_gross": 48375.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "KEVIN MITCHELL",
+      "address": "4323 BIRCH CT, DALLAS, TX 75256",
+      "account_last4": "6066",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 6936.64,
+      "closing_balance": 7377.15,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1147.63,
+          "balance": 5789.01
+        },
+        {
+          "date": "2026-07-02",
+          "description": "PIONEER FUEL",
+          "amount": -27.51,
+          "balance": 5761.5
+        },
+        {
+          "date": "2026-07-04",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.97,
+          "balance": 5743.53
+        },
+        {
+          "date": "2026-07-04",
+          "description": "SMOKEHOUSE 17",
+          "amount": -28.85,
+          "balance": 5714.68
+        },
+        {
+          "date": "2026-07-04",
+          "description": "SMOKEHOUSE 17",
+          "amount": -23.67,
+          "balance": 5691.01
+        },
+        {
+          "date": "2026-07-08",
+          "description": "PIONEER FUEL",
+          "amount": -27.46,
+          "balance": 5663.55
+        },
+        {
+          "date": "2026-07-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -105.62,
+          "balance": 5557.93
+        },
+        {
+          "date": "2026-07-09",
+          "description": "GREENFIELD MARKET",
+          "amount": -42.63,
+          "balance": 5515.3
+        },
+        {
+          "date": "2026-07-09",
+          "description": "BLUE HERON CAFE",
+          "amount": -12.32,
+          "balance": 5502.98
+        },
+        {
+          "date": "2026-07-11",
+          "description": "BLUE HERON CAFE",
+          "amount": -30.81,
+          "balance": 5472.17
+        },
+        {
+          "date": "2026-07-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -66.32,
+          "balance": 5405.85
+        },
+        {
+          "date": "2026-07-12",
+          "description": "GREENFIELD MARKET",
+          "amount": -49.68,
+          "balance": 5356.17
+        },
+        {
+          "date": "2026-07-13",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -290.76,
+          "balance": 5065.41
+        },
+        {
+          "date": "2026-07-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -77.91,
+          "balance": 4987.5
+        },
+        {
+          "date": "2026-07-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -50.06,
+          "balance": 4937.44
+        },
+        {
+          "date": "2026-07-17",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -1933.0,
+          "balance": 3004.44
+        },
+        {
+          "date": "2026-07-18",
+          "description": "GREENFIELD MARKET",
+          "amount": -62.11,
+          "balance": 2942.33
+        },
+        {
+          "date": "2026-07-20",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.9,
+          "balance": 2936.43
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 4121.71,
+          "balance": 7058.14
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1147.63,
+          "balance": 5910.51
+        },
+        {
+          "date": "2026-08-02",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -13.31,
+          "balance": 5897.2
+        },
+        {
+          "date": "2026-08-04",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -1933.0,
+          "balance": 3964.2
+        },
+        {
+          "date": "2026-08-04",
+          "description": "GREENFIELD MARKET",
+          "amount": -51.32,
+          "balance": 3912.88
+        },
+        {
+          "date": "2026-08-04",
+          "description": "FRESHWAY FOODS",
+          "amount": -33.13,
+          "balance": 3879.75
+        },
+        {
+          "date": "2026-08-07",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -7.67,
+          "balance": 3872.08
+        },
+        {
+          "date": "2026-08-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -210.9,
+          "balance": 3661.18
+        },
+        {
+          "date": "2026-08-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -81.87,
+          "balance": 3579.31
+        },
+        {
+          "date": "2026-08-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -38.87,
+          "balance": 3540.44
+        },
+        {
+          "date": "2026-08-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -24.4,
+          "balance": 3516.04
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -54.7,
+          "balance": 3461.34
+        },
+        {
+          "date": "2026-08-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -30.81,
+          "balance": 3430.53
+        },
+        {
+          "date": "2026-08-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -18.3,
+          "balance": 3412.23
+        },
+        {
+          "date": "2026-08-19",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 3407.23
+        },
+        {
+          "date": "2026-08-20",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -23.21,
+          "balance": 3384.02
+        },
+        {
+          "date": "2026-08-20",
+          "description": "ROADRUNNER GAS",
+          "amount": -21.37,
+          "balance": 3362.65
+        },
+        {
+          "date": "2026-08-23",
+          "description": "BLUE HERON CAFE",
+          "amount": -15.2,
+          "balance": 3347.45
+        },
+        {
+          "date": "2026-08-26",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -316.77,
+          "balance": 3030.68
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 4121.71,
+          "balance": 7152.39
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1147.63,
+          "balance": 6004.76
+        },
+        {
+          "date": "2026-09-03",
+          "description": "PIONEER FUEL",
+          "amount": -18.85,
+          "balance": 5985.91
+        },
+        {
+          "date": "2026-09-04",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -22.79,
+          "balance": 5963.12
+        },
+        {
+          "date": "2026-09-08",
+          "description": "GREENFIELD MARKET",
+          "amount": -30.44,
+          "balance": 5932.68
+        },
+        {
+          "date": "2026-09-08",
+          "description": "FRESHWAY FOODS",
+          "amount": -32.44,
+          "balance": 5900.24
+        },
+        {
+          "date": "2026-09-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -157.85,
+          "balance": 5742.39
+        },
+        {
+          "date": "2026-09-11",
+          "description": "ROADRUNNER GAS",
+          "amount": -27.28,
+          "balance": 5715.11
+        },
+        {
+          "date": "2026-09-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.79,
+          "balance": 5647.32
+        },
+        {
+          "date": "2026-09-13",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -6.78,
+          "balance": 5640.54
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -41.04,
+          "balance": 5599.5
+        },
+        {
+          "date": "2026-09-14",
+          "description": "SMOKEHOUSE 17",
+          "amount": -10.67,
+          "balance": 5588.83
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -89.22,
+          "balance": 5499.61
+        },
+        {
+          "date": "2026-09-17",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -1933.0,
+          "balance": 3566.61
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -43.03,
+          "balance": 3523.58
+        },
+        {
+          "date": "2026-09-19",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -187.47,
+          "balance": 3336.11
+        },
+        {
+          "date": "2026-09-23",
+          "description": "ROADRUNNER GAS",
+          "amount": -14.44,
+          "balance": 3321.67
+        },
+        {
+          "date": "2026-09-24",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -36.11,
+          "balance": 3285.56
+        },
+        {
+          "date": "2026-09-27",
+          "description": "PIONEER FUEL",
+          "amount": -30.12,
+          "balance": 3255.44
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 4121.71,
+          "balance": 7377.15
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "MITCHELL, KEVIN D",
+      "report_date": "2026-10-05",
+      "credit_score": 792,
+      "tradelines": [
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 21807.47,
+          "monthly_payment": 1933.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [],
+    "reasons": [
+      "DTI_BORDERLINE"
+    ],
+    "metrics": {
+      "gross_monthly_income": 5375.0,
+      "existing_monthly_debt": 1933.0,
+      "proposed_monthly_payment": 300.57,
+      "apr": 0.075,
+      "dti": 0.4155,
+      "credit_score": 792
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "full",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "application_id": "APP-0010",
+  "scenario": "soft_id_expired",
+  "scenario_description": "ID expired before the application date",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0010",
+      "full_name": "Daniel Underwood",
+      "address": "2049 Meadowbrook Drive, Irving, TX 75013",
+      "employer": "Lumen Education Services",
+      "stated_annual_income": 59700.0,
+      "loan_amount": 17500.0,
+      "term_months": 24,
+      "purpose": "Medical expenses",
+      "application_date": "2026-10-05"
+    },
+    "id_card": {
+      "full_name": "DANIEL UNDERWOOD",
+      "dob": "2000-10-14",
+      "address": "2049 Meadowbrook Drive, Irving, TX 75013",
+      "id_number": "ID-80323287",
+      "issue_date": "2018-05-07",
+      "expiry_date": "2026-05-05"
+    },
+    "payslip": {
+      "employer": "Lumen Education Services",
+      "employee_name": "Daniel Underwood",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 4975.0,
+      "total_deductions": 1100.56,
+      "net_pay": 3874.44,
+      "ytd_gross": 44775.0
+    },
+    "bank_statement": {
+      "bank_name": "Beacon Federal Bank",
+      "account_holder_name": "DANIEL UNDERWOOD",
+      "address": "2049 MEADOWBROOK DRIVE, IRVING, TX 75013",
+      "account_last4": "0778",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 8198.46,
+      "closing_balance": 12315.47,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1295.14,
+          "balance": 6903.32
+        },
+        {
+          "date": "2026-07-02",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -62.0,
+          "balance": 6841.32
+        },
+        {
+          "date": "2026-07-04",
+          "description": "FRESHWAY FOODS",
+          "amount": -64.03,
+          "balance": 6777.29
+        },
+        {
+          "date": "2026-07-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -141.62,
+          "balance": 6635.67
+        },
+        {
+          "date": "2026-07-08",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -120.0,
+          "balance": 6515.67
+        },
+        {
+          "date": "2026-07-11",
+          "description": "FRESHWAY FOODS",
+          "amount": -86.78,
+          "balance": 6428.89
+        },
+        {
+          "date": "2026-07-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -64.66,
+          "balance": 6364.23
+        },
+        {
+          "date": "2026-07-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -139.86,
+          "balance": 6224.37
+        },
+        {
+          "date": "2026-07-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -75.09,
+          "balance": 6149.28
+        },
+        {
+          "date": "2026-07-17",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -56.18,
+          "balance": 6093.1
+        },
+        {
+          "date": "2026-07-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -32.23,
+          "balance": 6060.87
+        },
+        {
+          "date": "2026-07-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -38.3,
+          "balance": 6022.57
+        },
+        {
+          "date": "2026-07-23",
+          "description": "ROADRUNNER GAS",
+          "amount": -64.53,
+          "balance": 5958.04
+        },
+        {
+          "date": "2026-07-25",
+          "description": "FRESHWAY FOODS",
+          "amount": -145.55,
+          "balance": 5812.49
+        },
+        {
+          "date": "2026-07-25",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -10.87,
+          "balance": 5801.62
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP LUMEN EDUCATION SERVICES",
+          "amount": 3874.44,
+          "balance": 9676.06
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1295.14,
+          "balance": 8380.92
+        },
+        {
+          "date": "2026-08-05",
+          "description": "FRESHWAY FOODS",
+          "amount": -89.05,
+          "balance": 8291.87
+        },
+        {
+          "date": "2026-08-06",
+          "description": "FRESHWAY FOODS",
+          "amount": -110.66,
+          "balance": 8181.21
+        },
+        {
+          "date": "2026-08-07",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -120.0,
+          "balance": 8061.21
+        },
+        {
+          "date": "2026-08-07",
+          "description": "PIONEER FUEL",
+          "amount": -30.72,
+          "balance": 8030.49
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.01,
+          "balance": 7963.48
+        },
+        {
+          "date": "2026-08-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -99.37,
+          "balance": 7864.11
+        },
+        {
+          "date": "2026-08-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -103.53,
+          "balance": 7760.58
+        },
+        {
+          "date": "2026-08-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -73.93,
+          "balance": 7686.65
+        },
+        {
+          "date": "2026-08-12",
+          "description": "SMOKEHOUSE 17",
+          "amount": -63.3,
+          "balance": 7623.35
+        },
+        {
+          "date": "2026-08-14",
+          "description": "ROADRUNNER GAS",
+          "amount": -49.77,
+          "balance": 7573.58
+        },
+        {
+          "date": "2026-08-15",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -62.0,
+          "balance": 7511.58
+        },
+        {
+          "date": "2026-08-15",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -56.81,
+          "balance": 7454.77
+        },
+        {
+          "date": "2026-08-19",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -57.44,
+          "balance": 7397.33
+        },
+        {
+          "date": "2026-08-20",
+          "description": "GREENFIELD MARKET",
+          "amount": -77.83,
+          "balance": 7319.5
+        },
+        {
+          "date": "2026-08-20",
+          "description": "PIONEER FUEL",
+          "amount": -33.51,
+          "balance": 7285.99
+        },
+        {
+          "date": "2026-08-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -68.84,
+          "balance": 7217.15
+        },
+        {
+          "date": "2026-08-25",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -295.67,
+          "balance": 6921.48
+        },
+        {
+          "date": "2026-08-26",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -18.22,
+          "balance": 6903.26
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP LUMEN EDUCATION SERVICES",
+          "amount": 3874.44,
+          "balance": 10777.7
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1295.14,
+          "balance": 9482.56
+        },
+        {
+          "date": "2026-09-02",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -62.0,
+          "balance": 9420.56
+        },
+        {
+          "date": "2026-09-05",
+          "description": "SMOKEHOUSE 17",
+          "amount": -15.06,
+          "balance": 9405.5
+        },
+        {
+          "date": "2026-09-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -184.8,
+          "balance": 9220.7
+        },
+        {
+          "date": "2026-09-06",
+          "description": "FRESHWAY FOODS",
+          "amount": -40.74,
+          "balance": 9179.96
+        },
+        {
+          "date": "2026-09-07",
+          "description": "BLUE HERON CAFE",
+          "amount": -41.04,
+          "balance": 9138.92
+        },
+        {
+          "date": "2026-09-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -30.97,
+          "balance": 9107.95
+        },
+        {
+          "date": "2026-09-08",
+          "description": "PIONEER FUEL",
+          "amount": -62.85,
+          "balance": 9045.1
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -76.07,
+          "balance": 8969.03
+        },
+        {
+          "date": "2026-09-09",
+          "description": "FRESHWAY FOODS",
+          "amount": -58.96,
+          "balance": 8910.07
+        },
+        {
+          "date": "2026-09-09",
+          "description": "ROADRUNNER GAS",
+          "amount": -45.35,
+          "balance": 8864.72
+        },
+        {
+          "date": "2026-09-10",
+          "description": "ROADRUNNER GAS",
+          "amount": -55.83,
+          "balance": 8808.89
+        },
+        {
+          "date": "2026-09-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -13.43,
+          "balance": 8795.46
+        },
+        {
+          "date": "2026-09-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -84.5,
+          "balance": 8710.96
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -120.0,
+          "balance": 8590.96
+        },
+        {
+          "date": "2026-09-17",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -63.66,
+          "balance": 8527.3
+        },
+        {
+          "date": "2026-09-19",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -66.5,
+          "balance": 8460.8
+        },
+        {
+          "date": "2026-09-25",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.77,
+          "balance": 8441.03
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP LUMEN EDUCATION SERVICES",
+          "amount": 3874.44,
+          "balance": 12315.47
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "DANIEL UNDERWOOD",
+      "report_date": "2026-09-29",
+      "credit_score": 709,
+      "tradelines": [
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 3871.19,
+          "monthly_payment": 62.0
+        },
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 2777.76,
+          "monthly_payment": 120.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [
+      "ID_EXPIRED"
+    ],
+    "reasons": [
+      "NEEDS_REVIEW_FLAGS"
+    ],
+    "metrics": {
+      "gross_monthly_income": 4975.0,
+      "existing_monthly_debt": 182.0,
+      "proposed_monthly_payment": 803.5,
+      "apr": 0.095,
+      "dti": 0.1981,
+      "credit_score": 709
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

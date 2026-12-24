@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env.*
+!frontend/.env.example
+.env.*
+!.env.example
+runs/
+.github/modernize/.runtime/

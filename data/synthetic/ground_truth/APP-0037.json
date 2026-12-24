@@ -1,0 +1,423 @@
+{
+  "application_id": "APP-0037",
+  "scenario": "clean_reject_credit",
+  "scenario_description": "Credit score below 580",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0037",
+      "full_name": "Jasmine Sandoval",
+      "address": "4231 Birch Road, Irving, TX 75031",
+      "employer": "Quartz Health Partners",
+      "stated_annual_income": 101400.0,
+      "loan_amount": 22000.0,
+      "term_months": 48,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-12-16"
+    },
+    "id_card": {
+      "full_name": "JASMINE SANDOVAL",
+      "dob": "1991-02-22",
+      "address": "4231 Birch Rd, Irving, TX 75031",
+      "id_number": "ID-76550201",
+      "issue_date": "2023-08-13",
+      "expiry_date": "2030-10-13"
+    },
+    "payslip": {
+      "employer": "Quartz Health Partners",
+      "employee_name": "Jasmine Sandoval",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 8450.0,
+      "total_deductions": 2965.4,
+      "net_pay": 5484.6,
+      "ytd_gross": 92950.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "JASMINE SANDOVAL",
+      "address": "4231 BIRCH RD, IRVING, TX 75031",
+      "account_last4": "8013",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 5948.27,
+      "closing_balance": 8943.01,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2058.3,
+          "balance": 3889.97
+        },
+        {
+          "date": "2026-09-04",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -459.0,
+          "balance": 3430.97
+        },
+        {
+          "date": "2026-09-06",
+          "description": "BLUE HERON CAFE",
+          "amount": -34.5,
+          "balance": 3396.47
+        },
+        {
+          "date": "2026-09-07",
+          "description": "GREENFIELD MARKET",
+          "amount": -102.09,
+          "balance": 3294.38
+        },
+        {
+          "date": "2026-09-09",
+          "description": "FRESHWAY FOODS",
+          "amount": -59.53,
+          "balance": 3234.85
+        },
+        {
+          "date": "2026-09-10",
+          "description": "FRESHWAY FOODS",
+          "amount": -83.86,
+          "balance": 3150.99
+        },
+        {
+          "date": "2026-09-11",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -964.0,
+          "balance": 2186.99
+        },
+        {
+          "date": "2026-09-11",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -15.8,
+          "balance": 2171.19
+        },
+        {
+          "date": "2026-09-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -210.0,
+          "balance": 1961.19
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -82.62,
+          "balance": 1878.57
+        },
+        {
+          "date": "2026-09-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -63.33,
+          "balance": 1815.24
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -48.73,
+          "balance": 1766.51
+        },
+        {
+          "date": "2026-09-17",
+          "description": "ROADRUNNER GAS",
+          "amount": -49.14,
+          "balance": 1717.37
+        },
+        {
+          "date": "2026-09-19",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.43,
+          "balance": 1683.94
+        },
+        {
+          "date": "2026-09-23",
+          "description": "BLUE HERON CAFE",
+          "amount": -46.06,
+          "balance": 1637.88
+        },
+        {
+          "date": "2026-09-28",
+          "description": "QUARTZ HEALTH PARTNERS PAYROLL",
+          "amount": 5484.6,
+          "balance": 7122.48
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2058.3,
+          "balance": 5064.18
+        },
+        {
+          "date": "2026-10-02",
+          "description": "FRESHWAY FOODS",
+          "amount": -98.1,
+          "balance": 4966.08
+        },
+        {
+          "date": "2026-10-02",
+          "description": "SMOKEHOUSE 17",
+          "amount": -30.11,
+          "balance": 4935.97
+        },
+        {
+          "date": "2026-10-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -70.47,
+          "balance": 4865.5
+        },
+        {
+          "date": "2026-10-09",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -964.0,
+          "balance": 3901.5
+        },
+        {
+          "date": "2026-10-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -166.5,
+          "balance": 3735.0
+        },
+        {
+          "date": "2026-10-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -82.98,
+          "balance": 3652.02
+        },
+        {
+          "date": "2026-10-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -46.55,
+          "balance": 3605.47
+        },
+        {
+          "date": "2026-10-14",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -459.0,
+          "balance": 3146.47
+        },
+        {
+          "date": "2026-10-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -47.07,
+          "balance": 3099.4
+        },
+        {
+          "date": "2026-10-21",
+          "description": "ROADRUNNER GAS",
+          "amount": -30.37,
+          "balance": 3069.03
+        },
+        {
+          "date": "2026-10-23",
+          "description": "PIONEER FUEL",
+          "amount": -58.04,
+          "balance": 3010.99
+        },
+        {
+          "date": "2026-10-24",
+          "description": "BLUE HERON CAFE",
+          "amount": -28.28,
+          "balance": 2982.71
+        },
+        {
+          "date": "2026-10-25",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -18.58,
+          "balance": 2964.13
+        },
+        {
+          "date": "2026-10-26",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -375.57,
+          "balance": 2588.56
+        },
+        {
+          "date": "2026-10-27",
+          "description": "FRESHWAY FOODS",
+          "amount": -158.59,
+          "balance": 2429.97
+        },
+        {
+          "date": "2026-10-28",
+          "description": "QUARTZ HEALTH PARTNERS PAYROLL",
+          "amount": 5484.6,
+          "balance": 7914.57
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2058.3,
+          "balance": 5856.27
+        },
+        {
+          "date": "2026-11-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -116.88,
+          "balance": 5739.39
+        },
+        {
+          "date": "2026-11-04",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -964.0,
+          "balance": 4775.39
+        },
+        {
+          "date": "2026-11-05",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.2,
+          "balance": 4758.19
+        },
+        {
+          "date": "2026-11-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -61.36,
+          "balance": 4696.83
+        },
+        {
+          "date": "2026-11-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -35.85,
+          "balance": 4660.98
+        },
+        {
+          "date": "2026-11-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -90.65,
+          "balance": 4570.33
+        },
+        {
+          "date": "2026-11-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -72.28,
+          "balance": 4498.05
+        },
+        {
+          "date": "2026-11-10",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -459.0,
+          "balance": 4039.05
+        },
+        {
+          "date": "2026-11-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -72.98,
+          "balance": 3966.07
+        },
+        {
+          "date": "2026-11-12",
+          "description": "FRESHWAY FOODS",
+          "amount": -150.22,
+          "balance": 3815.85
+        },
+        {
+          "date": "2026-11-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -52.88,
+          "balance": 3762.97
+        },
+        {
+          "date": "2026-11-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -46.73,
+          "balance": 3716.24
+        },
+        {
+          "date": "2026-11-15",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -25.45,
+          "balance": 3690.79
+        },
+        {
+          "date": "2026-11-19",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -33.98,
+          "balance": 3656.81
+        },
+        {
+          "date": "2026-11-22",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -141.5,
+          "balance": 3515.31
+        },
+        {
+          "date": "2026-11-24",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -18.53,
+          "balance": 3496.78
+        },
+        {
+          "date": "2026-11-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -38.37,
+          "balance": 3458.41
+        },
+        {
+          "date": "2026-11-28",
+          "description": "QUARTZ HEALTH PARTNERS PAYROLL",
+          "amount": 5484.6,
+          "balance": 8943.01
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JASMINE SANDOVAL",
+      "report_date": "2026-12-13",
+      "credit_score": 557,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 17457.32,
+          "monthly_payment": 964.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 9011.71,
+          "monthly_payment": 459.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "CREDIT_SCORE_TOO_LOW"
+    ],
+    "metrics": {
+      "gross_monthly_income": 8450.0,
+      "existing_monthly_debt": 1423.0,
+      "proposed_monthly_payment": 657.8,
+      "apr": 0.19,
+      "dti": 0.2462,
+      "credit_score": 557
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

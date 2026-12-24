@@ -1,0 +1,455 @@
+{
+  "application_id": "APP-0013",
+  "scenario": "fraud_salary_mismatch",
+  "scenario_description": "Payslip pay inflated 25-60% vs. bank payroll deposits",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0013",
+      "full_name": "Aisha Patel",
+      "address": "4740 Pecan Valley Court, Arlington, TX 76015",
+      "employer": "Brightline Software",
+      "stated_annual_income": 150115.56,
+      "loan_amount": 14000.0,
+      "term_months": 24,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-12-03"
+    },
+    "id_card": {
+      "full_name": "PATEL, AISHA",
+      "dob": "1978-06-15",
+      "address": "4740 Pecan Valley Ct, Arlington, TX 76015",
+      "id_number": "ID-20127931",
+      "issue_date": "2024-04-29",
+      "expiry_date": "2029-10-13"
+    },
+    "payslip": {
+      "employer": "Brightline Software",
+      "employee_name": "Aisha Patel",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 12509.63,
+      "total_deductions": 4575.11,
+      "net_pay": 7934.52,
+      "ytd_gross": 137605.95
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "AISHA PATEL",
+      "address": "4740 PECAN VALLEY CT, ARLINGTON, TX 76015",
+      "account_last4": "9888",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 5775.81,
+      "closing_balance": 11305.46,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2593.37,
+          "balance": 3182.44
+        },
+        {
+          "date": "2026-09-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -92.9,
+          "balance": 3089.54
+        },
+        {
+          "date": "2026-09-07",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -153.0,
+          "balance": 2936.54
+        },
+        {
+          "date": "2026-09-07",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -281.0,
+          "balance": 2655.54
+        },
+        {
+          "date": "2026-09-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -61.44,
+          "balance": 2594.1
+        },
+        {
+          "date": "2026-09-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -91.32,
+          "balance": 2502.78
+        },
+        {
+          "date": "2026-09-10",
+          "description": "ROADRUNNER GAS",
+          "amount": -49.51,
+          "balance": 2453.27
+        },
+        {
+          "date": "2026-09-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -58.85,
+          "balance": 2394.42
+        },
+        {
+          "date": "2026-09-12",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.12,
+          "balance": 2382.3
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -153.25,
+          "balance": 2229.05
+        },
+        {
+          "date": "2026-09-13",
+          "description": "SMOKEHOUSE 17",
+          "amount": -27.5,
+          "balance": 2201.55
+        },
+        {
+          "date": "2026-09-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -131.63,
+          "balance": 2069.92
+        },
+        {
+          "date": "2026-09-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -29.82,
+          "balance": 2040.1
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -84.58,
+          "balance": 1955.52
+        },
+        {
+          "date": "2026-09-20",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -24.9,
+          "balance": 1930.62
+        },
+        {
+          "date": "2026-09-22",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -42.16,
+          "balance": 1888.46
+        },
+        {
+          "date": "2026-09-23",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -16.4,
+          "balance": 1872.06
+        },
+        {
+          "date": "2026-09-24",
+          "description": "PIONEER FUEL",
+          "amount": -46.87,
+          "balance": 1825.19
+        },
+        {
+          "date": "2026-09-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 6041.45,
+          "balance": 7866.64
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2593.37,
+          "balance": 5273.27
+        },
+        {
+          "date": "2026-10-02",
+          "description": "GREENFIELD MARKET",
+          "amount": -143.64,
+          "balance": 5129.63
+        },
+        {
+          "date": "2026-10-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -135.52,
+          "balance": 4994.11
+        },
+        {
+          "date": "2026-10-06",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -153.0,
+          "balance": 4841.11
+        },
+        {
+          "date": "2026-10-09",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -281.0,
+          "balance": 4560.11
+        },
+        {
+          "date": "2026-10-09",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -156.2,
+          "balance": 4403.91
+        },
+        {
+          "date": "2026-10-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -103.42,
+          "balance": 4300.49
+        },
+        {
+          "date": "2026-10-11",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.87,
+          "balance": 4280.62
+        },
+        {
+          "date": "2026-10-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -75.9,
+          "balance": 4204.72
+        },
+        {
+          "date": "2026-10-12",
+          "description": "PIONEER FUEL",
+          "amount": -44.33,
+          "balance": 4160.39
+        },
+        {
+          "date": "2026-10-13",
+          "description": "PIONEER FUEL",
+          "amount": -60.12,
+          "balance": 4100.27
+        },
+        {
+          "date": "2026-10-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -76.42,
+          "balance": 4023.85
+        },
+        {
+          "date": "2026-10-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -65.26,
+          "balance": 3958.59
+        },
+        {
+          "date": "2026-10-17",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -15.33,
+          "balance": 3943.26
+        },
+        {
+          "date": "2026-10-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -65.89,
+          "balance": 3877.37
+        },
+        {
+          "date": "2026-10-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -131.37,
+          "balance": 3746.0
+        },
+        {
+          "date": "2026-10-25",
+          "description": "FRESHWAY FOODS",
+          "amount": -95.86,
+          "balance": 3650.14
+        },
+        {
+          "date": "2026-10-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 6041.45,
+          "balance": 9691.59
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2593.37,
+          "balance": 7098.22
+        },
+        {
+          "date": "2026-11-02",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -45.56,
+          "balance": 7052.66
+        },
+        {
+          "date": "2026-11-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -24.51,
+          "balance": 7028.15
+        },
+        {
+          "date": "2026-11-06",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -281.0,
+          "balance": 6747.15
+        },
+        {
+          "date": "2026-11-06",
+          "description": "GREENFIELD MARKET",
+          "amount": -121.1,
+          "balance": 6626.05
+        },
+        {
+          "date": "2026-11-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -120.84,
+          "balance": 6505.21
+        },
+        {
+          "date": "2026-11-07",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -153.0,
+          "balance": 6352.21
+        },
+        {
+          "date": "2026-11-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -85.78,
+          "balance": 6266.43
+        },
+        {
+          "date": "2026-11-12",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -291.15,
+          "balance": 5975.28
+        },
+        {
+          "date": "2026-11-14",
+          "description": "PIONEER FUEL",
+          "amount": -49.8,
+          "balance": 5925.48
+        },
+        {
+          "date": "2026-11-14",
+          "description": "PIONEER FUEL",
+          "amount": -48.1,
+          "balance": 5877.38
+        },
+        {
+          "date": "2026-11-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -64.1,
+          "balance": 5813.28
+        },
+        {
+          "date": "2026-11-17",
+          "description": "GREENFIELD MARKET",
+          "amount": -155.81,
+          "balance": 5657.47
+        },
+        {
+          "date": "2026-11-18",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -73.54,
+          "balance": 5583.93
+        },
+        {
+          "date": "2026-11-20",
+          "description": "PIONEER FUEL",
+          "amount": -63.6,
+          "balance": 5520.33
+        },
+        {
+          "date": "2026-11-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -93.89,
+          "balance": 5426.44
+        },
+        {
+          "date": "2026-11-23",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -87.85,
+          "balance": 5338.59
+        },
+        {
+          "date": "2026-11-24",
+          "description": "PIONEER FUEL",
+          "amount": -63.45,
+          "balance": 5275.14
+        },
+        {
+          "date": "2026-11-24",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -11.13,
+          "balance": 5264.01
+        },
+        {
+          "date": "2026-11-28",
+          "description": "BRIGHTLINE SOFTWARE PAYROLL",
+          "amount": 6041.45,
+          "balance": 11305.46
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "PATEL, AISHA",
+      "report_date": "2026-11-30",
+      "credit_score": 746,
+      "tradelines": [
+        {
+          "lender": "Crestline Bank Card",
+          "account_type": "Credit Card",
+          "balance": 3638.08,
+          "monthly_payment": 153.0
+        },
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 27851.53,
+          "monthly_payment": 281.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "SALARY_MISMATCH"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 12509.63,
+      "existing_monthly_debt": 434.0,
+      "proposed_monthly_payment": 629.99,
+      "apr": 0.075,
+      "dti": 0.0851,
+      "credit_score": 746
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

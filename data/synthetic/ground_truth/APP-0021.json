@@ -1,0 +1,513 @@
+{
+  "application_id": "APP-0021",
+  "scenario": "borderline_dti",
+  "scenario_description": "DTI between 36% and 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0021",
+      "full_name": "Marcus Mitchell",
+      "address": "1706 Meadowbrook Drive, Plano, TX 75066",
+      "employer": "Cobalt Manufacturing",
+      "stated_annual_income": 48300.0,
+      "loan_amount": 24500.0,
+      "term_months": 60,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-10-06"
+    },
+    "id_card": {
+      "full_name": "MARCUS MITCHELL",
+      "dob": "1972-10-19",
+      "address": "1706 Meadowbrook Dr, Plano, TX 75066",
+      "id_number": "ID-12967318",
+      "issue_date": "2022-01-24",
+      "expiry_date": "2029-04-03"
+    },
+    "payslip": {
+      "employer": "Cobalt Manufacturing",
+      "employee_name": "Marcus Mitchell",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 4025.0,
+      "total_deductions": 1037.21,
+      "net_pay": 2987.79,
+      "ytd_gross": 36225.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "MARCUS MITCHELL",
+      "address": "1706 MEADOWBROOK DR, PLANO, TX 75066",
+      "account_last4": "6543",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 7918.86,
+      "closing_balance": 8421.38,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -786.4,
+          "balance": 7132.46
+        },
+        {
+          "date": "2026-07-02",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -290.0,
+          "balance": 6842.46
+        },
+        {
+          "date": "2026-07-02",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -66.98,
+          "balance": 6775.48
+        },
+        {
+          "date": "2026-07-02",
+          "description": "BLUE HERON CAFE",
+          "amount": -16.72,
+          "balance": 6758.76
+        },
+        {
+          "date": "2026-07-03",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -319.0,
+          "balance": 6439.76
+        },
+        {
+          "date": "2026-07-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -208.9,
+          "balance": 6230.86
+        },
+        {
+          "date": "2026-07-06",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.2,
+          "balance": 6225.66
+        },
+        {
+          "date": "2026-07-08",
+          "description": "SMOKEHOUSE 17",
+          "amount": -12.33,
+          "balance": 6213.33
+        },
+        {
+          "date": "2026-07-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -55.75,
+          "balance": 6157.58
+        },
+        {
+          "date": "2026-07-12",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -352.0,
+          "balance": 5805.58
+        },
+        {
+          "date": "2026-07-12",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -27.77,
+          "balance": 5777.81
+        },
+        {
+          "date": "2026-07-13",
+          "description": "GREENFIELD MARKET",
+          "amount": -29.73,
+          "balance": 5748.08
+        },
+        {
+          "date": "2026-07-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -79.75,
+          "balance": 5668.33
+        },
+        {
+          "date": "2026-07-14",
+          "description": "PIONEER FUEL",
+          "amount": -22.07,
+          "balance": 5646.26
+        },
+        {
+          "date": "2026-07-15",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -18.77,
+          "balance": 5627.49
+        },
+        {
+          "date": "2026-07-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -82.82,
+          "balance": 5544.67
+        },
+        {
+          "date": "2026-07-20",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -242.0,
+          "balance": 5302.67
+        },
+        {
+          "date": "2026-07-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -48.09,
+          "balance": 5254.58
+        },
+        {
+          "date": "2026-07-21",
+          "description": "PIONEER FUEL",
+          "amount": -24.66,
+          "balance": 5229.92
+        },
+        {
+          "date": "2026-07-23",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -394.02,
+          "balance": 4835.9
+        },
+        {
+          "date": "2026-07-28",
+          "description": "COBALT MANUFACTURING PAYROLL",
+          "amount": 2987.79,
+          "balance": 7823.69
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -786.4,
+          "balance": 7037.29
+        },
+        {
+          "date": "2026-08-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -39.79,
+          "balance": 6997.5
+        },
+        {
+          "date": "2026-08-05",
+          "description": "SMOKEHOUSE 17",
+          "amount": -33.63,
+          "balance": 6963.87
+        },
+        {
+          "date": "2026-08-05",
+          "description": "ROADRUNNER GAS",
+          "amount": -22.03,
+          "balance": 6941.84
+        },
+        {
+          "date": "2026-08-06",
+          "description": "BLUE HERON CAFE",
+          "amount": -19.2,
+          "balance": 6922.64
+        },
+        {
+          "date": "2026-08-09",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.19,
+          "balance": 6914.45
+        },
+        {
+          "date": "2026-08-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -63.6,
+          "balance": 6850.85
+        },
+        {
+          "date": "2026-08-10",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -352.0,
+          "balance": 6498.85
+        },
+        {
+          "date": "2026-08-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -121.52,
+          "balance": 6377.33
+        },
+        {
+          "date": "2026-08-11",
+          "description": "SMOKEHOUSE 17",
+          "amount": -10.66,
+          "balance": 6366.67
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -68.19,
+          "balance": 6298.48
+        },
+        {
+          "date": "2026-08-15",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -242.0,
+          "balance": 6056.48
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -11.38,
+          "balance": 6045.1
+        },
+        {
+          "date": "2026-08-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -78.96,
+          "balance": 5966.14
+        },
+        {
+          "date": "2026-08-16",
+          "description": "PIONEER FUEL",
+          "amount": -32.5,
+          "balance": 5933.64
+        },
+        {
+          "date": "2026-08-17",
+          "description": "FRESHWAY FOODS",
+          "amount": -42.22,
+          "balance": 5891.42
+        },
+        {
+          "date": "2026-08-18",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -290.0,
+          "balance": 5601.42
+        },
+        {
+          "date": "2026-08-19",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -319.0,
+          "balance": 5282.42
+        },
+        {
+          "date": "2026-08-22",
+          "description": "FRESHWAY FOODS",
+          "amount": -109.43,
+          "balance": 5172.99
+        },
+        {
+          "date": "2026-08-23",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -9.08,
+          "balance": 5163.91
+        },
+        {
+          "date": "2026-08-27",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -29.16,
+          "balance": 5134.75
+        },
+        {
+          "date": "2026-08-28",
+          "description": "COBALT MANUFACTURING PAYROLL",
+          "amount": 2987.79,
+          "balance": 8122.54
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -786.4,
+          "balance": 7336.14
+        },
+        {
+          "date": "2026-09-02",
+          "description": "FRESHWAY FOODS",
+          "amount": -42.27,
+          "balance": 7293.87
+        },
+        {
+          "date": "2026-09-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.04,
+          "balance": 7285.83
+        },
+        {
+          "date": "2026-09-07",
+          "description": "PIONEER FUEL",
+          "amount": -26.41,
+          "balance": 7259.42
+        },
+        {
+          "date": "2026-09-08",
+          "description": "ROADRUNNER GAS",
+          "amount": -15.61,
+          "balance": 7243.81
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -82.41,
+          "balance": 7161.4
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PIONEER FUEL",
+          "amount": -20.44,
+          "balance": 7140.96
+        },
+        {
+          "date": "2026-09-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -183.04,
+          "balance": 6957.92
+        },
+        {
+          "date": "2026-09-10",
+          "description": "BLUE HERON CAFE",
+          "amount": -22.68,
+          "balance": 6935.24
+        },
+        {
+          "date": "2026-09-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -36.24,
+          "balance": 6899.0
+        },
+        {
+          "date": "2026-09-15",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.8,
+          "balance": 6881.2
+        },
+        {
+          "date": "2026-09-16",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -319.0,
+          "balance": 6562.2
+        },
+        {
+          "date": "2026-09-16",
+          "description": "FRESHWAY FOODS",
+          "amount": -46.25,
+          "balance": 6515.95
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -290.0,
+          "balance": 6225.95
+        },
+        {
+          "date": "2026-09-17",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -20.31,
+          "balance": 6205.64
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -78.7,
+          "balance": 6126.94
+        },
+        {
+          "date": "2026-09-18",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -242.0,
+          "balance": 5884.94
+        },
+        {
+          "date": "2026-09-18",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -352.0,
+          "balance": 5532.94
+        },
+        {
+          "date": "2026-09-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -51.62,
+          "balance": 5481.32
+        },
+        {
+          "date": "2026-09-23",
+          "description": "ROADRUNNER GAS",
+          "amount": -19.83,
+          "balance": 5461.49
+        },
+        {
+          "date": "2026-09-26",
+          "description": "BLUE HERON CAFE",
+          "amount": -27.9,
+          "balance": 5433.59
+        },
+        {
+          "date": "2026-09-28",
+          "description": "COBALT MANUFACTURING PAYROLL",
+          "amount": 2987.79,
+          "balance": 8421.38
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "MITCHELL, MARCUS",
+      "report_date": "2026-09-27",
+      "credit_score": 773,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 7900.26,
+          "monthly_payment": 242.0
+        },
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 32097.19,
+          "monthly_payment": 319.0
+        },
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 3766.06,
+          "monthly_payment": 352.0
+        },
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 9742.75,
+          "monthly_payment": 290.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [],
+    "reasons": [
+      "DTI_BORDERLINE"
+    ],
+    "metrics": {
+      "gross_monthly_income": 4025.0,
+      "existing_monthly_debt": 1203.0,
+      "proposed_monthly_payment": 490.93,
+      "apr": 0.075,
+      "dti": 0.4209,
+      "credit_score": 773
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

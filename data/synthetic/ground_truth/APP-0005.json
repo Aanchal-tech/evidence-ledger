@@ -1,0 +1,485 @@
+{
+  "application_id": "APP-0005",
+  "scenario": "fraud_salary_mismatch",
+  "scenario_description": "Payslip pay inflated 25-60% vs. bank payroll deposits",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0005",
+      "full_name": "Grace J. Patel",
+      "address": "7445 Sunset Drive, Irving, TX 75024",
+      "employer": "Quartz Health Partners",
+      "stated_annual_income": 77599.08,
+      "loan_amount": 23500.0,
+      "term_months": 60,
+      "purpose": "Medical expenses",
+      "application_date": "2026-10-08"
+    },
+    "id_card": {
+      "full_name": "PATEL, GRACE J",
+      "dob": "1981-06-13",
+      "address": "7445 Sunset Dr, Irving, TX 75024",
+      "id_number": "ID-28805498",
+      "issue_date": "2025-01-26",
+      "expiry_date": "2030-10-27"
+    },
+    "payslip": {
+      "employer": "Quartz Health Partners",
+      "employee_name": "Grace J. Patel",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 6466.59,
+      "total_deductions": 1971.04,
+      "net_pay": 4495.55,
+      "ytd_gross": 58199.3
+    },
+    "bank_statement": {
+      "bank_name": "Beacon Federal Bank",
+      "account_holder_name": "GRACE J PATEL",
+      "address": "7445 SUNSET DR, IRVING, TX 75024",
+      "account_last4": "8559",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 3542.21,
+      "closing_balance": 3852.5,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1308.35,
+          "balance": 2233.86
+        },
+        {
+          "date": "2026-07-05",
+          "description": "PIONEER FUEL",
+          "amount": -42.39,
+          "balance": 2191.47
+        },
+        {
+          "date": "2026-07-05",
+          "description": "PIONEER FUEL",
+          "amount": -38.17,
+          "balance": 2153.3
+        },
+        {
+          "date": "2026-07-06",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -234.0,
+          "balance": 1919.3
+        },
+        {
+          "date": "2026-07-06",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -184.0,
+          "balance": 1735.3
+        },
+        {
+          "date": "2026-07-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -59.8,
+          "balance": 1675.5
+        },
+        {
+          "date": "2026-07-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -158.61,
+          "balance": 1516.89
+        },
+        {
+          "date": "2026-07-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -45.75,
+          "balance": 1471.14
+        },
+        {
+          "date": "2026-07-12",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -314.76,
+          "balance": 1156.38
+        },
+        {
+          "date": "2026-07-13",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -227.0,
+          "balance": 929.38
+        },
+        {
+          "date": "2026-07-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -107.91,
+          "balance": 821.47
+        },
+        {
+          "date": "2026-07-15",
+          "description": "GREENFIELD MARKET",
+          "amount": -107.18,
+          "balance": 714.29
+        },
+        {
+          "date": "2026-07-16",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.94,
+          "balance": 705.35
+        },
+        {
+          "date": "2026-07-19",
+          "description": "BLUE HERON CAFE",
+          "amount": -20.67,
+          "balance": 684.68
+        },
+        {
+          "date": "2026-07-20",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -153.17,
+          "balance": 531.51
+        },
+        {
+          "date": "2026-07-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -23.19,
+          "balance": 508.32
+        },
+        {
+          "date": "2026-07-22",
+          "description": "SMOKEHOUSE 17",
+          "amount": -31.27,
+          "balance": 477.05
+        },
+        {
+          "date": "2026-07-24",
+          "description": "GREENFIELD MARKET",
+          "amount": -151.98,
+          "balance": 325.07
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3250.04,
+          "balance": 3575.11
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1308.35,
+          "balance": 2266.76
+        },
+        {
+          "date": "2026-08-04",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -227.0,
+          "balance": 2039.76
+        },
+        {
+          "date": "2026-08-06",
+          "description": "BLUE HERON CAFE",
+          "amount": -37.17,
+          "balance": 2002.59
+        },
+        {
+          "date": "2026-08-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -100.26,
+          "balance": 1902.33
+        },
+        {
+          "date": "2026-08-08",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -47.48,
+          "balance": 1854.85
+        },
+        {
+          "date": "2026-08-08",
+          "description": "ROADRUNNER GAS",
+          "amount": -45.76,
+          "balance": 1809.09
+        },
+        {
+          "date": "2026-08-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -91.81,
+          "balance": 1717.28
+        },
+        {
+          "date": "2026-08-09",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -234.0,
+          "balance": 1483.28
+        },
+        {
+          "date": "2026-08-09",
+          "description": "GREENFIELD MARKET",
+          "amount": -87.74,
+          "balance": 1395.54
+        },
+        {
+          "date": "2026-08-11",
+          "description": "BLUE HERON CAFE",
+          "amount": -53.09,
+          "balance": 1342.45
+        },
+        {
+          "date": "2026-08-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -86.73,
+          "balance": 1255.72
+        },
+        {
+          "date": "2026-08-12",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -111.41,
+          "balance": 1144.31
+        },
+        {
+          "date": "2026-08-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -75.52,
+          "balance": 1068.79
+        },
+        {
+          "date": "2026-08-14",
+          "description": "ROADRUNNER GAS",
+          "amount": -35.78,
+          "balance": 1033.01
+        },
+        {
+          "date": "2026-08-15",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -388.41,
+          "balance": 644.6
+        },
+        {
+          "date": "2026-08-17",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -53.33,
+          "balance": 591.27
+        },
+        {
+          "date": "2026-08-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -13.63,
+          "balance": 577.64
+        },
+        {
+          "date": "2026-08-19",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -184.0,
+          "balance": 393.64
+        },
+        {
+          "date": "2026-08-20",
+          "description": "PIONEER FUEL",
+          "amount": -30.65,
+          "balance": 362.99
+        },
+        {
+          "date": "2026-08-21",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -7.27,
+          "balance": 355.72
+        },
+        {
+          "date": "2026-08-23",
+          "description": "PIONEER FUEL",
+          "amount": -42.9,
+          "balance": 312.82
+        },
+        {
+          "date": "2026-08-25",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -51.07,
+          "balance": 261.75
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3250.04,
+          "balance": 3511.79
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1308.35,
+          "balance": 2203.44
+        },
+        {
+          "date": "2026-09-04",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -184.0,
+          "balance": 2019.44
+        },
+        {
+          "date": "2026-09-05",
+          "description": "GREENFIELD MARKET",
+          "amount": -55.85,
+          "balance": 1963.59
+        },
+        {
+          "date": "2026-09-06",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -234.0,
+          "balance": 1729.59
+        },
+        {
+          "date": "2026-09-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.3,
+          "balance": 1721.29
+        },
+        {
+          "date": "2026-09-07",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -227.0,
+          "balance": 1494.29
+        },
+        {
+          "date": "2026-09-08",
+          "description": "SMOKEHOUSE 17",
+          "amount": -49.45,
+          "balance": 1444.84
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -60.13,
+          "balance": 1384.71
+        },
+        {
+          "date": "2026-09-09",
+          "description": "GREENFIELD MARKET",
+          "amount": -129.5,
+          "balance": 1255.21
+        },
+        {
+          "date": "2026-09-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -49.13,
+          "balance": 1206.08
+        },
+        {
+          "date": "2026-09-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -216.61,
+          "balance": 989.47
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -51.56,
+          "balance": 937.91
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -42.06,
+          "balance": 895.85
+        },
+        {
+          "date": "2026-09-16",
+          "description": "BLUE HERON CAFE",
+          "amount": -24.27,
+          "balance": 871.58
+        },
+        {
+          "date": "2026-09-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -45.98,
+          "balance": 825.6
+        },
+        {
+          "date": "2026-09-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -55.22,
+          "balance": 770.38
+        },
+        {
+          "date": "2026-09-27",
+          "description": "GREENFIELD MARKET",
+          "amount": -137.01,
+          "balance": 633.37
+        },
+        {
+          "date": "2026-09-27",
+          "description": "PIONEER FUEL",
+          "amount": -30.91,
+          "balance": 602.46
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP QUARTZ HEALTH PARTNERS",
+          "amount": 3250.04,
+          "balance": 3852.5
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "PATEL, GRACE J",
+      "report_date": "2026-10-01",
+      "credit_score": 779,
+      "tradelines": [
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 5302.69,
+          "monthly_payment": 227.0
+        },
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 8776.82,
+          "monthly_payment": 234.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 1976.99,
+          "monthly_payment": 184.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "SALARY_MISMATCH"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 6466.59,
+      "existing_monthly_debt": 645.0,
+      "proposed_monthly_payment": 470.89,
+      "apr": 0.075,
+      "dti": 0.1726,
+      "credit_score": 779
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

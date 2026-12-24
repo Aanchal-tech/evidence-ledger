@@ -1,0 +1,451 @@
+{
+  "application_id": "APP-0002",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0002",
+      "full_name": "Ananya A. Turner",
+      "address": "8379 Meadowbrook Lane, Garland, TX 75077",
+      "employer": "Lumen Education Services",
+      "stated_annual_income": 63900.0,
+      "loan_amount": 16500.0,
+      "term_months": 36,
+      "purpose": "Education",
+      "application_date": "2026-11-26"
+    },
+    "id_card": {
+      "full_name": "ANANYA A TURNER",
+      "dob": "1973-08-08",
+      "address": "8379 Meadowbrook Ln, Garland, TX 75077",
+      "id_number": "ID-16100888",
+      "issue_date": "2021-12-08",
+      "expiry_date": "2027-08-25"
+    },
+    "payslip": {
+      "employer": "Lumen Education Services",
+      "employee_name": "Ananya Turner",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 5325.0,
+      "total_deductions": 1346.35,
+      "net_pay": 3978.65,
+      "ytd_gross": 53250.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "ANANYA TURNER",
+      "address": "8379 MEADOWBROOK LN, GARLAND, TX 75077",
+      "account_last4": "0158",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 3777.19,
+      "closing_balance": 4775.14,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1382.31,
+          "balance": 2394.88
+        },
+        {
+          "date": "2026-08-02",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -626.0,
+          "balance": 1768.88
+        },
+        {
+          "date": "2026-08-03",
+          "description": "PIONEER FUEL",
+          "amount": -30.56,
+          "balance": 1738.32
+        },
+        {
+          "date": "2026-08-03",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -17.64,
+          "balance": 1720.68
+        },
+        {
+          "date": "2026-08-06",
+          "description": "BLUE HERON CAFE",
+          "amount": -68.1,
+          "balance": 1652.58
+        },
+        {
+          "date": "2026-08-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -51.12,
+          "balance": 1601.46
+        },
+        {
+          "date": "2026-08-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -201.69,
+          "balance": 1399.77
+        },
+        {
+          "date": "2026-08-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -91.66,
+          "balance": 1308.11
+        },
+        {
+          "date": "2026-08-13",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -11.43,
+          "balance": 1296.68
+        },
+        {
+          "date": "2026-08-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -70.34,
+          "balance": 1226.34
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -474.0,
+          "balance": 752.34
+        },
+        {
+          "date": "2026-08-16",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -134.67,
+          "balance": 617.67
+        },
+        {
+          "date": "2026-08-17",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -115.17,
+          "balance": 502.5
+        },
+        {
+          "date": "2026-08-19",
+          "description": "SMOKEHOUSE 17",
+          "amount": -47.92,
+          "balance": 454.58
+        },
+        {
+          "date": "2026-08-19",
+          "description": "PIONEER FUEL",
+          "amount": -55.47,
+          "balance": 399.11
+        },
+        {
+          "date": "2026-08-24",
+          "description": "ROADRUNNER GAS",
+          "amount": -50.5,
+          "balance": 348.61
+        },
+        {
+          "date": "2026-08-26",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -144.13,
+          "balance": 204.48
+        },
+        {
+          "date": "2026-08-27",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -54.48,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-08-28",
+          "description": "LUMEN EDUCATION SERVICES PAYROLL",
+          "amount": 3978.65,
+          "balance": 4128.65
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1382.31,
+          "balance": 2746.34
+        },
+        {
+          "date": "2026-09-03",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -626.0,
+          "balance": 2120.34
+        },
+        {
+          "date": "2026-09-05",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -474.0,
+          "balance": 1646.34
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -60.03,
+          "balance": 1586.31
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -48.02,
+          "balance": 1538.29
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -156.38,
+          "balance": 1381.91
+        },
+        {
+          "date": "2026-09-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -177.12,
+          "balance": 1204.79
+        },
+        {
+          "date": "2026-09-12",
+          "description": "BLUE HERON CAFE",
+          "amount": -59.71,
+          "balance": 1145.08
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -69.8,
+          "balance": 1075.28
+        },
+        {
+          "date": "2026-09-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -54.97,
+          "balance": 1020.31
+        },
+        {
+          "date": "2026-09-15",
+          "description": "PIONEER FUEL",
+          "amount": -54.61,
+          "balance": 965.7
+        },
+        {
+          "date": "2026-09-18",
+          "description": "PIONEER FUEL",
+          "amount": -58.95,
+          "balance": 906.75
+        },
+        {
+          "date": "2026-09-19",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -10.2,
+          "balance": 896.55
+        },
+        {
+          "date": "2026-09-22",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -119.74,
+          "balance": 776.81
+        },
+        {
+          "date": "2026-09-26",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -92.91,
+          "balance": 683.9
+        },
+        {
+          "date": "2026-09-28",
+          "description": "LUMEN EDUCATION SERVICES PAYROLL",
+          "amount": 3978.65,
+          "balance": 4662.55
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1382.31,
+          "balance": 3280.24
+        },
+        {
+          "date": "2026-10-02",
+          "description": "SMOKEHOUSE 17",
+          "amount": -52.02,
+          "balance": 3228.22
+        },
+        {
+          "date": "2026-10-02",
+          "description": "ROADRUNNER GAS",
+          "amount": -50.83,
+          "balance": 3177.39
+        },
+        {
+          "date": "2026-10-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -161.74,
+          "balance": 3015.65
+        },
+        {
+          "date": "2026-10-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -80.04,
+          "balance": 2935.61
+        },
+        {
+          "date": "2026-10-11",
+          "description": "FRESHWAY FOODS",
+          "amount": -106.49,
+          "balance": 2829.12
+        },
+        {
+          "date": "2026-10-12",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.93,
+          "balance": 2793.19
+        },
+        {
+          "date": "2026-10-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -80.74,
+          "balance": 2712.45
+        },
+        {
+          "date": "2026-10-13",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -626.0,
+          "balance": 2086.45
+        },
+        {
+          "date": "2026-10-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -89.09,
+          "balance": 1997.36
+        },
+        {
+          "date": "2026-10-14",
+          "description": "PIONEER FUEL",
+          "amount": -41.95,
+          "balance": 1955.41
+        },
+        {
+          "date": "2026-10-15",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -474.0,
+          "balance": 1481.41
+        },
+        {
+          "date": "2026-10-18",
+          "description": "BLUE HERON CAFE",
+          "amount": -18.37,
+          "balance": 1463.04
+        },
+        {
+          "date": "2026-10-18",
+          "description": "PIONEER FUEL",
+          "amount": -32.69,
+          "balance": 1430.35
+        },
+        {
+          "date": "2026-10-19",
+          "description": "SMOKEHOUSE 17",
+          "amount": -53.01,
+          "balance": 1377.34
+        },
+        {
+          "date": "2026-10-19",
+          "description": "PIONEER FUEL",
+          "amount": -46.36,
+          "balance": 1330.98
+        },
+        {
+          "date": "2026-10-21",
+          "description": "GREENFIELD MARKET",
+          "amount": -102.28,
+          "balance": 1228.7
+        },
+        {
+          "date": "2026-10-22",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -285.35,
+          "balance": 943.35
+        },
+        {
+          "date": "2026-10-23",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -16.5,
+          "balance": 926.85
+        },
+        {
+          "date": "2026-10-24",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -7.0,
+          "balance": 919.85
+        },
+        {
+          "date": "2026-10-25",
+          "description": "GREENFIELD MARKET",
+          "amount": -123.36,
+          "balance": 796.49
+        },
+        {
+          "date": "2026-10-28",
+          "description": "LUMEN EDUCATION SERVICES PAYROLL",
+          "amount": 3978.65,
+          "balance": 4775.14
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "TURNER, ANANYA A",
+      "report_date": "2026-11-21",
+      "credit_score": 758,
+      "tradelines": [
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 24262.06,
+          "monthly_payment": 626.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 8652.98,
+          "monthly_payment": 474.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 5325.0,
+      "existing_monthly_debt": 1100.0,
+      "proposed_monthly_payment": 513.25,
+      "apr": 0.075,
+      "dti": 0.303,
+      "credit_score": 758
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

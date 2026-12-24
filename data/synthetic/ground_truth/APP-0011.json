@@ -1,0 +1,465 @@
+{
+  "application_id": "APP-0011",
+  "scenario": "borderline_credit",
+  "scenario_description": "Credit score 580-639",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0011",
+      "full_name": "Fatima D. Alvarez",
+      "address": "2520 Oak Hollow Street, Irving, TX 75019",
+      "employer": "Harborview Insurance",
+      "stated_annual_income": 112800.0,
+      "loan_amount": 6500.0,
+      "term_months": 24,
+      "purpose": "Debt consolidation",
+      "application_date": "2026-11-05"
+    },
+    "id_card": {
+      "full_name": "FATIMA D ALVAREZ",
+      "dob": "2003-11-15",
+      "address": "2520 Oak Hollow Street, Irving, TX 75019",
+      "id_number": "ID-58851996",
+      "issue_date": "2022-06-11",
+      "expiry_date": "2029-11-12"
+    },
+    "payslip": {
+      "employer": "Harborview Insurance",
+      "employee_name": "Fatima D. Alvarez",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 9400.0,
+      "total_deductions": 2990.63,
+      "net_pay": 6409.37,
+      "ytd_gross": 94000.0
+    },
+    "bank_statement": {
+      "bank_name": "Lone Oak Credit Union",
+      "account_holder_name": "FATIMA ALVAREZ",
+      "address": "2520 OAK HOLLOW ST, IRVING, TX 75019",
+      "account_last4": "2353",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 4655.87,
+      "closing_balance": 10521.72,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2279.62,
+          "balance": 2376.25
+        },
+        {
+          "date": "2026-08-02",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -64.35,
+          "balance": 2311.9
+        },
+        {
+          "date": "2026-08-02",
+          "description": "ROADRUNNER GAS",
+          "amount": -59.13,
+          "balance": 2252.77
+        },
+        {
+          "date": "2026-08-04",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -274.0,
+          "balance": 1978.77
+        },
+        {
+          "date": "2026-08-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -58.16,
+          "balance": 1920.61
+        },
+        {
+          "date": "2026-08-05",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -635.0,
+          "balance": 1285.61
+        },
+        {
+          "date": "2026-08-05",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -55.64,
+          "balance": 1229.97
+        },
+        {
+          "date": "2026-08-05",
+          "description": "ROADRUNNER GAS",
+          "amount": -59.87,
+          "balance": 1170.1
+        },
+        {
+          "date": "2026-08-06",
+          "description": "FRESHWAY FOODS",
+          "amount": -72.55,
+          "balance": 1097.55
+        },
+        {
+          "date": "2026-08-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -132.47,
+          "balance": 965.08
+        },
+        {
+          "date": "2026-08-11",
+          "description": "SMOKEHOUSE 17",
+          "amount": -68.41,
+          "balance": 896.67
+        },
+        {
+          "date": "2026-08-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -69.18,
+          "balance": 827.49
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -11.34,
+          "balance": 816.15
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -49.41,
+          "balance": 766.74
+        },
+        {
+          "date": "2026-08-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -129.49,
+          "balance": 637.25
+        },
+        {
+          "date": "2026-08-18",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -325.0,
+          "balance": 312.25
+        },
+        {
+          "date": "2026-08-27",
+          "description": "FRESHWAY FOODS",
+          "amount": -151.28,
+          "balance": 160.97
+        },
+        {
+          "date": "2026-08-27",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -10.97,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-08-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 6409.37,
+          "balance": 6559.37
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2279.62,
+          "balance": 4279.75
+        },
+        {
+          "date": "2026-09-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -151.25,
+          "balance": 4128.5
+        },
+        {
+          "date": "2026-09-05",
+          "description": "GREENFIELD MARKET",
+          "amount": -48.19,
+          "balance": 4080.31
+        },
+        {
+          "date": "2026-09-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.4,
+          "balance": 4046.91
+        },
+        {
+          "date": "2026-09-07",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -635.0,
+          "balance": 3411.91
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -52.11,
+          "balance": 3359.8
+        },
+        {
+          "date": "2026-09-14",
+          "description": "ROADRUNNER GAS",
+          "amount": -58.14,
+          "balance": 3301.66
+        },
+        {
+          "date": "2026-09-14",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.96,
+          "balance": 3281.7
+        },
+        {
+          "date": "2026-09-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -80.0,
+          "balance": 3201.7
+        },
+        {
+          "date": "2026-09-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -66.0,
+          "balance": 3135.7
+        },
+        {
+          "date": "2026-09-18",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -130.36,
+          "balance": 3005.34
+        },
+        {
+          "date": "2026-09-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -86.12,
+          "balance": 2919.22
+        },
+        {
+          "date": "2026-09-20",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -274.0,
+          "balance": 2645.22
+        },
+        {
+          "date": "2026-09-20",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -325.0,
+          "balance": 2320.22
+        },
+        {
+          "date": "2026-09-20",
+          "description": "BLUE HERON CAFE",
+          "amount": -57.39,
+          "balance": 2262.83
+        },
+        {
+          "date": "2026-09-23",
+          "description": "FRESHWAY FOODS",
+          "amount": -63.75,
+          "balance": 2199.08
+        },
+        {
+          "date": "2026-09-23",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -55.55,
+          "balance": 2143.53
+        },
+        {
+          "date": "2026-09-27",
+          "description": "GREENFIELD MARKET",
+          "amount": -106.15,
+          "balance": 2037.38
+        },
+        {
+          "date": "2026-09-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 6409.37,
+          "balance": 8446.75
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -2279.62,
+          "balance": 6167.13
+        },
+        {
+          "date": "2026-10-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -117.58,
+          "balance": 6049.55
+        },
+        {
+          "date": "2026-10-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -18.84,
+          "balance": 6030.71
+        },
+        {
+          "date": "2026-10-04",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -325.0,
+          "balance": 5705.71
+        },
+        {
+          "date": "2026-10-06",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -635.0,
+          "balance": 5070.71
+        },
+        {
+          "date": "2026-10-06",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -14.27,
+          "balance": 5056.44
+        },
+        {
+          "date": "2026-10-08",
+          "description": "FRESHWAY FOODS",
+          "amount": -75.87,
+          "balance": 4980.57
+        },
+        {
+          "date": "2026-10-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -164.98,
+          "balance": 4815.59
+        },
+        {
+          "date": "2026-10-10",
+          "description": "BLUE HERON CAFE",
+          "amount": -32.21,
+          "balance": 4783.38
+        },
+        {
+          "date": "2026-10-10",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -19.22,
+          "balance": 4764.16
+        },
+        {
+          "date": "2026-10-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -56.15,
+          "balance": 4708.01
+        },
+        {
+          "date": "2026-10-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -47.05,
+          "balance": 4660.96
+        },
+        {
+          "date": "2026-10-17",
+          "description": "BLUE HERON CAFE",
+          "amount": -42.41,
+          "balance": 4618.55
+        },
+        {
+          "date": "2026-10-18",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -274.0,
+          "balance": 4344.55
+        },
+        {
+          "date": "2026-10-19",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -39.47,
+          "balance": 4305.08
+        },
+        {
+          "date": "2026-10-19",
+          "description": "PIONEER FUEL",
+          "amount": -34.82,
+          "balance": 4270.26
+        },
+        {
+          "date": "2026-10-21",
+          "description": "PIONEER FUEL",
+          "amount": -53.21,
+          "balance": 4217.05
+        },
+        {
+          "date": "2026-10-23",
+          "description": "FRESHWAY FOODS",
+          "amount": -86.35,
+          "balance": 4130.7
+        },
+        {
+          "date": "2026-10-24",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -18.35,
+          "balance": 4112.35
+        },
+        {
+          "date": "2026-10-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 6409.37,
+          "balance": 10521.72
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "ALVAREZ, FATIMA D",
+      "report_date": "2026-11-02",
+      "credit_score": 598,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 9672.19,
+          "monthly_payment": 274.0
+        },
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 7921.33,
+          "monthly_payment": 325.0
+        },
+        {
+          "lender": "Bluepeak Rewards Card",
+          "account_type": "Credit Card",
+          "balance": 19912.95,
+          "monthly_payment": 635.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [],
+    "reasons": [
+      "CREDIT_SCORE_BORDERLINE"
+    ],
+    "metrics": {
+      "gross_monthly_income": 9400.0,
+      "existing_monthly_debt": 1234.0,
+      "proposed_monthly_payment": 315.16,
+      "apr": 0.15,
+      "dti": 0.1648,
+      "credit_score": 598
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

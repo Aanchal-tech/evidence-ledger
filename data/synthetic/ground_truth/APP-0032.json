@@ -1,0 +1,450 @@
+{
+  "application_id": "APP-0032",
+  "scenario": "fraud_name_mismatch",
+  "scenario_description": "One document belongs to a different person",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0032",
+      "full_name": "Natalie F. Dawson",
+      "address": "1390 Willow Creek Drive, Dallas, TX 75214",
+      "employer": "Meridian Freight",
+      "stated_annual_income": 97200.0,
+      "loan_amount": 12500.0,
+      "term_months": 36,
+      "purpose": "Education",
+      "application_date": "2026-10-21"
+    },
+    "id_card": {
+      "full_name": "NATALIE F DAWSON",
+      "dob": "1975-09-10",
+      "address": "1390 Willow Creek Dr, Dallas, TX 75214",
+      "id_number": "ID-24897263",
+      "issue_date": "2023-11-29",
+      "expiry_date": "2029-06-24"
+    },
+    "payslip": {
+      "employer": "Meridian Freight",
+      "employee_name": "Victor Underwood",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 8100.0,
+      "total_deductions": 2625.35,
+      "net_pay": 5474.65,
+      "ytd_gross": 72900.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "NATALIE DAWSON",
+      "address": "1390 WILLOW CREEK DR, DALLAS, TX 75214",
+      "account_last4": "0372",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 8002.78,
+      "closing_balance": 10874.42,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1725.87,
+          "balance": 6276.91
+        },
+        {
+          "date": "2026-07-03",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1505.0,
+          "balance": 4771.91
+        },
+        {
+          "date": "2026-07-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -48.13,
+          "balance": 4723.78
+        },
+        {
+          "date": "2026-07-04",
+          "description": "SMOKEHOUSE 17",
+          "amount": -27.8,
+          "balance": 4695.98
+        },
+        {
+          "date": "2026-07-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.23,
+          "balance": 4662.75
+        },
+        {
+          "date": "2026-07-07",
+          "description": "BLUE HERON CAFE",
+          "amount": -62.94,
+          "balance": 4599.81
+        },
+        {
+          "date": "2026-07-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -191.08,
+          "balance": 4408.73
+        },
+        {
+          "date": "2026-07-12",
+          "description": "PIONEER FUEL",
+          "amount": -39.18,
+          "balance": 4369.55
+        },
+        {
+          "date": "2026-07-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -72.49,
+          "balance": 4297.06
+        },
+        {
+          "date": "2026-07-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -143.08,
+          "balance": 4153.98
+        },
+        {
+          "date": "2026-07-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -102.95,
+          "balance": 4051.03
+        },
+        {
+          "date": "2026-07-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -89.44,
+          "balance": 3961.59
+        },
+        {
+          "date": "2026-07-16",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -56.16,
+          "balance": 3905.43
+        },
+        {
+          "date": "2026-07-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -18.99,
+          "balance": 3886.44
+        },
+        {
+          "date": "2026-07-19",
+          "description": "GREENFIELD MARKET",
+          "amount": -151.78,
+          "balance": 3734.66
+        },
+        {
+          "date": "2026-07-20",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -317.0,
+          "balance": 3417.66
+        },
+        {
+          "date": "2026-07-23",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -9.66,
+          "balance": 3408.0
+        },
+        {
+          "date": "2026-07-28",
+          "description": "MERIDIAN FREIGHT PAYROLL",
+          "amount": 5474.65,
+          "balance": 8882.65
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1725.87,
+          "balance": 7156.78
+        },
+        {
+          "date": "2026-08-02",
+          "description": "GREENFIELD MARKET",
+          "amount": -114.07,
+          "balance": 7042.71
+        },
+        {
+          "date": "2026-08-02",
+          "description": "BLUE HERON CAFE",
+          "amount": -42.46,
+          "balance": 7000.25
+        },
+        {
+          "date": "2026-08-03",
+          "description": "PIONEER FUEL",
+          "amount": -63.24,
+          "balance": 6937.01
+        },
+        {
+          "date": "2026-08-03",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.54,
+          "balance": 6928.47
+        },
+        {
+          "date": "2026-08-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -103.17,
+          "balance": 6825.3
+        },
+        {
+          "date": "2026-08-05",
+          "description": "GREENFIELD MARKET",
+          "amount": -75.55,
+          "balance": 6749.75
+        },
+        {
+          "date": "2026-08-05",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.02,
+          "balance": 6737.73
+        },
+        {
+          "date": "2026-08-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -67.24,
+          "balance": 6670.49
+        },
+        {
+          "date": "2026-08-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -62.62,
+          "balance": 6607.87
+        },
+        {
+          "date": "2026-08-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -56.58,
+          "balance": 6551.29
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -84.69,
+          "balance": 6466.6
+        },
+        {
+          "date": "2026-08-15",
+          "description": "SMOKEHOUSE 17",
+          "amount": -26.08,
+          "balance": 6440.52
+        },
+        {
+          "date": "2026-08-17",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1505.0,
+          "balance": 4935.52
+        },
+        {
+          "date": "2026-08-18",
+          "description": "GREENFIELD MARKET",
+          "amount": -71.28,
+          "balance": 4864.24
+        },
+        {
+          "date": "2026-08-20",
+          "description": "ROADRUNNER GAS",
+          "amount": -56.02,
+          "balance": 4808.22
+        },
+        {
+          "date": "2026-08-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -25.16,
+          "balance": 4783.06
+        },
+        {
+          "date": "2026-08-23",
+          "description": "BLUE HERON CAFE",
+          "amount": -51.59,
+          "balance": 4731.47
+        },
+        {
+          "date": "2026-08-27",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -97.33,
+          "balance": 4634.14
+        },
+        {
+          "date": "2026-08-28",
+          "description": "MERIDIAN FREIGHT PAYROLL",
+          "amount": 5474.65,
+          "balance": 10108.79
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1725.87,
+          "balance": 8382.92
+        },
+        {
+          "date": "2026-09-03",
+          "description": "PIONEER FUEL",
+          "amount": -62.67,
+          "balance": 8320.25
+        },
+        {
+          "date": "2026-09-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -215.52,
+          "balance": 8104.73
+        },
+        {
+          "date": "2026-09-08",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -104.96,
+          "balance": 7999.77
+        },
+        {
+          "date": "2026-09-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -19.76,
+          "balance": 7980.01
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -73.36,
+          "balance": 7906.65
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -156.82,
+          "balance": 7749.83
+        },
+        {
+          "date": "2026-09-13",
+          "description": "BLUE HERON CAFE",
+          "amount": -52.16,
+          "balance": 7697.67
+        },
+        {
+          "date": "2026-09-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -79.56,
+          "balance": 7618.11
+        },
+        {
+          "date": "2026-09-14",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -342.37,
+          "balance": 7275.74
+        },
+        {
+          "date": "2026-09-15",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1505.0,
+          "balance": 5770.74
+        },
+        {
+          "date": "2026-09-15",
+          "description": "FRESHWAY FOODS",
+          "amount": -57.39,
+          "balance": 5713.35
+        },
+        {
+          "date": "2026-09-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -120.87,
+          "balance": 5592.48
+        },
+        {
+          "date": "2026-09-23",
+          "description": "PIONEER FUEL",
+          "amount": -31.71,
+          "balance": 5560.77
+        },
+        {
+          "date": "2026-09-24",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -13.88,
+          "balance": 5546.89
+        },
+        {
+          "date": "2026-09-24",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.73,
+          "balance": 5538.16
+        },
+        {
+          "date": "2026-09-25",
+          "description": "FRESHWAY FOODS",
+          "amount": -104.61,
+          "balance": 5433.55
+        },
+        {
+          "date": "2026-09-27",
+          "description": "BLUE HERON CAFE",
+          "amount": -33.78,
+          "balance": 5399.77
+        },
+        {
+          "date": "2026-09-28",
+          "description": "MERIDIAN FREIGHT PAYROLL",
+          "amount": 5474.65,
+          "balance": 10874.42
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "DAWSON, NATALIE F",
+      "report_date": "2026-10-20",
+      "credit_score": 787,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 63301.88,
+          "monthly_payment": 1505.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "NAME_MISMATCH"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 8100.0,
+      "existing_monthly_debt": 1505.0,
+      "proposed_monthly_payment": 388.83,
+      "apr": 0.075,
+      "dti": 0.2338,
+      "credit_score": 787
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    },
+    "tampered_document": "payslip"
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "application_id": "APP-0040",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0040",
+      "full_name": "Jasmine Quinn",
+      "address": "4467 Prairie Avenue, Dallas, TX 75291",
+      "employer": "Cobalt Manufacturing",
+      "stated_annual_income": 87000.0,
+      "loan_amount": 13500.0,
+      "term_months": 60,
+      "purpose": "Moving costs",
+      "application_date": "2026-11-12"
+    },
+    "id_card": {
+      "full_name": "JASMINE QUINN",
+      "dob": "1990-05-24",
+      "address": "4467 Prairie Avenue, Dallas, TX 75291",
+      "id_number": "ID-67293027",
+      "issue_date": "2021-12-31",
+      "expiry_date": "2029-02-03"
+    },
+    "payslip": {
+      "employer": "Cobalt Manufacturing",
+      "employee_name": "Jasmine Quinn",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 7250.0,
+      "total_deductions": 2196.79,
+      "net_pay": 5053.21,
+      "ytd_gross": 72500.0
+    },
+    "bank_statement": {
+      "bank_name": "Beacon Federal Bank",
+      "account_holder_name": "JASMINE QUINN",
+      "address": "4467 PRAIRIE AVENUE, DALLAS, TX 75291",
+      "account_last4": "9330",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 7336.29,
+      "closing_balance": 10171.54,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1590.01,
+          "balance": 5746.28
+        },
+        {
+          "date": "2026-08-02",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -8.38,
+          "balance": 5737.9
+        },
+        {
+          "date": "2026-08-03",
+          "description": "SMOKEHOUSE 17",
+          "amount": -41.17,
+          "balance": 5696.73
+        },
+        {
+          "date": "2026-08-05",
+          "description": "GREENFIELD MARKET",
+          "amount": -85.61,
+          "balance": 5611.12
+        },
+        {
+          "date": "2026-08-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -121.27,
+          "balance": 5489.85
+        },
+        {
+          "date": "2026-08-08",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -244.0,
+          "balance": 5245.85
+        },
+        {
+          "date": "2026-08-08",
+          "description": "GREENFIELD MARKET",
+          "amount": -122.07,
+          "balance": 5123.78
+        },
+        {
+          "date": "2026-08-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.95,
+          "balance": 5055.83
+        },
+        {
+          "date": "2026-08-12",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -246.0,
+          "balance": 4809.83
+        },
+        {
+          "date": "2026-08-12",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.47,
+          "balance": 4801.36
+        },
+        {
+          "date": "2026-08-13",
+          "description": "ROADRUNNER GAS",
+          "amount": -34.7,
+          "balance": 4766.66
+        },
+        {
+          "date": "2026-08-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -133.28,
+          "balance": 4633.38
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -106.84,
+          "balance": 4526.54
+        },
+        {
+          "date": "2026-08-16",
+          "description": "BLUE HERON CAFE",
+          "amount": -59.59,
+          "balance": 4466.95
+        },
+        {
+          "date": "2026-08-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -54.27,
+          "balance": 4412.68
+        },
+        {
+          "date": "2026-08-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -454.0,
+          "balance": 3958.68
+        },
+        {
+          "date": "2026-08-20",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -257.0,
+          "balance": 3701.68
+        },
+        {
+          "date": "2026-08-21",
+          "description": "BLUE HERON CAFE",
+          "amount": -46.62,
+          "balance": 3655.06
+        },
+        {
+          "date": "2026-08-21",
+          "description": "PIONEER FUEL",
+          "amount": -40.6,
+          "balance": 3614.46
+        },
+        {
+          "date": "2026-08-24",
+          "description": "ROADRUNNER GAS",
+          "amount": -31.65,
+          "balance": 3582.81
+        },
+        {
+          "date": "2026-08-25",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -50.95,
+          "balance": 3531.86
+        },
+        {
+          "date": "2026-08-26",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -233.41,
+          "balance": 3298.45
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP COBALT MANUFACTURING",
+          "amount": 5053.21,
+          "balance": 8351.66
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1590.01,
+          "balance": 6761.65
+        },
+        {
+          "date": "2026-09-02",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -10.65,
+          "balance": 6751.0
+        },
+        {
+          "date": "2026-09-05",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -71.48,
+          "balance": 6679.52
+        },
+        {
+          "date": "2026-09-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -101.74,
+          "balance": 6577.78
+        },
+        {
+          "date": "2026-09-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -20.4,
+          "balance": 6557.38
+        },
+        {
+          "date": "2026-09-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -63.23,
+          "balance": 6494.15
+        },
+        {
+          "date": "2026-09-10",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -454.0,
+          "balance": 6040.15
+        },
+        {
+          "date": "2026-09-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -108.0,
+          "balance": 5932.15
+        },
+        {
+          "date": "2026-09-11",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -246.0,
+          "balance": 5686.15
+        },
+        {
+          "date": "2026-09-11",
+          "description": "BLUE HERON CAFE",
+          "amount": -41.2,
+          "balance": 5644.95
+        },
+        {
+          "date": "2026-09-11",
+          "description": "BLUE HERON CAFE",
+          "amount": -67.19,
+          "balance": 5577.76
+        },
+        {
+          "date": "2026-09-15",
+          "description": "ROADRUNNER GAS",
+          "amount": -32.49,
+          "balance": 5545.27
+        },
+        {
+          "date": "2026-09-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -67.34,
+          "balance": 5477.93
+        },
+        {
+          "date": "2026-09-17",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -244.0,
+          "balance": 5233.93
+        },
+        {
+          "date": "2026-09-18",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -257.0,
+          "balance": 4976.93
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -54.39,
+          "balance": 4922.54
+        },
+        {
+          "date": "2026-09-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -156.89,
+          "balance": 4765.65
+        },
+        {
+          "date": "2026-09-24",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -35.5,
+          "balance": 4730.15
+        },
+        {
+          "date": "2026-09-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -302.05,
+          "balance": 4428.1
+        },
+        {
+          "date": "2026-09-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -12.74,
+          "balance": 4415.36
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP COBALT MANUFACTURING",
+          "amount": 5053.21,
+          "balance": 9468.57
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1590.01,
+          "balance": 7878.56
+        },
+        {
+          "date": "2026-10-06",
+          "description": "BLUE HERON CAFE",
+          "amount": -27.1,
+          "balance": 7851.46
+        },
+        {
+          "date": "2026-10-10",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -244.0,
+          "balance": 7607.46
+        },
+        {
+          "date": "2026-10-10",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -30.58,
+          "balance": 7576.88
+        },
+        {
+          "date": "2026-10-11",
+          "description": "FRESHWAY FOODS",
+          "amount": -102.0,
+          "balance": 7474.88
+        },
+        {
+          "date": "2026-10-11",
+          "description": "PIONEER FUEL",
+          "amount": -49.18,
+          "balance": 7425.7
+        },
+        {
+          "date": "2026-10-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -191.17,
+          "balance": 7234.53
+        },
+        {
+          "date": "2026-10-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -83.57,
+          "balance": 7150.96
+        },
+        {
+          "date": "2026-10-13",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -246.0,
+          "balance": 6904.96
+        },
+        {
+          "date": "2026-10-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -50.41,
+          "balance": 6854.55
+        },
+        {
+          "date": "2026-10-15",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -454.0,
+          "balance": 6400.55
+        },
+        {
+          "date": "2026-10-15",
+          "description": "ROADRUNNER GAS",
+          "amount": -46.6,
+          "balance": 6353.95
+        },
+        {
+          "date": "2026-10-16",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -257.0,
+          "balance": 6096.95
+        },
+        {
+          "date": "2026-10-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -111.18,
+          "balance": 5985.77
+        },
+        {
+          "date": "2026-10-20",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -85.47,
+          "balance": 5900.3
+        },
+        {
+          "date": "2026-10-20",
+          "description": "FRESHWAY FOODS",
+          "amount": -80.98,
+          "balance": 5819.32
+        },
+        {
+          "date": "2026-10-20",
+          "description": "PIONEER FUEL",
+          "amount": -59.65,
+          "balance": 5759.67
+        },
+        {
+          "date": "2026-10-22",
+          "description": "FRESHWAY FOODS",
+          "amount": -159.85,
+          "balance": 5599.82
+        },
+        {
+          "date": "2026-10-23",
+          "description": "SMOKEHOUSE 17",
+          "amount": -52.26,
+          "balance": 5547.56
+        },
+        {
+          "date": "2026-10-23",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -53.3,
+          "balance": 5494.26
+        },
+        {
+          "date": "2026-10-23",
+          "description": "PIONEER FUEL",
+          "amount": -55.56,
+          "balance": 5438.7
+        },
+        {
+          "date": "2026-10-26",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -259.7,
+          "balance": 5179.0
+        },
+        {
+          "date": "2026-10-27",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -45.0,
+          "balance": 5134.0
+        },
+        {
+          "date": "2026-10-27",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -15.67,
+          "balance": 5118.33
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP COBALT MANUFACTURING",
+          "amount": 5053.21,
+          "balance": 10171.54
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JASMINE QUINN",
+      "report_date": "2026-11-08",
+      "credit_score": 680,
+      "tradelines": [
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 3801.6,
+          "monthly_payment": 244.0
+        },
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 18712.83,
+          "monthly_payment": 257.0
+        },
+        {
+          "lender": "Bluepeak Rewards Card",
+          "account_type": "Credit Card",
+          "balance": 8224.38,
+          "monthly_payment": 246.0
+        },
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 16337.79,
+          "monthly_payment": 454.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 7250.0,
+      "existing_monthly_debt": 1201.0,
+      "proposed_monthly_payment": 283.53,
+      "apr": 0.095,
+      "dti": 0.2048,
+      "credit_score": 680
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

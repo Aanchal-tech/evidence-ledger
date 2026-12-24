@@ -1,0 +1,487 @@
+{
+  "application_id": "APP-0039",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0039",
+      "full_name": "James Jacobs",
+      "address": "3597 Heritage Avenue, Fort Worth, TX 76127",
+      "employer": "Ironwood Construction",
+      "stated_annual_income": 63900.0,
+      "loan_amount": 18500.0,
+      "term_months": 36,
+      "purpose": "Moving costs",
+      "application_date": "2026-11-13"
+    },
+    "id_card": {
+      "full_name": "JACOBS, JAMES",
+      "dob": "1968-05-06",
+      "address": "3597 Heritage Avenue, Fort Worth, TX 76127",
+      "id_number": "ID-30289243",
+      "issue_date": "2027-08-01",
+      "expiry_date": "2032-04-27"
+    },
+    "payslip": {
+      "employer": "Ironwood Construction",
+      "employee_name": "James Jacobs",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 5325.0,
+      "total_deductions": 1442.35,
+      "net_pay": 3882.65,
+      "ytd_gross": 53250.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "JAMES JACOBS",
+      "address": "3597 HERITAGE AVENUE, FORT WORTH, TX 76127",
+      "account_last4": "9774",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 3308.32,
+      "closing_balance": 5137.51,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1222.33,
+          "balance": 2085.99
+        },
+        {
+          "date": "2026-08-05",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -238.0,
+          "balance": 1847.99
+        },
+        {
+          "date": "2026-08-05",
+          "description": "ROADRUNNER GAS",
+          "amount": -60.24,
+          "balance": 1787.75
+        },
+        {
+          "date": "2026-08-06",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -37.22,
+          "balance": 1750.53
+        },
+        {
+          "date": "2026-08-07",
+          "description": "PIONEER FUEL",
+          "amount": -44.66,
+          "balance": 1705.87
+        },
+        {
+          "date": "2026-08-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -139.88,
+          "balance": 1565.99
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -74.15,
+          "balance": 1491.84
+        },
+        {
+          "date": "2026-08-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -105.98,
+          "balance": 1385.86
+        },
+        {
+          "date": "2026-08-11",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -323.0,
+          "balance": 1062.86
+        },
+        {
+          "date": "2026-08-11",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -9.87,
+          "balance": 1052.99
+        },
+        {
+          "date": "2026-08-12",
+          "description": "BLUE HERON CAFE",
+          "amount": -31.52,
+          "balance": 1021.47
+        },
+        {
+          "date": "2026-08-13",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -161.0,
+          "balance": 860.47
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -54.04,
+          "balance": 806.43
+        },
+        {
+          "date": "2026-08-15",
+          "description": "BLUE HERON CAFE",
+          "amount": -15.57,
+          "balance": 790.86
+        },
+        {
+          "date": "2026-08-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -86.93,
+          "balance": 703.93
+        },
+        {
+          "date": "2026-08-19",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -337.0,
+          "balance": 366.93
+        },
+        {
+          "date": "2026-08-22",
+          "description": "SMOKEHOUSE 17",
+          "amount": -53.36,
+          "balance": 313.57
+        },
+        {
+          "date": "2026-08-25",
+          "description": "GREENFIELD MARKET",
+          "amount": -63.35,
+          "balance": 250.22
+        },
+        {
+          "date": "2026-08-25",
+          "description": "FRESHWAY FOODS",
+          "amount": -100.22,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-08-28",
+          "description": "IRONWOOD CONSTRUCTION PAYROLL",
+          "amount": 3882.65,
+          "balance": 4032.65
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1222.33,
+          "balance": 2810.32
+        },
+        {
+          "date": "2026-09-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -64.31,
+          "balance": 2746.01
+        },
+        {
+          "date": "2026-09-06",
+          "description": "GREENFIELD MARKET",
+          "amount": -99.66,
+          "balance": 2646.35
+        },
+        {
+          "date": "2026-09-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -124.15,
+          "balance": 2522.2
+        },
+        {
+          "date": "2026-09-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -50.92,
+          "balance": 2471.28
+        },
+        {
+          "date": "2026-09-08",
+          "description": "GREENFIELD MARKET",
+          "amount": -111.76,
+          "balance": 2359.52
+        },
+        {
+          "date": "2026-09-09",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -323.0,
+          "balance": 2036.52
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -76.2,
+          "balance": 1960.32
+        },
+        {
+          "date": "2026-09-11",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.64,
+          "balance": 1926.68
+        },
+        {
+          "date": "2026-09-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -81.49,
+          "balance": 1845.19
+        },
+        {
+          "date": "2026-09-12",
+          "description": "GREENFIELD MARKET",
+          "amount": -98.04,
+          "balance": 1747.15
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -143.74,
+          "balance": 1603.41
+        },
+        {
+          "date": "2026-09-13",
+          "description": "ROADRUNNER GAS",
+          "amount": -60.31,
+          "balance": 1543.1
+        },
+        {
+          "date": "2026-09-14",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -161.0,
+          "balance": 1382.1
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -337.0,
+          "balance": 1045.1
+        },
+        {
+          "date": "2026-09-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -134.24,
+          "balance": 910.86
+        },
+        {
+          "date": "2026-09-14",
+          "description": "SMOKEHOUSE 17",
+          "amount": -56.07,
+          "balance": 854.79
+        },
+        {
+          "date": "2026-09-14",
+          "description": "PIONEER FUEL",
+          "amount": -49.05,
+          "balance": 805.74
+        },
+        {
+          "date": "2026-09-15",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -238.0,
+          "balance": 567.74
+        },
+        {
+          "date": "2026-09-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -14.31,
+          "balance": 553.43
+        },
+        {
+          "date": "2026-09-21",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -15.1,
+          "balance": 538.33
+        },
+        {
+          "date": "2026-09-28",
+          "description": "IRONWOOD CONSTRUCTION PAYROLL",
+          "amount": 3882.65,
+          "balance": 4420.98
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1222.33,
+          "balance": 3198.65
+        },
+        {
+          "date": "2026-10-02",
+          "description": "PIONEER FUEL",
+          "amount": -38.48,
+          "balance": 3160.17
+        },
+        {
+          "date": "2026-10-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -96.08,
+          "balance": 3064.09
+        },
+        {
+          "date": "2026-10-04",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -337.0,
+          "balance": 2727.09
+        },
+        {
+          "date": "2026-10-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -160.17,
+          "balance": 2566.92
+        },
+        {
+          "date": "2026-10-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -22.99,
+          "balance": 2543.93
+        },
+        {
+          "date": "2026-10-05",
+          "description": "ROADRUNNER GAS",
+          "amount": -57.12,
+          "balance": 2486.81
+        },
+        {
+          "date": "2026-10-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -94.91,
+          "balance": 2391.9
+        },
+        {
+          "date": "2026-10-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -79.69,
+          "balance": 2312.21
+        },
+        {
+          "date": "2026-10-11",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -323.0,
+          "balance": 1989.21
+        },
+        {
+          "date": "2026-10-11",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -14.42,
+          "balance": 1974.79
+        },
+        {
+          "date": "2026-10-16",
+          "description": "ROADRUNNER GAS",
+          "amount": -42.62,
+          "balance": 1932.17
+        },
+        {
+          "date": "2026-10-19",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -238.0,
+          "balance": 1694.17
+        },
+        {
+          "date": "2026-10-20",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -161.0,
+          "balance": 1533.17
+        },
+        {
+          "date": "2026-10-22",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -18.82,
+          "balance": 1514.35
+        },
+        {
+          "date": "2026-10-24",
+          "description": "BLUE HERON CAFE",
+          "amount": -48.69,
+          "balance": 1465.66
+        },
+        {
+          "date": "2026-10-25",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -111.18,
+          "balance": 1354.48
+        },
+        {
+          "date": "2026-10-26",
+          "description": "FRESHWAY FOODS",
+          "amount": -99.62,
+          "balance": 1254.86
+        },
+        {
+          "date": "2026-10-28",
+          "description": "IRONWOOD CONSTRUCTION PAYROLL",
+          "amount": 3882.65,
+          "balance": 5137.51
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JACOBS, JAMES",
+      "report_date": "2026-11-12",
+      "credit_score": 788,
+      "tradelines": [
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 11828.87,
+          "monthly_payment": 238.0
+        },
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 3864.45,
+          "monthly_payment": 161.0
+        },
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 8597.58,
+          "monthly_payment": 337.0
+        },
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 10573.56,
+          "monthly_payment": 323.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 5325.0,
+      "existing_monthly_debt": 1059.0,
+      "proposed_monthly_payment": 575.47,
+      "apr": 0.075,
+      "dti": 0.3069,
+      "credit_score": 788
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "full",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

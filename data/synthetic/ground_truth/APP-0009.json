@@ -1,0 +1,493 @@
+{
+  "application_id": "APP-0009",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0009",
+      "full_name": "Lucia E. Ortega",
+      "address": "3282 Cedar Ridge Lane, Frisco, TX 75056",
+      "employer": "Vantage Property Mgmt",
+      "stated_annual_income": 93300.0,
+      "loan_amount": 24500.0,
+      "term_months": 36,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-12-15"
+    },
+    "id_card": {
+      "full_name": "LUCIA E ORTEGA",
+      "dob": "1987-06-11",
+      "address": "3282 Cedar Ridge Lane, Frisco, TX 75056",
+      "id_number": "ID-32898322",
+      "issue_date": "2027-01-28",
+      "expiry_date": "2031-05-08"
+    },
+    "payslip": {
+      "employer": "Vantage Property Mgmt",
+      "employee_name": "Lucia Ortega",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 7775.0,
+      "total_deductions": 2495.84,
+      "net_pay": 5279.16,
+      "ytd_gross": 85525.0
+    },
+    "bank_statement": {
+      "bank_name": "Lone Oak Credit Union",
+      "account_holder_name": "LUCIA E ORTEGA",
+      "address": "3282 CEDAR RIDGE LN, FRISCO, TX 75056",
+      "account_last4": "7266",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 4718.49,
+      "closing_balance": 10289.42,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1929.23,
+          "balance": 2789.26
+        },
+        {
+          "date": "2026-09-02",
+          "description": "GREENFIELD MARKET",
+          "amount": -107.61,
+          "balance": 2681.65
+        },
+        {
+          "date": "2026-09-03",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -125.0,
+          "balance": 2556.65
+        },
+        {
+          "date": "2026-09-04",
+          "description": "ROADRUNNER GAS",
+          "amount": -56.29,
+          "balance": 2500.36
+        },
+        {
+          "date": "2026-09-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -205.57,
+          "balance": 2294.79
+        },
+        {
+          "date": "2026-09-05",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -17.46,
+          "balance": 2277.33
+        },
+        {
+          "date": "2026-09-06",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -81.0,
+          "balance": 2196.33
+        },
+        {
+          "date": "2026-09-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -83.39,
+          "balance": 2112.94
+        },
+        {
+          "date": "2026-09-07",
+          "description": "SMOKEHOUSE 17",
+          "amount": -15.32,
+          "balance": 2097.62
+        },
+        {
+          "date": "2026-09-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -58.09,
+          "balance": 2039.53
+        },
+        {
+          "date": "2026-09-12",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -17.32,
+          "balance": 2022.21
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -89.31,
+          "balance": 1932.9
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -133.24,
+          "balance": 1799.66
+        },
+        {
+          "date": "2026-09-17",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -82.0,
+          "balance": 1717.66
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -114.0,
+          "balance": 1603.66
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -39.89,
+          "balance": 1563.77
+        },
+        {
+          "date": "2026-09-23",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -144.88,
+          "balance": 1418.89
+        },
+        {
+          "date": "2026-09-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -65.18,
+          "balance": 1353.71
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5279.16,
+          "balance": 6632.87
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1929.23,
+          "balance": 4703.64
+        },
+        {
+          "date": "2026-10-05",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -81.0,
+          "balance": 4622.64
+        },
+        {
+          "date": "2026-10-05",
+          "description": "BLUE HERON CAFE",
+          "amount": -62.17,
+          "balance": 4560.47
+        },
+        {
+          "date": "2026-10-06",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -25.46,
+          "balance": 4535.01
+        },
+        {
+          "date": "2026-10-10",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -100.96,
+          "balance": 4434.05
+        },
+        {
+          "date": "2026-10-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -84.44,
+          "balance": 4349.61
+        },
+        {
+          "date": "2026-10-11",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -114.0,
+          "balance": 4235.61
+        },
+        {
+          "date": "2026-10-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -93.48,
+          "balance": 4142.13
+        },
+        {
+          "date": "2026-10-17",
+          "description": "FRESHWAY FOODS",
+          "amount": -104.65,
+          "balance": 4037.48
+        },
+        {
+          "date": "2026-10-17",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.44,
+          "balance": 4018.04
+        },
+        {
+          "date": "2026-10-18",
+          "description": "GREENFIELD MARKET",
+          "amount": -42.79,
+          "balance": 3975.25
+        },
+        {
+          "date": "2026-10-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -30.81,
+          "balance": 3944.44
+        },
+        {
+          "date": "2026-10-19",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -125.0,
+          "balance": 3819.44
+        },
+        {
+          "date": "2026-10-19",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -204.89,
+          "balance": 3614.55
+        },
+        {
+          "date": "2026-10-20",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -82.0,
+          "balance": 3532.55
+        },
+        {
+          "date": "2026-10-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -37.67,
+          "balance": 3494.88
+        },
+        {
+          "date": "2026-10-21",
+          "description": "PIONEER FUEL",
+          "amount": -45.95,
+          "balance": 3448.93
+        },
+        {
+          "date": "2026-10-23",
+          "description": "SMOKEHOUSE 17",
+          "amount": -43.02,
+          "balance": 3405.91
+        },
+        {
+          "date": "2026-10-26",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -52.43,
+          "balance": 3353.48
+        },
+        {
+          "date": "2026-10-27",
+          "description": "GREENFIELD MARKET",
+          "amount": -109.95,
+          "balance": 3243.53
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5279.16,
+          "balance": 8522.69
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1929.23,
+          "balance": 6593.46
+        },
+        {
+          "date": "2026-11-03",
+          "description": "ROADRUNNER GAS",
+          "amount": -61.88,
+          "balance": 6531.58
+        },
+        {
+          "date": "2026-11-05",
+          "description": "HARBOR PERSONAL LENDING PMT",
+          "amount": -81.0,
+          "balance": 6450.58
+        },
+        {
+          "date": "2026-11-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -15.06,
+          "balance": 6435.52
+        },
+        {
+          "date": "2026-11-07",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -114.0,
+          "balance": 6321.52
+        },
+        {
+          "date": "2026-11-08",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -82.0,
+          "balance": 6239.52
+        },
+        {
+          "date": "2026-11-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -69.77,
+          "balance": 6169.75
+        },
+        {
+          "date": "2026-11-09",
+          "description": "ROADRUNNER GAS",
+          "amount": -51.11,
+          "balance": 6118.64
+        },
+        {
+          "date": "2026-11-10",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -18.22,
+          "balance": 6100.42
+        },
+        {
+          "date": "2026-11-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -75.09,
+          "balance": 6025.33
+        },
+        {
+          "date": "2026-11-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -205.39,
+          "balance": 5819.94
+        },
+        {
+          "date": "2026-11-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -62.08,
+          "balance": 5757.86
+        },
+        {
+          "date": "2026-11-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -152.24,
+          "balance": 5605.62
+        },
+        {
+          "date": "2026-11-14",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.51,
+          "balance": 5570.11
+        },
+        {
+          "date": "2026-11-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -9.68,
+          "balance": 5560.43
+        },
+        {
+          "date": "2026-11-18",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -125.0,
+          "balance": 5435.43
+        },
+        {
+          "date": "2026-11-18",
+          "description": "FRESHWAY FOODS",
+          "amount": -136.58,
+          "balance": 5298.85
+        },
+        {
+          "date": "2026-11-19",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -129.07,
+          "balance": 5169.78
+        },
+        {
+          "date": "2026-11-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -19.17,
+          "balance": 5150.61
+        },
+        {
+          "date": "2026-11-25",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -112.63,
+          "balance": 5037.98
+        },
+        {
+          "date": "2026-11-25",
+          "description": "BLUE HERON CAFE",
+          "amount": -27.72,
+          "balance": 5010.26
+        },
+        {
+          "date": "2026-11-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5279.16,
+          "balance": 10289.42
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "LUCIA ORTEGA",
+      "report_date": "2026-12-11",
+      "credit_score": 703,
+      "tradelines": [
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 3455.07,
+          "monthly_payment": 114.0
+        },
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 6249.89,
+          "monthly_payment": 82.0
+        },
+        {
+          "lender": "Harbor Personal Lending",
+          "account_type": "Personal Loan",
+          "balance": 995.15,
+          "monthly_payment": 81.0
+        },
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 4913.61,
+          "monthly_payment": 125.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 7775.0,
+      "existing_monthly_debt": 402.0,
+      "proposed_monthly_payment": 784.81,
+      "apr": 0.095,
+      "dti": 0.1526,
+      "credit_score": 703
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%m/%d/%Y"
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "application_id": "APP-0031",
+  "scenario": "missing_document",
+  "scenario_description": "One required document was not uploaded",
+  "documents_present": [
+    "id_card.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [
+    "payslip"
+  ],
+  "facts": {
+    "application": {
+      "application_id": "APP-0031",
+      "full_name": "Aisha P. Jensen",
+      "address": "6214 Pecan Valley Road, Denton, TX 76274",
+      "employer": "Harborview Insurance",
+      "stated_annual_income": 67800.0,
+      "loan_amount": 9000.0,
+      "term_months": 24,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-11-04"
+    },
+    "id_card": {
+      "full_name": "AISHA P JENSEN",
+      "dob": "1967-12-12",
+      "address": "6214 Pecan Valley Rd, Denton, TX 76274",
+      "id_number": "ID-77899780",
+      "issue_date": "2023-12-09",
+      "expiry_date": "2031-03-03"
+    },
+    "payslip": null,
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "AISHA P JENSEN",
+      "address": "6214 PECAN VALLEY RD, DENTON, TX 76274",
+      "account_last4": "4172",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 2708.24,
+      "closing_balance": 6674.39,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1398.56,
+          "balance": 1309.68
+        },
+        {
+          "date": "2026-08-07",
+          "description": "BLUE HERON CAFE",
+          "amount": -46.58,
+          "balance": 1263.1
+        },
+        {
+          "date": "2026-08-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -61.25,
+          "balance": 1201.85
+        },
+        {
+          "date": "2026-08-10",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -264.0,
+          "balance": 937.85
+        },
+        {
+          "date": "2026-08-10",
+          "description": "PIONEER FUEL",
+          "amount": -44.04,
+          "balance": 893.81
+        },
+        {
+          "date": "2026-08-11",
+          "description": "FRESHWAY FOODS",
+          "amount": -69.63,
+          "balance": 824.18
+        },
+        {
+          "date": "2026-08-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -101.24,
+          "balance": 722.94
+        },
+        {
+          "date": "2026-08-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -80.35,
+          "balance": 642.59
+        },
+        {
+          "date": "2026-08-13",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -68.7,
+          "balance": 573.89
+        },
+        {
+          "date": "2026-08-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -11.28,
+          "balance": 562.61
+        },
+        {
+          "date": "2026-08-19",
+          "description": "PIONEER FUEL",
+          "amount": -51.03,
+          "balance": 511.58
+        },
+        {
+          "date": "2026-08-21",
+          "description": "SMOKEHOUSE 17",
+          "amount": -64.11,
+          "balance": 447.47
+        },
+        {
+          "date": "2026-08-22",
+          "description": "FRESHWAY FOODS",
+          "amount": -142.64,
+          "balance": 304.83
+        },
+        {
+          "date": "2026-08-26",
+          "description": "FRESHWAY FOODS",
+          "amount": -52.68,
+          "balance": 252.15
+        },
+        {
+          "date": "2026-08-26",
+          "description": "BLUE HERON CAFE",
+          "amount": -24.57,
+          "balance": 227.58
+        },
+        {
+          "date": "2026-08-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -31.51,
+          "balance": 196.07
+        },
+        {
+          "date": "2026-08-27",
+          "description": "ROADRUNNER GAS",
+          "amount": -46.07,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP HARBORVIEW INSURANCE",
+          "amount": 3974.25,
+          "balance": 4124.25
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1398.56,
+          "balance": 2725.69
+        },
+        {
+          "date": "2026-09-04",
+          "description": "PIONEER FUEL",
+          "amount": -41.09,
+          "balance": 2684.6
+        },
+        {
+          "date": "2026-09-06",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -141.7,
+          "balance": 2542.9
+        },
+        {
+          "date": "2026-09-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -175.23,
+          "balance": 2367.67
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -80.89,
+          "balance": 2286.78
+        },
+        {
+          "date": "2026-09-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -69.31,
+          "balance": 2217.47
+        },
+        {
+          "date": "2026-09-12",
+          "description": "FRESHWAY FOODS",
+          "amount": -45.74,
+          "balance": 2171.73
+        },
+        {
+          "date": "2026-09-14",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -264.0,
+          "balance": 1907.73
+        },
+        {
+          "date": "2026-09-15",
+          "description": "ROADRUNNER GAS",
+          "amount": -39.14,
+          "balance": 1868.59
+        },
+        {
+          "date": "2026-09-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -102.27,
+          "balance": 1766.32
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADRUNNER GAS",
+          "amount": -47.87,
+          "balance": 1718.45
+        },
+        {
+          "date": "2026-09-21",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -128.28,
+          "balance": 1590.17
+        },
+        {
+          "date": "2026-09-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -144.91,
+          "balance": 1445.26
+        },
+        {
+          "date": "2026-09-24",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -158.36,
+          "balance": 1286.9
+        },
+        {
+          "date": "2026-09-24",
+          "description": "BLUE HERON CAFE",
+          "amount": -13.01,
+          "balance": 1273.89
+        },
+        {
+          "date": "2026-09-26",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -25.86,
+          "balance": 1248.03
+        },
+        {
+          "date": "2026-09-26",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -15.83,
+          "balance": 1232.2
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP HARBORVIEW INSURANCE",
+          "amount": 3974.25,
+          "balance": 5206.45
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1398.56,
+          "balance": 3807.89
+        },
+        {
+          "date": "2026-10-05",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -61.25,
+          "balance": 3746.64
+        },
+        {
+          "date": "2026-10-05",
+          "description": "PIONEER FUEL",
+          "amount": -31.47,
+          "balance": 3715.17
+        },
+        {
+          "date": "2026-10-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -156.92,
+          "balance": 3558.25
+        },
+        {
+          "date": "2026-10-12",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -10.47,
+          "balance": 3547.78
+        },
+        {
+          "date": "2026-10-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -121.84,
+          "balance": 3425.94
+        },
+        {
+          "date": "2026-10-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -62.31,
+          "balance": 3363.63
+        },
+        {
+          "date": "2026-10-17",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -264.0,
+          "balance": 3099.63
+        },
+        {
+          "date": "2026-10-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -87.91,
+          "balance": 3011.72
+        },
+        {
+          "date": "2026-10-20",
+          "description": "ROADRUNNER GAS",
+          "amount": -32.33,
+          "balance": 2979.39
+        },
+        {
+          "date": "2026-10-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -53.46,
+          "balance": 2925.93
+        },
+        {
+          "date": "2026-10-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -148.14,
+          "balance": 2777.79
+        },
+        {
+          "date": "2026-10-25",
+          "description": "BLUE HERON CAFE",
+          "amount": -69.17,
+          "balance": 2708.62
+        },
+        {
+          "date": "2026-10-27",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.48,
+          "balance": 2700.14
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP HARBORVIEW INSURANCE",
+          "amount": 3974.25,
+          "balance": 6674.39
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "JENSEN, AISHA P",
+      "report_date": "2026-10-28",
+      "credit_score": 704,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 11238.47,
+          "monthly_payment": 264.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [
+      "MISSING_DOCUMENT"
+    ],
+    "reasons": [
+      "NEEDS_REVIEW_FLAGS",
+      "INCOMPLETE_FILE"
+    ],
+    "metrics": null
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    },
+    "missing_document": "payslip"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "application_id": "APP-0008",
+  "scenario": "clean_reject_dti",
+  "scenario_description": "Debt-to-income above 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0008",
+      "full_name": "Kevin B. Edwards",
+      "address": "8063 Maple Grove Road, Irving, TX 75059",
+      "employer": "Northbridge Logistics",
+      "stated_annual_income": 69000.0,
+      "loan_amount": 18500.0,
+      "term_months": 48,
+      "purpose": "Moving costs",
+      "application_date": "2026-10-22"
+    },
+    "id_card": {
+      "full_name": "KEVIN B EDWARDS",
+      "dob": "1977-12-18",
+      "address": "8063 Maple Grove Road, Irving, TX 75059",
+      "id_number": "ID-13353379",
+      "issue_date": "2020-12-15",
+      "expiry_date": "2027-07-07"
+    },
+    "payslip": {
+      "employer": "Northbridge Logistics",
+      "employee_name": "Kevin B. Edwards",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 5750.0,
+      "total_deductions": 1577.05,
+      "net_pay": 4172.95,
+      "ytd_gross": 51750.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "KEVIN B EDWARDS",
+      "address": "8063 MAPLE GROVE ROAD, IRVING, TX 75059",
+      "account_last4": "5127",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 4511.53,
+      "closing_balance": 4322.95,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1427.02,
+          "balance": 3084.51
+        },
+        {
+          "date": "2026-07-02",
+          "description": "ROADRUNNER GAS",
+          "amount": -9.05,
+          "balance": 3075.46
+        },
+        {
+          "date": "2026-07-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -16.79,
+          "balance": 3058.67
+        },
+        {
+          "date": "2026-07-05",
+          "description": "PIONEER FUEL",
+          "amount": -8.18,
+          "balance": 3050.49
+        },
+        {
+          "date": "2026-07-05",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 3045.49
+        },
+        {
+          "date": "2026-07-07",
+          "description": "PIONEER FUEL",
+          "amount": -14.81,
+          "balance": 3030.68
+        },
+        {
+          "date": "2026-07-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -131.82,
+          "balance": 2898.86
+        },
+        {
+          "date": "2026-07-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -68.13,
+          "balance": 2830.73
+        },
+        {
+          "date": "2026-07-10",
+          "description": "SMOKEHOUSE 17",
+          "amount": -15.79,
+          "balance": 2814.94
+        },
+        {
+          "date": "2026-07-10",
+          "description": "PIONEER FUEL",
+          "amount": -10.45,
+          "balance": 2804.49
+        },
+        {
+          "date": "2026-07-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -80.07,
+          "balance": 2724.42
+        },
+        {
+          "date": "2026-07-13",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -2356.0,
+          "balance": 368.42
+        },
+        {
+          "date": "2026-07-16",
+          "description": "GREENFIELD MARKET",
+          "amount": -18.13,
+          "balance": 350.29
+        },
+        {
+          "date": "2026-07-17",
+          "description": "FRESHWAY FOODS",
+          "amount": -10.27,
+          "balance": 340.02
+        },
+        {
+          "date": "2026-07-19",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 335.02
+        },
+        {
+          "date": "2026-07-23",
+          "description": "FRESHWAY FOODS",
+          "amount": -25.75,
+          "balance": 309.27
+        },
+        {
+          "date": "2026-07-26",
+          "description": "SMOKEHOUSE 17",
+          "amount": -14.05,
+          "balance": 295.22
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP NORTHBRIDGE LOGISTICS",
+          "amount": 4172.95,
+          "balance": 4468.17
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1427.02,
+          "balance": 3041.15
+        },
+        {
+          "date": "2026-08-02",
+          "description": "FRESHWAY FOODS",
+          "amount": -15.94,
+          "balance": 3025.21
+        },
+        {
+          "date": "2026-08-03",
+          "description": "BLUE HERON CAFE",
+          "amount": -5.98,
+          "balance": 3019.23
+        },
+        {
+          "date": "2026-08-03",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 3014.23
+        },
+        {
+          "date": "2026-08-04",
+          "description": "PIONEER FUEL",
+          "amount": -13.65,
+          "balance": 3000.58
+        },
+        {
+          "date": "2026-08-05",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 2995.58
+        },
+        {
+          "date": "2026-08-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -212.56,
+          "balance": 2783.02
+        },
+        {
+          "date": "2026-08-09",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -6.18,
+          "balance": 2776.84
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PIONEER FUEL",
+          "amount": -14.95,
+          "balance": 2761.89
+        },
+        {
+          "date": "2026-08-12",
+          "description": "SMOKEHOUSE 17",
+          "amount": -11.22,
+          "balance": 2750.67
+        },
+        {
+          "date": "2026-08-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -79.89,
+          "balance": 2670.78
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -78.85,
+          "balance": 2591.93
+        },
+        {
+          "date": "2026-08-17",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -2356.0,
+          "balance": 235.93
+        },
+        {
+          "date": "2026-08-17",
+          "description": "PIONEER FUEL",
+          "amount": -12.06,
+          "balance": 223.87
+        },
+        {
+          "date": "2026-08-20",
+          "description": "PIONEER FUEL",
+          "amount": -10.19,
+          "balance": 213.68
+        },
+        {
+          "date": "2026-08-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -26.79,
+          "balance": 186.89
+        },
+        {
+          "date": "2026-08-24",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -25.14,
+          "balance": 161.75
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP NORTHBRIDGE LOGISTICS",
+          "amount": 4172.95,
+          "balance": 4334.7
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -1427.02,
+          "balance": 2907.68
+        },
+        {
+          "date": "2026-09-02",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 2902.68
+        },
+        {
+          "date": "2026-09-03",
+          "description": "ROADRUNNER GAS",
+          "amount": -9.45,
+          "balance": 2893.23
+        },
+        {
+          "date": "2026-09-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -112.88,
+          "balance": 2780.35
+        },
+        {
+          "date": "2026-09-05",
+          "description": "FRESHWAY FOODS",
+          "amount": -13.84,
+          "balance": 2766.51
+        },
+        {
+          "date": "2026-09-05",
+          "description": "SMOKEHOUSE 17",
+          "amount": -5.4,
+          "balance": 2761.11
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -78.14,
+          "balance": 2682.97
+        },
+        {
+          "date": "2026-09-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -59.91,
+          "balance": 2623.06
+        },
+        {
+          "date": "2026-09-12",
+          "description": "GREENFIELD MARKET",
+          "amount": -23.72,
+          "balance": 2599.34
+        },
+        {
+          "date": "2026-09-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -32.72,
+          "balance": 2566.62
+        },
+        {
+          "date": "2026-09-15",
+          "description": "ROADRUNNER GAS",
+          "amount": -9.89,
+          "balance": 2556.73
+        },
+        {
+          "date": "2026-09-18",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -2356.0,
+          "balance": 200.73
+        },
+        {
+          "date": "2026-09-23",
+          "description": "SMOKEHOUSE 17",
+          "amount": -16.89,
+          "balance": 183.84
+        },
+        {
+          "date": "2026-09-24",
+          "description": "FRESHWAY FOODS",
+          "amount": -17.14,
+          "balance": 166.7
+        },
+        {
+          "date": "2026-09-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -16.7,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP NORTHBRIDGE LOGISTICS",
+          "amount": 4172.95,
+          "balance": 4322.95
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "EDWARDS, KEVIN B",
+      "report_date": "2026-10-12",
+      "credit_score": 759,
+      "tradelines": [
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 209045.49,
+          "monthly_payment": 2356.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "DTI_TOO_HIGH"
+    ],
+    "metrics": {
+      "gross_monthly_income": 5750.0,
+      "existing_monthly_debt": 2356.0,
+      "proposed_monthly_payment": 447.31,
+      "apr": 0.075,
+      "dti": 0.4875,
+      "credit_score": 759
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

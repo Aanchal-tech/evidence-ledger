@@ -1,0 +1,423 @@
+{
+  "application_id": "APP-0015",
+  "scenario": "clean_reject_dti",
+  "scenario_description": "Debt-to-income above 43%",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0015",
+      "full_name": "Trevor Alvarez",
+      "address": "6838 Birch Street, Frisco, TX 75079",
+      "employer": "Harborview Insurance",
+      "stated_annual_income": 67500.0,
+      "loan_amount": 23000.0,
+      "term_months": 36,
+      "purpose": "Debt consolidation",
+      "application_date": "2026-11-03"
+    },
+    "id_card": {
+      "full_name": "ALVAREZ, TREVOR",
+      "dob": "1995-09-30",
+      "address": "6838 Birch St, Frisco, TX 75079",
+      "id_number": "ID-31351641",
+      "issue_date": "2021-05-11",
+      "expiry_date": "2028-07-27"
+    },
+    "payslip": {
+      "employer": "Harborview Insurance",
+      "employee_name": "Trevor Alvarez",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 5625.0,
+      "total_deductions": 1643.0,
+      "net_pay": 3982.0,
+      "ytd_gross": 56250.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "TREVOR ALVAREZ",
+      "address": "6838 BIRCH STREET, FRISCO, TX 75079",
+      "account_last4": "1676",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 5022.95,
+      "closing_balance": 4132.0,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1224.44,
+          "balance": 3798.51
+        },
+        {
+          "date": "2026-08-02",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2460.0,
+          "balance": 1338.51
+        },
+        {
+          "date": "2026-08-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -33.13,
+          "balance": 1305.38
+        },
+        {
+          "date": "2026-08-03",
+          "description": "SMOKEHOUSE 17",
+          "amount": -13.08,
+          "balance": 1292.3
+        },
+        {
+          "date": "2026-08-05",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -29.09,
+          "balance": 1263.21
+        },
+        {
+          "date": "2026-08-06",
+          "description": "GREENFIELD MARKET",
+          "amount": -11.1,
+          "balance": 1252.11
+        },
+        {
+          "date": "2026-08-08",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 1247.11
+        },
+        {
+          "date": "2026-08-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -81.73,
+          "balance": 1165.38
+        },
+        {
+          "date": "2026-08-11",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -14.5,
+          "balance": 1150.88
+        },
+        {
+          "date": "2026-08-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -99.49,
+          "balance": 1051.39
+        },
+        {
+          "date": "2026-08-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -73.82,
+          "balance": 977.57
+        },
+        {
+          "date": "2026-08-17",
+          "description": "ROADRUNNER GAS",
+          "amount": -11.61,
+          "balance": 965.96
+        },
+        {
+          "date": "2026-08-19",
+          "description": "PIONEER FUEL",
+          "amount": -6.71,
+          "balance": 959.25
+        },
+        {
+          "date": "2026-08-21",
+          "description": "BLUE HERON CAFE",
+          "amount": -10.77,
+          "balance": 948.48
+        },
+        {
+          "date": "2026-08-23",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -5.0,
+          "balance": 943.48
+        },
+        {
+          "date": "2026-08-25",
+          "description": "SMOKEHOUSE 17",
+          "amount": -10.95,
+          "balance": 932.53
+        },
+        {
+          "date": "2026-08-25",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 927.53
+        },
+        {
+          "date": "2026-08-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 3982.0,
+          "balance": 4909.53
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1224.44,
+          "balance": 3685.09
+        },
+        {
+          "date": "2026-09-02",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -19.94,
+          "balance": 3665.15
+        },
+        {
+          "date": "2026-09-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -16.28,
+          "balance": 3648.87
+        },
+        {
+          "date": "2026-09-06",
+          "description": "PIONEER FUEL",
+          "amount": -11.6,
+          "balance": 3637.27
+        },
+        {
+          "date": "2026-09-06",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 3632.27
+        },
+        {
+          "date": "2026-09-09",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -140.98,
+          "balance": 3491.29
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -82.46,
+          "balance": 3408.83
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PIONEER FUEL",
+          "amount": -15.62,
+          "balance": 3393.21
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -93.54,
+          "balance": 3299.67
+        },
+        {
+          "date": "2026-09-10",
+          "description": "BLUE HERON CAFE",
+          "amount": -13.58,
+          "balance": 3286.09
+        },
+        {
+          "date": "2026-09-10",
+          "description": "ROADRUNNER GAS",
+          "amount": -15.19,
+          "balance": 3270.9
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2460.0,
+          "balance": 810.9
+        },
+        {
+          "date": "2026-09-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -6.64,
+          "balance": 804.26
+        },
+        {
+          "date": "2026-09-21",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -9.99,
+          "balance": 794.27
+        },
+        {
+          "date": "2026-09-24",
+          "description": "GREENFIELD MARKET",
+          "amount": -18.19,
+          "balance": 776.08
+        },
+        {
+          "date": "2026-09-24",
+          "description": "FRESHWAY FOODS",
+          "amount": -20.83,
+          "balance": 755.25
+        },
+        {
+          "date": "2026-09-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -378.04,
+          "balance": 377.21
+        },
+        {
+          "date": "2026-09-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 3982.0,
+          "balance": 4359.21
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -1224.44,
+          "balance": 3134.77
+        },
+        {
+          "date": "2026-10-04",
+          "description": "BLUE HERON CAFE",
+          "amount": -5.0,
+          "balance": 3129.77
+        },
+        {
+          "date": "2026-10-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -205.63,
+          "balance": 2924.14
+        },
+        {
+          "date": "2026-10-09",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -5.0,
+          "balance": 2919.14
+        },
+        {
+          "date": "2026-10-09",
+          "description": "ROADRUNNER GAS",
+          "amount": -8.32,
+          "balance": 2910.82
+        },
+        {
+          "date": "2026-10-10",
+          "description": "SMOKEHOUSE 17",
+          "amount": -9.84,
+          "balance": 2900.98
+        },
+        {
+          "date": "2026-10-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -29.45,
+          "balance": 2871.53
+        },
+        {
+          "date": "2026-10-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -81.46,
+          "balance": 2790.07
+        },
+        {
+          "date": "2026-10-13",
+          "description": "GREENFIELD MARKET",
+          "amount": -25.28,
+          "balance": 2764.79
+        },
+        {
+          "date": "2026-10-13",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -8.5,
+          "balance": 2756.29
+        },
+        {
+          "date": "2026-10-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -80.51,
+          "balance": 2675.78
+        },
+        {
+          "date": "2026-10-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -17.74,
+          "balance": 2658.04
+        },
+        {
+          "date": "2026-10-16",
+          "description": "PIONEER FUEL",
+          "amount": -10.5,
+          "balance": 2647.54
+        },
+        {
+          "date": "2026-10-17",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -2460.0,
+          "balance": 187.54
+        },
+        {
+          "date": "2026-10-22",
+          "description": "FRESHWAY FOODS",
+          "amount": -32.54,
+          "balance": 155.0
+        },
+        {
+          "date": "2026-10-22",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-10-28",
+          "description": "HARBORVIEW INSURANCE PAYROLL",
+          "amount": 3982.0,
+          "balance": 4132.0
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "ALVAREZ, TREVOR",
+      "report_date": "2026-11-01",
+      "credit_score": 815,
+      "tradelines": [
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 70020.98,
+          "monthly_payment": 2460.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "DTI_TOO_HIGH"
+    ],
+    "metrics": {
+      "gross_monthly_income": 5625.0,
+      "existing_monthly_debt": 2460.0,
+      "proposed_monthly_payment": 715.44,
+      "apr": 0.075,
+      "dti": 0.5645,
+      "credit_score": 815
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%d %b %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

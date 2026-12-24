@@ -1,0 +1,525 @@
+{
+  "application_id": "APP-0019",
+  "scenario": "clean_reject_credit",
+  "scenario_description": "Credit score below 580",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0019",
+      "full_name": "Wei Garrett",
+      "address": "8100 Sunset Court, Fort Worth, TX 76169",
+      "employer": "Summit Auto Group",
+      "stated_annual_income": 114000.0,
+      "loan_amount": 3500.0,
+      "term_months": 36,
+      "purpose": "Vehicle purchase",
+      "application_date": "2026-12-14"
+    },
+    "id_card": {
+      "full_name": "GARRETT, WEI",
+      "dob": "1981-12-13",
+      "address": "8100 Sunset Ct, Fort Worth, TX 76169",
+      "id_number": "ID-62391918",
+      "issue_date": "2022-05-24",
+      "expiry_date": "2029-12-10"
+    },
+    "payslip": {
+      "employer": "Summit Auto Group",
+      "employee_name": "Wei Garrett",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 9500.0,
+      "total_deductions": 3172.92,
+      "net_pay": 6327.08,
+      "ytd_gross": 104500.0
+    },
+    "bank_statement": {
+      "bank_name": "First Meridian Bank",
+      "account_holder_name": "WEI GARRETT",
+      "address": "8100 SUNSET COURT, FORT WORTH, TX 76169",
+      "account_last4": "4014",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 7866.05,
+      "closing_balance": 9846.15,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -2125.53,
+          "balance": 5740.52
+        },
+        {
+          "date": "2026-09-04",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -729.0,
+          "balance": 5011.52
+        },
+        {
+          "date": "2026-09-05",
+          "description": "BLUE HERON CAFE",
+          "amount": -27.46,
+          "balance": 4984.06
+        },
+        {
+          "date": "2026-09-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -33.54,
+          "balance": 4950.52
+        },
+        {
+          "date": "2026-09-07",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -471.0,
+          "balance": 4479.52
+        },
+        {
+          "date": "2026-09-07",
+          "description": "PIONEER FUEL",
+          "amount": -41.22,
+          "balance": 4438.3
+        },
+        {
+          "date": "2026-09-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -192.01,
+          "balance": 4246.29
+        },
+        {
+          "date": "2026-09-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -83.09,
+          "balance": 4163.2
+        },
+        {
+          "date": "2026-09-10",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -567.0,
+          "balance": 3596.2
+        },
+        {
+          "date": "2026-09-11",
+          "description": "FRESHWAY FOODS",
+          "amount": -103.78,
+          "balance": 3492.42
+        },
+        {
+          "date": "2026-09-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -59.97,
+          "balance": 3432.45
+        },
+        {
+          "date": "2026-09-14",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -744.0,
+          "balance": 2688.45
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -72.85,
+          "balance": 2615.6
+        },
+        {
+          "date": "2026-09-15",
+          "description": "SMOKEHOUSE 17",
+          "amount": -67.68,
+          "balance": 2547.92
+        },
+        {
+          "date": "2026-09-19",
+          "description": "BLUE HERON CAFE",
+          "amount": -60.82,
+          "balance": 2487.1
+        },
+        {
+          "date": "2026-09-19",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -16.98,
+          "balance": 2470.12
+        },
+        {
+          "date": "2026-09-21",
+          "description": "PIONEER FUEL",
+          "amount": -54.21,
+          "balance": 2415.91
+        },
+        {
+          "date": "2026-09-26",
+          "description": "FRESHWAY FOODS",
+          "amount": -113.36,
+          "balance": 2302.55
+        },
+        {
+          "date": "2026-09-26",
+          "description": "SMOKEHOUSE 17",
+          "amount": -54.5,
+          "balance": 2248.05
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 6327.08,
+          "balance": 8575.13
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -2125.53,
+          "balance": 6449.6
+        },
+        {
+          "date": "2026-10-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -147.46,
+          "balance": 6302.14
+        },
+        {
+          "date": "2026-10-05",
+          "description": "BLUE HERON CAFE",
+          "amount": -44.66,
+          "balance": 6257.48
+        },
+        {
+          "date": "2026-10-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -64.72,
+          "balance": 6192.76
+        },
+        {
+          "date": "2026-10-07",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.27,
+          "balance": 6180.49
+        },
+        {
+          "date": "2026-10-07",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -10.6,
+          "balance": 6169.89
+        },
+        {
+          "date": "2026-10-09",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -57.64,
+          "balance": 6112.25
+        },
+        {
+          "date": "2026-10-09",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -93.69,
+          "balance": 6018.56
+        },
+        {
+          "date": "2026-10-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -40.6,
+          "balance": 5977.96
+        },
+        {
+          "date": "2026-10-10",
+          "description": "SMOKEHOUSE 17",
+          "amount": -37.7,
+          "balance": 5940.26
+        },
+        {
+          "date": "2026-10-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -90.34,
+          "balance": 5849.92
+        },
+        {
+          "date": "2026-10-13",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -729.0,
+          "balance": 5120.92
+        },
+        {
+          "date": "2026-10-13",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -744.0,
+          "balance": 4376.92
+        },
+        {
+          "date": "2026-10-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -96.82,
+          "balance": 4280.1
+        },
+        {
+          "date": "2026-10-15",
+          "description": "PIONEER FUEL",
+          "amount": -47.58,
+          "balance": 4232.52
+        },
+        {
+          "date": "2026-10-16",
+          "description": "FRESHWAY FOODS",
+          "amount": -56.88,
+          "balance": 4175.64
+        },
+        {
+          "date": "2026-10-17",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -471.0,
+          "balance": 3704.64
+        },
+        {
+          "date": "2026-10-18",
+          "description": "BLUE HERON CAFE",
+          "amount": -52.57,
+          "balance": 3652.07
+        },
+        {
+          "date": "2026-10-18",
+          "description": "PIONEER FUEL",
+          "amount": -33.74,
+          "balance": 3618.33
+        },
+        {
+          "date": "2026-10-19",
+          "description": "PIONEER FUEL",
+          "amount": -38.72,
+          "balance": 3579.61
+        },
+        {
+          "date": "2026-10-20",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -567.0,
+          "balance": 3012.61
+        },
+        {
+          "date": "2026-10-21",
+          "description": "PIONEER FUEL",
+          "amount": -39.82,
+          "balance": 2972.79
+        },
+        {
+          "date": "2026-10-26",
+          "description": "GREENFIELD MARKET",
+          "amount": -71.39,
+          "balance": 2901.4
+        },
+        {
+          "date": "2026-10-26",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -20.57,
+          "balance": 2880.83
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 6327.08,
+          "balance": 9207.91
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -2125.53,
+          "balance": 7082.38
+        },
+        {
+          "date": "2026-11-02",
+          "description": "CLEARWATER CREDIT PMT",
+          "amount": -729.0,
+          "balance": 6353.38
+        },
+        {
+          "date": "2026-11-02",
+          "description": "FRESHWAY FOODS",
+          "amount": -43.31,
+          "balance": 6310.07
+        },
+        {
+          "date": "2026-11-03",
+          "description": "SMOKEHOUSE 17",
+          "amount": -58.69,
+          "balance": 6251.38
+        },
+        {
+          "date": "2026-11-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -143.34,
+          "balance": 6108.04
+        },
+        {
+          "date": "2026-11-07",
+          "description": "PIONEER FUEL",
+          "amount": -52.45,
+          "balance": 6055.59
+        },
+        {
+          "date": "2026-11-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -83.42,
+          "balance": 5972.17
+        },
+        {
+          "date": "2026-11-08",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -567.0,
+          "balance": 5405.17
+        },
+        {
+          "date": "2026-11-08",
+          "description": "ROADRUNNER GAS",
+          "amount": -52.03,
+          "balance": 5353.14
+        },
+        {
+          "date": "2026-11-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -53.97,
+          "balance": 5299.17
+        },
+        {
+          "date": "2026-11-10",
+          "description": "ROADRUNNER GAS",
+          "amount": -36.61,
+          "balance": 5262.56
+        },
+        {
+          "date": "2026-11-11",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -471.0,
+          "balance": 4791.56
+        },
+        {
+          "date": "2026-11-11",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -17.89,
+          "balance": 4773.67
+        },
+        {
+          "date": "2026-11-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -57.28,
+          "balance": 4716.39
+        },
+        {
+          "date": "2026-11-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -65.15,
+          "balance": 4651.24
+        },
+        {
+          "date": "2026-11-18",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -744.0,
+          "balance": 3907.24
+        },
+        {
+          "date": "2026-11-19",
+          "description": "BLUE HERON CAFE",
+          "amount": -21.91,
+          "balance": 3885.33
+        },
+        {
+          "date": "2026-11-19",
+          "description": "BLUE HERON CAFE",
+          "amount": -16.55,
+          "balance": 3868.78
+        },
+        {
+          "date": "2026-11-19",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -216.57,
+          "balance": 3652.21
+        },
+        {
+          "date": "2026-11-20",
+          "description": "GREENFIELD MARKET",
+          "amount": -75.78,
+          "balance": 3576.43
+        },
+        {
+          "date": "2026-11-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -57.36,
+          "balance": 3519.07
+        },
+        {
+          "date": "2026-11-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 6327.08,
+          "balance": 9846.15
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "GARRETT, WEI",
+      "report_date": "2026-12-12",
+      "credit_score": 548,
+      "tradelines": [
+        {
+          "lender": "Clearwater Credit",
+          "account_type": "Personal Loan",
+          "balance": 15053.13,
+          "monthly_payment": 729.0
+        },
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 23805.98,
+          "monthly_payment": 567.0
+        },
+        {
+          "lender": "Bluepeak Rewards Card",
+          "account_type": "Credit Card",
+          "balance": 15442.91,
+          "monthly_payment": 744.0
+        },
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 23174.31,
+          "monthly_payment": 471.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "CREDIT_SCORE_TOO_LOW"
+    ],
+    "metrics": {
+      "gross_monthly_income": 9500.0,
+      "existing_monthly_debt": 2511.0,
+      "proposed_monthly_payment": 128.3,
+      "apr": 0.19,
+      "dti": 0.2778,
+      "credit_score": 548
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

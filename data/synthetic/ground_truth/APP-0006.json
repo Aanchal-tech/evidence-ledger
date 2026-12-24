@@ -1,0 +1,461 @@
+{
+  "application_id": "APP-0006",
+  "scenario": "fraud_salary_mismatch",
+  "scenario_description": "Payslip pay inflated 25-60% vs. bank payroll deposits",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0006",
+      "full_name": "Leila S. Chen",
+      "address": "7836 Willow Creek Court, Frisco, TX 75072",
+      "employer": "Vantage Property Mgmt",
+      "stated_annual_income": 130461.24,
+      "loan_amount": 21500.0,
+      "term_months": 48,
+      "purpose": "Home improvement",
+      "application_date": "2026-10-21"
+    },
+    "id_card": {
+      "full_name": "CHEN, LEILA S",
+      "dob": "1990-10-30",
+      "address": "7836 Willow Creek Ct, Frisco, TX 75072",
+      "id_number": "ID-66482052",
+      "issue_date": "2023-12-03",
+      "expiry_date": "2029-03-12"
+    },
+    "payslip": {
+      "employer": "Vantage Property Mgmt",
+      "employee_name": "Leila Chen",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 10871.77,
+      "total_deductions": 3712.74,
+      "net_pay": 7159.03,
+      "ytd_gross": 97845.94
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "LEILA S CHEN",
+      "address": "7836 WILLOW CREEK CT, FRISCO, TX 75072",
+      "account_last4": "0031",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 4891.89,
+      "closing_balance": 8526.86,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1518.3,
+          "balance": 3373.59
+        },
+        {
+          "date": "2026-07-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -146.43,
+          "balance": 3227.16
+        },
+        {
+          "date": "2026-07-06",
+          "description": "FRESHWAY FOODS",
+          "amount": -127.11,
+          "balance": 3100.05
+        },
+        {
+          "date": "2026-07-06",
+          "description": "SMOKEHOUSE 17",
+          "amount": -41.43,
+          "balance": 3058.62
+        },
+        {
+          "date": "2026-07-07",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -22.27,
+          "balance": 3036.35
+        },
+        {
+          "date": "2026-07-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -72.98,
+          "balance": 2963.37
+        },
+        {
+          "date": "2026-07-09",
+          "description": "FRESHWAY FOODS",
+          "amount": -56.03,
+          "balance": 2907.34
+        },
+        {
+          "date": "2026-07-10",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -379.0,
+          "balance": 2528.34
+        },
+        {
+          "date": "2026-07-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -52.49,
+          "balance": 2475.85
+        },
+        {
+          "date": "2026-07-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -112.58,
+          "balance": 2363.27
+        },
+        {
+          "date": "2026-07-14",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -822.0,
+          "balance": 1541.27
+        },
+        {
+          "date": "2026-07-17",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -375.58,
+          "balance": 1165.69
+        },
+        {
+          "date": "2026-07-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -69.42,
+          "balance": 1096.27
+        },
+        {
+          "date": "2026-07-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -60.1,
+          "balance": 1036.17
+        },
+        {
+          "date": "2026-07-20",
+          "description": "PIONEER FUEL",
+          "amount": -59.88,
+          "balance": 976.29
+        },
+        {
+          "date": "2026-07-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -93.01,
+          "balance": 883.28
+        },
+        {
+          "date": "2026-07-27",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -16.37,
+          "balance": 866.91
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5218.59,
+          "balance": 6085.5
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1518.3,
+          "balance": 4567.2
+        },
+        {
+          "date": "2026-08-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -79.89,
+          "balance": 4487.31
+        },
+        {
+          "date": "2026-08-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -196.46,
+          "balance": 4290.85
+        },
+        {
+          "date": "2026-08-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -75.08,
+          "balance": 4215.77
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -63.26,
+          "balance": 4152.51
+        },
+        {
+          "date": "2026-08-16",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -14.32,
+          "balance": 4138.19
+        },
+        {
+          "date": "2026-08-17",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -40.66,
+          "balance": 4097.53
+        },
+        {
+          "date": "2026-08-19",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -379.0,
+          "balance": 3718.53
+        },
+        {
+          "date": "2026-08-19",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -822.0,
+          "balance": 2896.53
+        },
+        {
+          "date": "2026-08-19",
+          "description": "BLUE HERON CAFE",
+          "amount": -36.68,
+          "balance": 2859.85
+        },
+        {
+          "date": "2026-08-19",
+          "description": "PIONEER FUEL",
+          "amount": -32.92,
+          "balance": 2826.93
+        },
+        {
+          "date": "2026-08-20",
+          "description": "FRESHWAY FOODS",
+          "amount": -146.15,
+          "balance": 2680.78
+        },
+        {
+          "date": "2026-08-20",
+          "description": "GREENFIELD MARKET",
+          "amount": -141.73,
+          "balance": 2539.05
+        },
+        {
+          "date": "2026-08-20",
+          "description": "BLUE HERON CAFE",
+          "amount": -35.95,
+          "balance": 2503.1
+        },
+        {
+          "date": "2026-08-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -66.09,
+          "balance": 2437.01
+        },
+        {
+          "date": "2026-08-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -62.91,
+          "balance": 2374.1
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5218.59,
+          "balance": 7592.69
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -1518.3,
+          "balance": 6074.39
+        },
+        {
+          "date": "2026-09-04",
+          "description": "FRESHWAY FOODS",
+          "amount": -132.19,
+          "balance": 5942.2
+        },
+        {
+          "date": "2026-09-05",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -379.0,
+          "balance": 5563.2
+        },
+        {
+          "date": "2026-09-05",
+          "description": "ROADRUNNER GAS",
+          "amount": -38.66,
+          "balance": 5524.54
+        },
+        {
+          "date": "2026-09-06",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -822.0,
+          "balance": 4702.54
+        },
+        {
+          "date": "2026-09-06",
+          "description": "SMOKEHOUSE 17",
+          "amount": -22.75,
+          "balance": 4679.79
+        },
+        {
+          "date": "2026-09-08",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -11.1,
+          "balance": 4668.69
+        },
+        {
+          "date": "2026-09-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -149.89,
+          "balance": 4518.8
+        },
+        {
+          "date": "2026-09-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.3,
+          "balance": 4451.5
+        },
+        {
+          "date": "2026-09-14",
+          "description": "ROADRUNNER GAS",
+          "amount": -49.05,
+          "balance": 4402.45
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -148.68,
+          "balance": 4253.77
+        },
+        {
+          "date": "2026-09-16",
+          "description": "ROADRUNNER GAS",
+          "amount": -64.55,
+          "balance": 4189.22
+        },
+        {
+          "date": "2026-09-16",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -264.71,
+          "balance": 3924.51
+        },
+        {
+          "date": "2026-09-17",
+          "description": "BLUE HERON CAFE",
+          "amount": -67.43,
+          "balance": 3857.08
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -36.2,
+          "balance": 3820.88
+        },
+        {
+          "date": "2026-09-17",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -41.23,
+          "balance": 3779.65
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -49.54,
+          "balance": 3730.11
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -108.9,
+          "balance": 3621.21
+        },
+        {
+          "date": "2026-09-20",
+          "description": "FRESHWAY FOODS",
+          "amount": -146.91,
+          "balance": 3474.3
+        },
+        {
+          "date": "2026-09-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -66.63,
+          "balance": 3407.67
+        },
+        {
+          "date": "2026-09-22",
+          "description": "SMOKEHOUSE 17",
+          "amount": -68.47,
+          "balance": 3339.2
+        },
+        {
+          "date": "2026-09-24",
+          "description": "ROADRUNNER GAS",
+          "amount": -30.93,
+          "balance": 3308.27
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP VANTAGE PROPERTY MGMT",
+          "amount": 5218.59,
+          "balance": 8526.86
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "LEILA CHEN",
+      "report_date": "2026-10-12",
+      "credit_score": 732,
+      "tradelines": [
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 17050.35,
+          "monthly_payment": 379.0
+        },
+        {
+          "lender": "Crestline Bank Card",
+          "account_type": "Credit Card",
+          "balance": 19099.42,
+          "monthly_payment": 822.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "SALARY_MISMATCH"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 10871.77,
+      "existing_monthly_debt": 1201.0,
+      "proposed_monthly_payment": 540.15,
+      "apr": 0.095,
+      "dti": 0.1602,
+      "credit_score": 732
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

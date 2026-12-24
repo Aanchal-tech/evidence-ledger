@@ -1,0 +1,457 @@
+{
+  "application_id": "APP-0001",
+  "scenario": "clean_approve",
+  "scenario_description": "Consistent documents, healthy profile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0001",
+      "full_name": "Aisha Sandoval",
+      "address": "9492 Heritage Lane, Arlington, TX 76085",
+      "employer": "Brightline Software",
+      "stated_annual_income": 48600.0,
+      "loan_amount": 24000.0,
+      "term_months": 24,
+      "purpose": "Home improvement",
+      "application_date": "2026-11-08"
+    },
+    "id_card": {
+      "full_name": "AISHA SANDOVAL",
+      "dob": "1973-11-09",
+      "address": "9492 Heritage Lane, Arlington, TX 76085",
+      "id_number": "ID-30160643",
+      "issue_date": "2020-08-16",
+      "expiry_date": "2027-03-27"
+    },
+    "payslip": {
+      "employer": "Brightline Software",
+      "employee_name": "Aisha Sandoval",
+      "pay_period_start": "2026-10-01",
+      "pay_period_end": "2026-10-31",
+      "pay_date": "2026-10-28",
+      "gross_pay": 4050.0,
+      "total_deductions": 917.63,
+      "net_pay": 3132.37,
+      "ytd_gross": 40500.0
+    },
+    "bank_statement": {
+      "bank_name": "Cardinal Trust Bank",
+      "account_holder_name": "AISHA SANDOVAL",
+      "address": "9492 HERITAGE LN, ARLINGTON, TX 76085",
+      "account_last4": "2612",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "opening_balance": 3620.96,
+      "closing_balance": 6568.33,
+      "transactions": [
+        {
+          "date": "2026-08-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1026.76,
+          "balance": 2594.2
+        },
+        {
+          "date": "2026-08-02",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -45.35,
+          "balance": 2548.85
+        },
+        {
+          "date": "2026-08-03",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -55.0,
+          "balance": 2493.85
+        },
+        {
+          "date": "2026-08-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -101.08,
+          "balance": 2392.77
+        },
+        {
+          "date": "2026-08-06",
+          "description": "GREENFIELD MARKET",
+          "amount": -114.23,
+          "balance": 2278.54
+        },
+        {
+          "date": "2026-08-06",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -47.9,
+          "balance": 2230.64
+        },
+        {
+          "date": "2026-08-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -146.03,
+          "balance": 2084.61
+        },
+        {
+          "date": "2026-08-07",
+          "description": "ROADRUNNER GAS",
+          "amount": -34.64,
+          "balance": 2049.97
+        },
+        {
+          "date": "2026-08-07",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -15.84,
+          "balance": 2034.13
+        },
+        {
+          "date": "2026-08-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -56.71,
+          "balance": 1977.42
+        },
+        {
+          "date": "2026-08-09",
+          "description": "BLUE HERON CAFE",
+          "amount": -22.79,
+          "balance": 1954.63
+        },
+        {
+          "date": "2026-08-09",
+          "description": "BLUE HERON CAFE",
+          "amount": -44.9,
+          "balance": 1909.73
+        },
+        {
+          "date": "2026-08-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -127.29,
+          "balance": 1782.44
+        },
+        {
+          "date": "2026-08-12",
+          "description": "GREENFIELD MARKET",
+          "amount": -133.54,
+          "balance": 1648.9
+        },
+        {
+          "date": "2026-08-12",
+          "description": "PIONEER FUEL",
+          "amount": -43.14,
+          "balance": 1605.76
+        },
+        {
+          "date": "2026-08-13",
+          "description": "FRESHWAY FOODS",
+          "amount": -59.52,
+          "balance": 1546.24
+        },
+        {
+          "date": "2026-08-15",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -36.0,
+          "balance": 1510.24
+        },
+        {
+          "date": "2026-08-16",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -91.28,
+          "balance": 1418.96
+        },
+        {
+          "date": "2026-08-17",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -64.0,
+          "balance": 1354.96
+        },
+        {
+          "date": "2026-08-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -53.95,
+          "balance": 1301.01
+        },
+        {
+          "date": "2026-08-18",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -16.22,
+          "balance": 1284.79
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP BRIGHTLINE SOFTWARE",
+          "amount": 3132.37,
+          "balance": 4417.16
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1026.76,
+          "balance": 3390.4
+        },
+        {
+          "date": "2026-09-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -63.72,
+          "balance": 3326.68
+        },
+        {
+          "date": "2026-09-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -92.11,
+          "balance": 3234.57
+        },
+        {
+          "date": "2026-09-10",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -77.41,
+          "balance": 3157.16
+        },
+        {
+          "date": "2026-09-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -62.66,
+          "balance": 3094.5
+        },
+        {
+          "date": "2026-09-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -52.1,
+          "balance": 3042.4
+        },
+        {
+          "date": "2026-09-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -59.32,
+          "balance": 2983.08
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -36.0,
+          "balance": 2947.08
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -64.0,
+          "balance": 2883.08
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -30.96,
+          "balance": 2852.12
+        },
+        {
+          "date": "2026-09-20",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -55.0,
+          "balance": 2797.12
+        },
+        {
+          "date": "2026-09-22",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -43.55,
+          "balance": 2753.57
+        },
+        {
+          "date": "2026-09-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -105.16,
+          "balance": 2648.41
+        },
+        {
+          "date": "2026-09-24",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -9.41,
+          "balance": 2639.0
+        },
+        {
+          "date": "2026-09-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -259.9,
+          "balance": 2379.1
+        },
+        {
+          "date": "2026-09-25",
+          "description": "ROADRUNNER GAS",
+          "amount": -39.48,
+          "balance": 2339.62
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP BRIGHTLINE SOFTWARE",
+          "amount": 3132.37,
+          "balance": 5471.99
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -1026.76,
+          "balance": 4445.23
+        },
+        {
+          "date": "2026-10-02",
+          "description": "PIONEER FUEL",
+          "amount": -41.61,
+          "balance": 4403.62
+        },
+        {
+          "date": "2026-10-02",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -17.73,
+          "balance": 4385.89
+        },
+        {
+          "date": "2026-10-07",
+          "description": "GREENFIELD MARKET",
+          "amount": -117.88,
+          "balance": 4268.01
+        },
+        {
+          "date": "2026-10-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -77.27,
+          "balance": 4190.74
+        },
+        {
+          "date": "2026-10-09",
+          "description": "SCHOLAR TRUST LOANS PMT",
+          "amount": -64.0,
+          "balance": 4126.74
+        },
+        {
+          "date": "2026-10-10",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -55.0,
+          "balance": 4071.74
+        },
+        {
+          "date": "2026-10-10",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -57.99,
+          "balance": 4013.75
+        },
+        {
+          "date": "2026-10-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -146.15,
+          "balance": 3867.6
+        },
+        {
+          "date": "2026-10-12",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -77.65,
+          "balance": 3789.95
+        },
+        {
+          "date": "2026-10-12",
+          "description": "SUMMIT CARD SERVICES PMT",
+          "amount": -36.0,
+          "balance": 3753.95
+        },
+        {
+          "date": "2026-10-12",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -14.36,
+          "balance": 3739.59
+        },
+        {
+          "date": "2026-10-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -31.85,
+          "balance": 3707.74
+        },
+        {
+          "date": "2026-10-16",
+          "description": "FRESHWAY FOODS",
+          "amount": -86.68,
+          "balance": 3621.06
+        },
+        {
+          "date": "2026-10-18",
+          "description": "SMOKEHOUSE 17",
+          "amount": -68.18,
+          "balance": 3552.88
+        },
+        {
+          "date": "2026-10-19",
+          "description": "ROADRUNNER GAS",
+          "amount": -62.3,
+          "balance": 3490.58
+        },
+        {
+          "date": "2026-10-24",
+          "description": "ROADRUNNER GAS",
+          "amount": -54.62,
+          "balance": 3435.96
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP BRIGHTLINE SOFTWARE",
+          "amount": 3132.37,
+          "balance": 6568.33
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "AISHA SANDOVAL",
+      "report_date": "2026-11-03",
+      "credit_score": 673,
+      "tradelines": [
+        {
+          "lender": "Summit Card Services",
+          "account_type": "Credit Card",
+          "balance": 1139.61,
+          "monthly_payment": 36.0
+        },
+        {
+          "lender": "Scholar Trust Loans",
+          "account_type": "Student Loan",
+          "balance": 4637.45,
+          "monthly_payment": 64.0
+        },
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 1782.56,
+          "monthly_payment": 55.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "APPROVE",
+    "flags": [],
+    "reasons": [],
+    "metrics": {
+      "gross_monthly_income": 4050.0,
+      "existing_monthly_debt": 155.0,
+      "proposed_monthly_payment": 1129.76,
+      "apr": 0.12,
+      "dti": 0.3172,
+      "credit_score": 673
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

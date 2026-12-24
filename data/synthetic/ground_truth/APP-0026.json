@@ -1,0 +1,471 @@
+{
+  "application_id": "APP-0026",
+  "scenario": "clean_reject_income",
+  "scenario_description": "Gross monthly income below $2,500",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0026",
+      "full_name": "Carlos Young",
+      "address": "4601 Maple Grove Street, Denton, TX 76295",
+      "employer": "Pinnacle Staffing",
+      "stated_annual_income": 22200.0,
+      "loan_amount": 3500.0,
+      "term_months": 36,
+      "purpose": "Home improvement",
+      "application_date": "2026-10-07"
+    },
+    "id_card": {
+      "full_name": "CARLOS YOUNG",
+      "dob": "1966-01-23",
+      "address": "4601 Maple Grove Street, Denton, TX 76295",
+      "id_number": "ID-36038557",
+      "issue_date": "2025-09-25",
+      "expiry_date": "2031-12-26"
+    },
+    "payslip": {
+      "employer": "Pinnacle Staffing",
+      "employee_name": "Carlos Young",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 1850.0,
+      "total_deductions": 477.53,
+      "net_pay": 1372.47,
+      "ytd_gross": 16650.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "CARLOS YOUNG",
+      "address": "4601 MAPLE GROVE ST, DENTON, TX 76295",
+      "account_last4": "6410",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 1653.27,
+      "closing_balance": 1522.47,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -378.94,
+          "balance": 1274.33
+        },
+        {
+          "date": "2026-07-05",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -89.0,
+          "balance": 1185.33
+        },
+        {
+          "date": "2026-07-06",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -28.59,
+          "balance": 1156.74
+        },
+        {
+          "date": "2026-07-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -212.99,
+          "balance": 943.75
+        },
+        {
+          "date": "2026-07-09",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -46.0,
+          "balance": 897.75
+        },
+        {
+          "date": "2026-07-09",
+          "description": "SMOKEHOUSE 17",
+          "amount": -25.07,
+          "balance": 872.68
+        },
+        {
+          "date": "2026-07-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -61.44,
+          "balance": 811.24
+        },
+        {
+          "date": "2026-07-13",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -84.79,
+          "balance": 726.45
+        },
+        {
+          "date": "2026-07-14",
+          "description": "SMOKEHOUSE 17",
+          "amount": -20.2,
+          "balance": 706.25
+        },
+        {
+          "date": "2026-07-15",
+          "description": "ROADRUNNER GAS",
+          "amount": -26.25,
+          "balance": 680.0
+        },
+        {
+          "date": "2026-07-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.0,
+          "balance": 675.0
+        },
+        {
+          "date": "2026-07-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -52.59,
+          "balance": 622.41
+        },
+        {
+          "date": "2026-07-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -52.93,
+          "balance": 569.48
+        },
+        {
+          "date": "2026-07-17",
+          "description": "GREENFIELD MARKET",
+          "amount": -44.51,
+          "balance": 524.97
+        },
+        {
+          "date": "2026-07-17",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.93,
+          "balance": 519.04
+        },
+        {
+          "date": "2026-07-20",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -40.55,
+          "balance": 478.49
+        },
+        {
+          "date": "2026-07-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -21.62,
+          "balance": 456.87
+        },
+        {
+          "date": "2026-07-22",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -203.03,
+          "balance": 253.84
+        },
+        {
+          "date": "2026-07-25",
+          "description": "PIONEER FUEL",
+          "amount": -15.4,
+          "balance": 238.44
+        },
+        {
+          "date": "2026-07-27",
+          "description": "PIONEER FUEL",
+          "amount": -24.22,
+          "balance": 214.22
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 1372.47,
+          "balance": 1586.69
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -378.94,
+          "balance": 1207.75
+        },
+        {
+          "date": "2026-08-03",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -46.0,
+          "balance": 1161.75
+        },
+        {
+          "date": "2026-08-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -60.34,
+          "balance": 1101.41
+        },
+        {
+          "date": "2026-08-03",
+          "description": "PIONEER FUEL",
+          "amount": -26.04,
+          "balance": 1075.37
+        },
+        {
+          "date": "2026-08-06",
+          "description": "ROADRUNNER GAS",
+          "amount": -25.44,
+          "balance": 1049.93
+        },
+        {
+          "date": "2026-08-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -198.38,
+          "balance": 851.55
+        },
+        {
+          "date": "2026-08-09",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -89.0,
+          "balance": 762.55
+        },
+        {
+          "date": "2026-08-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -63.78,
+          "balance": 698.77
+        },
+        {
+          "date": "2026-08-11",
+          "description": "BLUE HERON CAFE",
+          "amount": -11.71,
+          "balance": 687.06
+        },
+        {
+          "date": "2026-08-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -78.46,
+          "balance": 608.6
+        },
+        {
+          "date": "2026-08-13",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.21,
+          "balance": 600.39
+        },
+        {
+          "date": "2026-08-14",
+          "description": "GREENFIELD MARKET",
+          "amount": -43.72,
+          "balance": 556.67
+        },
+        {
+          "date": "2026-08-16",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -66.97,
+          "balance": 489.7
+        },
+        {
+          "date": "2026-08-16",
+          "description": "ROADRUNNER GAS",
+          "amount": -26.7,
+          "balance": 463.0
+        },
+        {
+          "date": "2026-08-21",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -6.74,
+          "balance": 456.26
+        },
+        {
+          "date": "2026-08-22",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -28.09,
+          "balance": 428.17
+        },
+        {
+          "date": "2026-08-27",
+          "description": "FRESHWAY FOODS",
+          "amount": -50.95,
+          "balance": 377.22
+        },
+        {
+          "date": "2026-08-27",
+          "description": "SMOKEHOUSE 17",
+          "amount": -25.68,
+          "balance": 351.54
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 1372.47,
+          "balance": 1724.01
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT CEDAR POINT RESIDENCES",
+          "amount": -378.94,
+          "balance": 1345.07
+        },
+        {
+          "date": "2026-09-03",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -46.0,
+          "balance": 1299.07
+        },
+        {
+          "date": "2026-09-03",
+          "description": "FRESHWAY FOODS",
+          "amount": -51.87,
+          "balance": 1247.2
+        },
+        {
+          "date": "2026-09-04",
+          "description": "ROADRUNNER GAS",
+          "amount": -17.51,
+          "balance": 1229.69
+        },
+        {
+          "date": "2026-09-11",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -73.85,
+          "balance": 1155.84
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -91.6,
+          "balance": 1064.24
+        },
+        {
+          "date": "2026-09-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -156.17,
+          "balance": 908.07
+        },
+        {
+          "date": "2026-09-14",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -32.69,
+          "balance": 875.38
+        },
+        {
+          "date": "2026-09-15",
+          "description": "GREENFIELD MARKET",
+          "amount": -62.3,
+          "balance": 813.08
+        },
+        {
+          "date": "2026-09-16",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -60.75,
+          "balance": 752.33
+        },
+        {
+          "date": "2026-09-17",
+          "description": "GREENFIELD MARKET",
+          "amount": -60.68,
+          "balance": 691.65
+        },
+        {
+          "date": "2026-09-17",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -338.87,
+          "balance": 352.78
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -89.0,
+          "balance": 263.78
+        },
+        {
+          "date": "2026-09-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -54.61,
+          "balance": 209.17
+        },
+        {
+          "date": "2026-09-21",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.37,
+          "balance": 200.8
+        },
+        {
+          "date": "2026-09-25",
+          "description": "BLUE HERON CAFE",
+          "amount": -18.29,
+          "balance": 182.51
+        },
+        {
+          "date": "2026-09-25",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -7.61,
+          "balance": 174.9
+        },
+        {
+          "date": "2026-09-26",
+          "description": "SMOKEHOUSE 17",
+          "amount": -6.02,
+          "balance": 168.88
+        },
+        {
+          "date": "2026-09-26",
+          "description": "ROADRUNNER GAS",
+          "amount": -18.88,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP PINNACLE STAFFING",
+          "amount": 1372.47,
+          "balance": 1522.47
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "YOUNG, CARLOS",
+      "report_date": "2026-10-05",
+      "credit_score": 790,
+      "tradelines": [
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 1444.01,
+          "monthly_payment": 89.0
+        },
+        {
+          "lender": "Bluepeak Rewards Card",
+          "account_type": "Credit Card",
+          "balance": 1295.71,
+          "monthly_payment": 46.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [],
+    "reasons": [
+      "INCOME_TOO_LOW"
+    ],
+    "metrics": {
+      "gross_monthly_income": 1850.0,
+      "existing_monthly_debt": 135.0,
+      "proposed_monthly_payment": 108.87,
+      "apr": 0.075,
+      "dti": 0.1318,
+      "credit_score": 790
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "B",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_comma",
+      "date_fmt": "%d %b %Y"
+    }
+  }
+}

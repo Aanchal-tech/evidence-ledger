@@ -1,0 +1,438 @@
+{
+  "application_id": "APP-0018",
+  "scenario": "fraud_name_mismatch",
+  "scenario_description": "One document belongs to a different person",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0018",
+      "full_name": "Daniel J. Lambert",
+      "address": "8278 Cedar Ridge Road, Plano, TX 75089",
+      "employer": "Ironwood Construction",
+      "stated_annual_income": 138000.0,
+      "loan_amount": 3000.0,
+      "term_months": 36,
+      "purpose": "Debt consolidation",
+      "application_date": "2026-10-29"
+    },
+    "id_card": {
+      "full_name": "LAMBERT, DANIEL J",
+      "dob": "1971-01-04",
+      "address": "8278 Cedar Ridge Rd, Plano, TX 75089",
+      "id_number": "ID-49773590",
+      "issue_date": "2024-03-04",
+      "expiry_date": "2031-08-03"
+    },
+    "payslip": {
+      "employer": "Ironwood Construction",
+      "employee_name": "Daniel Lambert",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 11500.0,
+      "total_deductions": 3698.75,
+      "net_pay": 7801.25,
+      "ytd_gross": 103500.0
+    },
+    "bank_statement": {
+      "bank_name": "Lone Oak Credit Union",
+      "account_holder_name": "DANIEL LAMBERT",
+      "address": "8278 CEDAR RIDGE RD, PLANO, TX 75089",
+      "account_last4": "0923",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 7171.06,
+      "closing_balance": 9254.77,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -3087.61,
+          "balance": 4083.45
+        },
+        {
+          "date": "2026-07-03",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1154.0,
+          "balance": 2929.45
+        },
+        {
+          "date": "2026-07-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -51.71,
+          "balance": 2877.74
+        },
+        {
+          "date": "2026-07-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -31.48,
+          "balance": 2846.26
+        },
+        {
+          "date": "2026-07-03",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -18.31,
+          "balance": 2827.95
+        },
+        {
+          "date": "2026-07-03",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -7.62,
+          "balance": 2820.33
+        },
+        {
+          "date": "2026-07-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -167.06,
+          "balance": 2653.27
+        },
+        {
+          "date": "2026-07-09",
+          "description": "ROADRUNNER GAS",
+          "amount": -15.62,
+          "balance": 2637.65
+        },
+        {
+          "date": "2026-07-10",
+          "description": "GREENFIELD MARKET",
+          "amount": -45.18,
+          "balance": 2592.47
+        },
+        {
+          "date": "2026-07-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -67.74,
+          "balance": 2524.73
+        },
+        {
+          "date": "2026-07-13",
+          "description": "PIONEER FUEL",
+          "amount": -19.19,
+          "balance": 2505.54
+        },
+        {
+          "date": "2026-07-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -53.52,
+          "balance": 2452.02
+        },
+        {
+          "date": "2026-07-14",
+          "description": "BLUE HERON CAFE",
+          "amount": -18.05,
+          "balance": 2433.97
+        },
+        {
+          "date": "2026-07-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -48.08,
+          "balance": 2385.89
+        },
+        {
+          "date": "2026-07-20",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -2198.0,
+          "balance": 187.89
+        },
+        {
+          "date": "2026-07-23",
+          "description": "SMOKEHOUSE 17",
+          "amount": -12.02,
+          "balance": 175.87
+        },
+        {
+          "date": "2026-07-25",
+          "description": "GREENFIELD MARKET",
+          "amount": -25.87,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP IRONWOOD CONSTRUCTION",
+          "amount": 7801.25,
+          "balance": 7951.25
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -3087.61,
+          "balance": 4863.64
+        },
+        {
+          "date": "2026-08-03",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -2198.0,
+          "balance": 2665.64
+        },
+        {
+          "date": "2026-08-04",
+          "description": "FRESHWAY FOODS",
+          "amount": -15.9,
+          "balance": 2649.74
+        },
+        {
+          "date": "2026-08-06",
+          "description": "FRESHWAY FOODS",
+          "amount": -49.41,
+          "balance": 2600.33
+        },
+        {
+          "date": "2026-08-08",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -108.77,
+          "balance": 2491.56
+        },
+        {
+          "date": "2026-08-08",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -83.53,
+          "balance": 2408.03
+        },
+        {
+          "date": "2026-08-08",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -5.0,
+          "balance": 2403.03
+        },
+        {
+          "date": "2026-08-09",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -19.97,
+          "balance": 2383.06
+        },
+        {
+          "date": "2026-08-09",
+          "description": "PIONEER FUEL",
+          "amount": -20.9,
+          "balance": 2362.16
+        },
+        {
+          "date": "2026-08-10",
+          "description": "FRESHWAY FOODS",
+          "amount": -45.25,
+          "balance": 2316.91
+        },
+        {
+          "date": "2026-08-10",
+          "description": "ROADRUNNER GAS",
+          "amount": -21.53,
+          "balance": 2295.38
+        },
+        {
+          "date": "2026-08-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -71.69,
+          "balance": 2223.69
+        },
+        {
+          "date": "2026-08-13",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1154.0,
+          "balance": 1069.69
+        },
+        {
+          "date": "2026-08-15",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -52.4,
+          "balance": 1017.29
+        },
+        {
+          "date": "2026-08-18",
+          "description": "BLUE HERON CAFE",
+          "amount": -19.76,
+          "balance": 997.53
+        },
+        {
+          "date": "2026-08-18",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -5.56,
+          "balance": 991.97
+        },
+        {
+          "date": "2026-08-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -53.54,
+          "balance": 938.43
+        },
+        {
+          "date": "2026-08-26",
+          "description": "SMOKEHOUSE 17",
+          "amount": -9.84,
+          "balance": 928.59
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP IRONWOOD CONSTRUCTION",
+          "amount": 7801.25,
+          "balance": 8729.84
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT OAKLEAF LEASING",
+          "amount": -3087.61,
+          "balance": 5642.23
+        },
+        {
+          "date": "2026-09-03",
+          "description": "ROADRUNNER GAS",
+          "amount": -13.85,
+          "balance": 5628.38
+        },
+        {
+          "date": "2026-09-08",
+          "description": "GREENFIELD MARKET",
+          "amount": -20.75,
+          "balance": 5607.63
+        },
+        {
+          "date": "2026-09-08",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -7.08,
+          "balance": 5600.55
+        },
+        {
+          "date": "2026-09-09",
+          "description": "KEYSTONE STUDENT SERVICING PMT",
+          "amount": -2198.0,
+          "balance": 3402.55
+        },
+        {
+          "date": "2026-09-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -154.63,
+          "balance": 3247.92
+        },
+        {
+          "date": "2026-09-11",
+          "description": "REDLINE AUTO FINANCE PMT",
+          "amount": -1154.0,
+          "balance": 2093.92
+        },
+        {
+          "date": "2026-09-11",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -65.8,
+          "balance": 2028.12
+        },
+        {
+          "date": "2026-09-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -78.52,
+          "balance": 1949.6
+        },
+        {
+          "date": "2026-09-13",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -90.36,
+          "balance": 1859.24
+        },
+        {
+          "date": "2026-09-14",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -62.36,
+          "balance": 1796.88
+        },
+        {
+          "date": "2026-09-16",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -19.27,
+          "balance": 1777.61
+        },
+        {
+          "date": "2026-09-24",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -8.31,
+          "balance": 1769.3
+        },
+        {
+          "date": "2026-09-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -255.24,
+          "balance": 1514.06
+        },
+        {
+          "date": "2026-09-25",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -47.21,
+          "balance": 1466.85
+        },
+        {
+          "date": "2026-09-27",
+          "description": "ROADRUNNER GAS",
+          "amount": -13.33,
+          "balance": 1453.52
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP IRONWOOD CONSTRUCTION",
+          "amount": 7801.25,
+          "balance": 9254.77
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "BRANDON NGUYEN",
+      "report_date": "2026-10-26",
+      "credit_score": 724,
+      "tradelines": [
+        {
+          "lender": "Keystone Student Servicing",
+          "account_type": "Student Loan",
+          "balance": 220195.97,
+          "monthly_payment": 2198.0
+        },
+        {
+          "lender": "Redline Auto Finance",
+          "account_type": "Auto Loan",
+          "balance": 36882.21,
+          "monthly_payment": 1154.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "NAME_MISMATCH"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 11500.0,
+      "existing_monthly_debt": 3352.0,
+      "proposed_monthly_payment": 96.1,
+      "apr": 0.095,
+      "dti": 0.2998,
+      "credit_score": 724
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps_comma",
+      "address_style": "abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "A",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    },
+    "tampered_document": "credit_report"
+  }
+}

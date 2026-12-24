@@ -1,0 +1,461 @@
+{
+  "application_id": "APP-0023",
+  "scenario": "soft_stated_income",
+  "scenario_description": "Income on the form is 22-50% above the payslip",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0023",
+      "full_name": "Samuel K. Holloway",
+      "address": "7858 Pecan Valley Avenue, Arlington, TX 76072",
+      "employer": "Evergreen Dental Group",
+      "stated_annual_income": 180786.7,
+      "loan_amount": 8500.0,
+      "term_months": 24,
+      "purpose": "Education",
+      "application_date": "2026-10-10"
+    },
+    "id_card": {
+      "full_name": "SAMUEL K HOLLOWAY",
+      "dob": "1981-05-02",
+      "address": "7858 Pecan Valley Ave, Arlington, TX 76072",
+      "id_number": "ID-55530024",
+      "issue_date": "2022-08-30",
+      "expiry_date": "2028-05-02"
+    },
+    "payslip": {
+      "employer": "Evergreen Dental Group",
+      "employee_name": "Samuel Holloway",
+      "pay_period_start": "2026-09-01",
+      "pay_period_end": "2026-09-30",
+      "pay_date": "2026-09-28",
+      "gross_pay": 11500.0,
+      "total_deductions": 4294.75,
+      "net_pay": 7205.25,
+      "ytd_gross": 103500.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "SAMUEL K HOLLOWAY",
+      "address": "7858 PECAN VALLEY AVE, ARLINGTON, TX 76072",
+      "account_last4": "1485",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "opening_balance": 6919.48,
+      "closing_balance": 8528.18,
+      "transactions": [
+        {
+          "date": "2026-07-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -2649.65,
+          "balance": 4269.83
+        },
+        {
+          "date": "2026-07-02",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -1477.0,
+          "balance": 2792.83
+        },
+        {
+          "date": "2026-07-06",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.75,
+          "balance": 2757.08
+        },
+        {
+          "date": "2026-07-06",
+          "description": "PIONEER FUEL",
+          "amount": -33.55,
+          "balance": 2723.53
+        },
+        {
+          "date": "2026-07-07",
+          "description": "SMOKEHOUSE 17",
+          "amount": -32.08,
+          "balance": 2691.45
+        },
+        {
+          "date": "2026-07-09",
+          "description": "ROADRUNNER GAS",
+          "amount": -27.23,
+          "balance": 2664.22
+        },
+        {
+          "date": "2026-07-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -72.05,
+          "balance": 2592.17
+        },
+        {
+          "date": "2026-07-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -86.68,
+          "balance": 2505.49
+        },
+        {
+          "date": "2026-07-12",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -216.85,
+          "balance": 2288.64
+        },
+        {
+          "date": "2026-07-15",
+          "description": "SMOKEHOUSE 17",
+          "amount": -37.88,
+          "balance": 2250.76
+        },
+        {
+          "date": "2026-07-15",
+          "description": "SMOKEHOUSE 17",
+          "amount": -35.45,
+          "balance": 2215.31
+        },
+        {
+          "date": "2026-07-17",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -54.79,
+          "balance": 2160.52
+        },
+        {
+          "date": "2026-07-17",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -284.81,
+          "balance": 1875.71
+        },
+        {
+          "date": "2026-07-18",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -1495.0,
+          "balance": 380.71
+        },
+        {
+          "date": "2026-07-18",
+          "description": "PIONEER FUEL",
+          "amount": -32.78,
+          "balance": 347.93
+        },
+        {
+          "date": "2026-07-19",
+          "description": "FRESHWAY FOODS",
+          "amount": -82.6,
+          "balance": 265.33
+        },
+        {
+          "date": "2026-07-23",
+          "description": "GREENFIELD MARKET",
+          "amount": -34.58,
+          "balance": 230.75
+        },
+        {
+          "date": "2026-07-25",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -69.75,
+          "balance": 161.0
+        },
+        {
+          "date": "2026-07-25",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -11.0,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-07-28",
+          "description": "DIRECT DEP EVERGREEN DENTAL GROUP",
+          "amount": 7205.25,
+          "balance": 7355.25
+        },
+        {
+          "date": "2026-08-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -2649.65,
+          "balance": 4705.6
+        },
+        {
+          "date": "2026-08-02",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -139.75,
+          "balance": 4565.85
+        },
+        {
+          "date": "2026-08-03",
+          "description": "GREENFIELD MARKET",
+          "amount": -130.82,
+          "balance": 4435.03
+        },
+        {
+          "date": "2026-08-04",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.7,
+          "balance": 4417.33
+        },
+        {
+          "date": "2026-08-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -206.93,
+          "balance": 4210.4
+        },
+        {
+          "date": "2026-08-09",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -1477.0,
+          "balance": 2733.4
+        },
+        {
+          "date": "2026-08-12",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -1495.0,
+          "balance": 1238.4
+        },
+        {
+          "date": "2026-08-12",
+          "description": "PIONEER FUEL",
+          "amount": -43.03,
+          "balance": 1195.37
+        },
+        {
+          "date": "2026-08-14",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -82.26,
+          "balance": 1113.11
+        },
+        {
+          "date": "2026-08-14",
+          "description": "PIONEER FUEL",
+          "amount": -36.04,
+          "balance": 1077.07
+        },
+        {
+          "date": "2026-08-14",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -268.24,
+          "balance": 808.83
+        },
+        {
+          "date": "2026-08-15",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -57.52,
+          "balance": 751.31
+        },
+        {
+          "date": "2026-08-17",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -14.24,
+          "balance": 737.07
+        },
+        {
+          "date": "2026-08-17",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -17.6,
+          "balance": 719.47
+        },
+        {
+          "date": "2026-08-18",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -43.48,
+          "balance": 675.99
+        },
+        {
+          "date": "2026-08-24",
+          "description": "CLOUDTUNES MUSIC",
+          "amount": -7.23,
+          "balance": 668.76
+        },
+        {
+          "date": "2026-08-26",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -38.86,
+          "balance": 629.9
+        },
+        {
+          "date": "2026-08-27",
+          "description": "BLUE HERON CAFE",
+          "amount": -27.55,
+          "balance": 602.35
+        },
+        {
+          "date": "2026-08-28",
+          "description": "DIRECT DEP EVERGREEN DENTAL GROUP",
+          "amount": 7205.25,
+          "balance": 7807.6
+        },
+        {
+          "date": "2026-09-01",
+          "description": "RENT MAPLEWOOD APTS",
+          "amount": -2649.65,
+          "balance": 5157.95
+        },
+        {
+          "date": "2026-09-03",
+          "description": "ROADRUNNER GAS",
+          "amount": -40.07,
+          "balance": 5117.88
+        },
+        {
+          "date": "2026-09-05",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -1477.0,
+          "balance": 3640.88
+        },
+        {
+          "date": "2026-09-06",
+          "description": "BLUEPEAK REWARDS CARD PMT",
+          "amount": -1495.0,
+          "balance": 2145.88
+        },
+        {
+          "date": "2026-09-07",
+          "description": "FRESHWAY FOODS",
+          "amount": -88.59,
+          "balance": 2057.29
+        },
+        {
+          "date": "2026-09-08",
+          "description": "FRESHWAY FOODS",
+          "amount": -96.79,
+          "balance": 1960.5
+        },
+        {
+          "date": "2026-09-08",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -62.63,
+          "balance": 1897.87
+        },
+        {
+          "date": "2026-09-08",
+          "description": "ROADRUNNER GAS",
+          "amount": -26.78,
+          "balance": 1871.09
+        },
+        {
+          "date": "2026-09-09",
+          "description": "PIONEER FUEL",
+          "amount": -48.69,
+          "balance": 1822.4
+        },
+        {
+          "date": "2026-09-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -72.51,
+          "balance": 1749.89
+        },
+        {
+          "date": "2026-09-11",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -119.62,
+          "balance": 1630.27
+        },
+        {
+          "date": "2026-09-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -64.58,
+          "balance": 1565.69
+        },
+        {
+          "date": "2026-09-15",
+          "description": "FRESHWAY FOODS",
+          "amount": -40.42,
+          "balance": 1525.27
+        },
+        {
+          "date": "2026-09-16",
+          "description": "ROADRUNNER GAS",
+          "amount": -44.46,
+          "balance": 1480.81
+        },
+        {
+          "date": "2026-09-17",
+          "description": "SMOKEHOUSE 17",
+          "amount": -22.26,
+          "balance": 1458.55
+        },
+        {
+          "date": "2026-09-18",
+          "description": "BLUE HERON CAFE",
+          "amount": -24.83,
+          "balance": 1433.72
+        },
+        {
+          "date": "2026-09-20",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -98.25,
+          "balance": 1335.47
+        },
+        {
+          "date": "2026-09-25",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.54,
+          "balance": 1322.93
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP EVERGREEN DENTAL GROUP",
+          "amount": 7205.25,
+          "balance": 8528.18
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "SAMUEL HOLLOWAY",
+      "report_date": "2026-10-05",
+      "credit_score": 772,
+      "tradelines": [
+        {
+          "lender": "Bluepeak Rewards Card",
+          "account_type": "Credit Card",
+          "balance": 39999.83,
+          "monthly_payment": 1495.0
+        },
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 33644.91,
+          "monthly_payment": 1477.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW",
+    "flags": [
+      "STATED_INCOME_MISMATCH"
+    ],
+    "reasons": [
+      "NEEDS_REVIEW_FLAGS"
+    ],
+    "metrics": {
+      "gross_monthly_income": 11500.0,
+      "existing_monthly_debt": 2972.0,
+      "proposed_monthly_payment": 382.5,
+      "apr": 0.075,
+      "dti": 0.2917,
+      "credit_score": 772
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "payslip": {
+      "name_style": "plain_no_mid",
+      "template": "B",
+      "date_fmt": "%b %d, %Y"
+    },
+    "bank_statement": {
+      "name_style": "caps",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    }
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "application_id": "APP-0007",
+  "scenario": "fraud_balance_tamper",
+  "scenario_description": "Bank statement balance edited; arithmetic does not reconcile",
+  "documents_present": [
+    "id_card.pdf",
+    "payslip.pdf",
+    "bank_statement.pdf",
+    "credit_report.pdf"
+  ],
+  "documents_missing": [],
+  "facts": {
+    "application": {
+      "application_id": "APP-0007",
+      "full_name": "Sofia Whitfield",
+      "address": "6533 Stonegate Street, Denton, TX 76277",
+      "employer": "Summit Auto Group",
+      "stated_annual_income": 141300.0,
+      "loan_amount": 25000.0,
+      "term_months": 60,
+      "purpose": "Home improvement",
+      "application_date": "2026-12-06"
+    },
+    "id_card": {
+      "full_name": "SOFIA WHITFIELD",
+      "dob": "1969-11-22",
+      "address": "6533 Stonegate Street, Denton, TX 76277",
+      "id_number": "ID-24152287",
+      "issue_date": "2027-08-09",
+      "expiry_date": "2031-12-02"
+    },
+    "payslip": {
+      "employer": "Summit Auto Group",
+      "employee_name": "Sofia Whitfield",
+      "pay_period_start": "2026-11-01",
+      "pay_period_end": "2026-11-30",
+      "pay_date": "2026-11-28",
+      "gross_pay": 11775.0,
+      "total_deductions": 3642.29,
+      "net_pay": 8132.71,
+      "ytd_gross": 129525.0
+    },
+    "bank_statement": {
+      "bank_name": "Riverbend Savings",
+      "account_holder_name": "SOFIA WHITFIELD",
+      "address": "6533 STONEGATE ST, DENTON, TX 76277",
+      "account_last4": "9805",
+      "period_start": "2026-09-01",
+      "period_end": "2026-11-30",
+      "opening_balance": 4603.34,
+      "closing_balance": 30980.16,
+      "transactions": [
+        {
+          "date": "2026-09-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2250.16,
+          "balance": 2353.18
+        },
+        {
+          "date": "2026-09-03",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -40.42,
+          "balance": 2312.76
+        },
+        {
+          "date": "2026-09-06",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -151.59,
+          "balance": 2161.17
+        },
+        {
+          "date": "2026-09-06",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -24.09,
+          "balance": 2137.08
+        },
+        {
+          "date": "2026-09-09",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -453.0,
+          "balance": 1684.08
+        },
+        {
+          "date": "2026-09-09",
+          "description": "GREENFIELD MARKET",
+          "amount": -56.99,
+          "balance": 1627.09
+        },
+        {
+          "date": "2026-09-09",
+          "description": "GREENFIELD MARKET",
+          "amount": -91.89,
+          "balance": 1535.2
+        },
+        {
+          "date": "2026-09-10",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -82.96,
+          "balance": 1452.24
+        },
+        {
+          "date": "2026-09-11",
+          "description": "GREENFIELD MARKET",
+          "amount": -153.02,
+          "balance": 1299.22
+        },
+        {
+          "date": "2026-09-14",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -40.05,
+          "balance": 1259.17
+        },
+        {
+          "date": "2026-09-15",
+          "description": "PIONEER FUEL",
+          "amount": -63.63,
+          "balance": 1195.54
+        },
+        {
+          "date": "2026-09-15",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -14.68,
+          "balance": 1180.86
+        },
+        {
+          "date": "2026-09-18",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -62.99,
+          "balance": 1117.87
+        },
+        {
+          "date": "2026-09-18",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -544.0,
+          "balance": 573.87
+        },
+        {
+          "date": "2026-09-18",
+          "description": "BLUE HERON CAFE",
+          "amount": -46.35,
+          "balance": 527.52
+        },
+        {
+          "date": "2026-09-21",
+          "description": "GREENFIELD MARKET",
+          "amount": -151.72,
+          "balance": 375.8
+        },
+        {
+          "date": "2026-09-22",
+          "description": "SMOKEHOUSE 17",
+          "amount": -17.32,
+          "balance": 358.48
+        },
+        {
+          "date": "2026-09-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -52.6,
+          "balance": 305.88
+        },
+        {
+          "date": "2026-09-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -58.52,
+          "balance": 247.36
+        },
+        {
+          "date": "2026-09-25",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -59.15,
+          "balance": 188.21
+        },
+        {
+          "date": "2026-09-27",
+          "description": "ROADRUNNER GAS",
+          "amount": -38.21,
+          "balance": 150.0
+        },
+        {
+          "date": "2026-09-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 8132.71,
+          "balance": 8282.71
+        },
+        {
+          "date": "2026-10-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2250.16,
+          "balance": 6032.55
+        },
+        {
+          "date": "2026-10-04",
+          "description": "LANTERN NOODLE BAR",
+          "amount": -21.82,
+          "balance": 6010.73
+        },
+        {
+          "date": "2026-10-05",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -159.93,
+          "balance": 5850.8
+        },
+        {
+          "date": "2026-10-07",
+          "description": "BLUE HERON CAFE",
+          "amount": -22.25,
+          "balance": 5828.55
+        },
+        {
+          "date": "2026-10-07",
+          "description": "PIONEER FUEL",
+          "amount": -33.09,
+          "balance": 5795.46
+        },
+        {
+          "date": "2026-10-08",
+          "description": "FRESHWAY FOODS",
+          "amount": -138.23,
+          "balance": 5657.23
+        },
+        {
+          "date": "2026-10-10",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -14.7,
+          "balance": 5642.53
+        },
+        {
+          "date": "2026-10-11",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -544.0,
+          "balance": 5098.53
+        },
+        {
+          "date": "2026-10-13",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -453.0,
+          "balance": 4645.53
+        },
+        {
+          "date": "2026-10-14",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -71.87,
+          "balance": 4573.66
+        },
+        {
+          "date": "2026-10-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -53.67,
+          "balance": 4519.99
+        },
+        {
+          "date": "2026-10-19",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -19.1,
+          "balance": 4500.89
+        },
+        {
+          "date": "2026-10-20",
+          "description": "PIONEER FUEL",
+          "amount": -37.93,
+          "balance": 4462.96
+        },
+        {
+          "date": "2026-10-21",
+          "description": "CORNER BASKET GROCERY",
+          "amount": -147.72,
+          "balance": 4315.24
+        },
+        {
+          "date": "2026-10-22",
+          "description": "GREENFIELD MARKET",
+          "amount": -119.74,
+          "balance": 4195.5
+        },
+        {
+          "date": "2026-10-23",
+          "description": "PIONEER FUEL",
+          "amount": -44.24,
+          "balance": 4151.26
+        },
+        {
+          "date": "2026-10-24",
+          "description": "PIONEER FUEL",
+          "amount": -32.29,
+          "balance": 4118.97
+        },
+        {
+          "date": "2026-10-24",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -188.2,
+          "balance": 3930.77
+        },
+        {
+          "date": "2026-10-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 8132.71,
+          "balance": 12063.48
+        },
+        {
+          "date": "2026-11-01",
+          "description": "RENT HARBOR LANE PROPERTIES",
+          "amount": -2250.16,
+          "balance": 9813.32
+        },
+        {
+          "date": "2026-11-03",
+          "description": "ROADSTAR MOTOR CREDIT PMT",
+          "amount": -544.0,
+          "balance": 9269.32
+        },
+        {
+          "date": "2026-11-05",
+          "description": "GREENFIELD MARKET",
+          "amount": -77.25,
+          "balance": 9192.07
+        },
+        {
+          "date": "2026-11-07",
+          "description": "NORTHGRID ELECTRIC",
+          "amount": -90.97,
+          "balance": 9101.1
+        },
+        {
+          "date": "2026-11-09",
+          "description": "FRESHWAY FOODS",
+          "amount": -136.3,
+          "balance": 8964.8
+        },
+        {
+          "date": "2026-11-12",
+          "description": "PRAIRIE FIBER INTERNET",
+          "amount": -74.96,
+          "balance": 8889.84
+        },
+        {
+          "date": "2026-11-12",
+          "description": "ROADRUNNER GAS",
+          "amount": -51.98,
+          "balance": 8837.86
+        },
+        {
+          "date": "2026-11-12",
+          "description": "STREAMBOX SUBSCRIPTION",
+          "amount": -12.82,
+          "balance": 8825.04
+        },
+        {
+          "date": "2026-11-14",
+          "description": "FRESHWAY FOODS",
+          "amount": -47.2,
+          "balance": 8777.84
+        },
+        {
+          "date": "2026-11-15",
+          "description": "CLEARSIGNAL WIRELESS",
+          "amount": -85.07,
+          "balance": 8692.77
+        },
+        {
+          "date": "2026-11-15",
+          "description": "CRESTLINE BANK CARD PMT",
+          "amount": -453.0,
+          "balance": 8239.77
+        },
+        {
+          "date": "2026-11-19",
+          "description": "SMOKEHOUSE 17",
+          "amount": -53.73,
+          "balance": 8186.04
+        },
+        {
+          "date": "2026-11-22",
+          "description": "ROADRUNNER GAS",
+          "amount": -58.3,
+          "balance": 8127.74
+        },
+        {
+          "date": "2026-11-23",
+          "description": "BLUE HERON CAFE",
+          "amount": -19.0,
+          "balance": 8108.74
+        },
+        {
+          "date": "2026-11-23",
+          "description": "TRANSFER TO SAVINGS",
+          "amount": -180.9,
+          "balance": 7927.84
+        },
+        {
+          "date": "2026-11-28",
+          "description": "DIRECT DEP SUMMIT AUTO GROUP",
+          "amount": 8132.71,
+          "balance": 16060.55
+        }
+      ]
+    },
+    "credit_report": {
+      "full_name": "SOFIA WHITFIELD",
+      "report_date": "2026-11-26",
+      "credit_score": 818,
+      "tradelines": [
+        {
+          "lender": "Crestline Bank Card",
+          "account_type": "Credit Card",
+          "balance": 18100.89,
+          "monthly_payment": 453.0
+        },
+        {
+          "lender": "Roadstar Motor Credit",
+          "account_type": "Auto Loan",
+          "balance": 9222.42,
+          "monthly_payment": 544.0
+        }
+      ]
+    }
+  },
+  "expected": {
+    "decision": "REJECT",
+    "flags": [
+      "BALANCE_INCONSISTENT"
+    ],
+    "reasons": [
+      "VERIFICATION_FAILED"
+    ],
+    "metrics": {
+      "gross_monthly_income": 11775.0,
+      "existing_monthly_debt": 997.0,
+      "proposed_monthly_payment": 500.95,
+      "apr": 0.075,
+      "dti": 0.1272,
+      "credit_score": 818
+    }
+  },
+  "render_hints": {
+    "id_card": {
+      "name_style": "caps",
+      "address_style": "full",
+      "date_fmt": "%b %d, %Y"
+    },
+    "payslip": {
+      "name_style": "form",
+      "template": "A",
+      "date_fmt": "%m/%d/%Y"
+    },
+    "bank_statement": {
+      "name_style": "caps_no_mid",
+      "address_style": "upper_abbr",
+      "date_fmt": "%d %b %Y"
+    },
+    "credit_report": {
+      "name_style": "caps_no_mid",
+      "date_fmt": "%b %d, %Y"
+    },
+    "tamper": "closing_balance"
+  }
+}
